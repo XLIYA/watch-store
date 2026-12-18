@@ -3,7 +3,7 @@ import { Watch } from "lucide-react";
 import { getTryOnAssets } from "@/features/catalog/try-on-assets";
 import { WristPreview } from "@/components/product/wrist-preview";
 import { Button } from "@/components/ui/button";
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 export const runtime = "nodejs";
 export default async function TryOnPage() {
   const assets = await getTryOnAssets();

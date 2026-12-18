@@ -5,8 +5,9 @@ import {
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { notFound, redirect } from "next/navigation";
-import { getCategories, getSubcategories } from "@/services/categories.service";
-import { getProducts, type ProductSort } from "@/services/products.service";
+import { getCatalog } from "@/services/catalog.service";
+import type { ProductSort } from "@/services/products.service";
+import { toPaginatedResult } from "@/services/api/pagination";
 import { CatalogSidebar } from "@/components/store/catalog-sidebar";
 import { ProductCard } from "@/components/store/product-card";
 import {
@@ -33,11 +34,10 @@ export default async function CollectionPage({
   params: Promise<{ categorySlug: string }>;
   searchParams: Promise<{ page?: string; sort?: string }>;
 }) {
-  const [{ categorySlug }, query, categories, groups] = await Promise.all([
+  const [{ categorySlug }, query, { categories, groups, products }] = await Promise.all([
     params,
     searchParams,
-    getCategories(),
-    getSubcategories(),
+    getCatalog(),
   ]);
   const group = groups.find((item) => item.slug === categorySlug);
   if (!group) {
@@ -53,13 +53,23 @@ export default async function CollectionPage({
       : 1;
   const sort =
     sorting.find((option) => option.value === query.sort)?.value ?? "newest";
-  const result = await getProducts({
-    subcategory: group.id,
-    category: group.category,
+  const matching = products
+    .filter((p) => p.category === group.category && p.subcategory === group.id)
+    .sort((a, b) => {
+      switch (sort) {
+        case "popular": return b.soldCount - a.soldCount;
+        case "price-asc": return a.price - b.price;
+        case "price-desc": return b.price - a.price;
+        default: return b.createdAt - a.createdAt;
+      }
+    });
+  const start = (page - 1) * rules.pageSize;
+  const result = toPaginatedResult(
+    matching.slice(start, start + rules.pageSize),
+    matching.length,
     page,
-    limit: rules.pageSize,
-    sort,
-  });
+    rules.pageSize,
+  );
   if (page > Math.max(1, result.totalPages))
     redirect(
       collectionPageHref(group.slug, Math.max(1, result.totalPages), sort),

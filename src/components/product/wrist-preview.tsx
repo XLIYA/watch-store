@@ -1,7 +1,8 @@
 "use client";
 import { useState, useEffect } from "react";
-import Image from "next/image";
+import Image, { getImageProps } from "next/image";
 import Link from "next/link";
+import { LoadingImage } from "@/components/common/loading-image";
 import {
   Carousel,
   CarouselContent,
@@ -34,6 +35,8 @@ export function WristPreview({
     bounds?: WatchImageBounds;
   }[];
 }) {
+  // Share one alpha-preserving, optimized wrist asset between the image and CSS masks.
+  const wrist = getImageProps({ src: wristImage, alt: "", width: 540, height: 540 }).props;
   const [api, setApi] = useState<CarouselApi>();
   const [selected, setSelected] = useState(0);
   useEffect(() => {
@@ -58,23 +61,24 @@ export function WristPreview({
         className="relative overflow-hidden rounded-3xl border border-border/60 bg-secondary lg:sticky lg:top-24"
         style={{ aspectRatio }}
       >
-        <Image
-          src={wristImage}
+        <LoadingImage
+          src={wrist.src}
+          unoptimized
           alt="مچ نمونه برای نمایش ساعت"
           fill
           priority
-          sizes="(max-width:1024px) 100vw,50vw"
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0">
           <CarouselContent className="ml-0 h-full" viewportClassName="h-full">
-            {items.map(({ product, image, placement, bounds }) => (
+            {items.map(({ product, image, placement, bounds }, index) => (
               <CarouselItem key={product.id} className="relative h-full pl-0">
                 {/* ماسک ثابت دست، بند را در لبهٔ مچ پنهان می‌کند؛ خود تصویر ساعت و جزئیات آن تغییر نمی‌کند. */}
                 <div
                   className="absolute inset-0"
                   style={{
-                    maskImage: `url(${wristImage})`,
+                    maskImage: `url(${wrist.src})`,
                     maskSize: "100% 100%",
                     maskRepeat: "no-repeat",
                   }}
@@ -97,7 +101,8 @@ export function WristPreview({
                       alt={product.name}
                       width={700}
                       height={1000}
-                      unoptimized
+                      sizes={`${Math.ceil(placement.width / (bounds?.width ?? 1))}vw`}
+                      fetchPriority={index === selected ? "high" : "low"}
                       className="absolute max-w-none select-none"
                       style={
                         bounds

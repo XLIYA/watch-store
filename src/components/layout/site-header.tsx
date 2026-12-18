@@ -11,17 +11,31 @@ import { Menu, Search, ShoppingBag, UserRound, X } from "lucide-react";
 
 import { SelectionLinks } from "@/components/store/selection-links";
 import { BrandLogo } from "@/components/brand/brand-logo";
-import { HeaderCart } from "@/components/layout/header-cart";
-import { HeaderSearch } from "@/components/layout/header-search";
+import dynamic from "next/dynamic";
+import type { Category } from "@/types/category";
+import { hasSessionHint } from "@/services/auth.service";
 
 import { useHydrated } from "@/hooks/use-hydrated";
 import { selectCartTotals } from "@/features/cart/cart.selectors";
 import { useAppSelector } from "@/store/hooks";
 
-export function SiteHeader({ hasAccessCookie }: { hasAccessCookie: boolean }) {
-  const session = useAdminSession(hasAccessCookie);
+function OpeningPanel() {
+  return (
+    <div role="status" className="fixed inset-0 z-[70] grid place-items-center bg-black/20">
+      <span className="size-7 animate-spin rounded-full border-2 border-background border-t-forest" />
+      <span className="sr-only">در حال باز کردن…</span>
+    </div>
+  );
+}
+
+const HeaderCart = dynamic(() => import("./header-cart").then((m) => m.HeaderCart), { loading: OpeningPanel });
+const HeaderSearch = dynamic(() => import("./header-search").then((m) => m.HeaderSearch), { loading: OpeningPanel });
+
+export function SiteHeader({ initialCategories }: { initialCategories?: Category[] }) {
+  const isHydrated = useHydrated();
+  const session = useAdminSession(isHydrated && hasSessionHint());
   const isAdmin = session.data?.user.role === "admin";
-  const { data: categories = [] } = useCategories();
+  const { data: categories = [] } = useCategories(initialCategories);
   const navigation = categories.map((category) => ({
     label: category.name,
     href: categoryHref(category.slug),
@@ -31,13 +45,6 @@ export function SiteHeader({ hasAccessCookie }: { hasAccessCookie: boolean }) {
   const [isSearchOpen, setIsSearchOpen] = useState(false);
 
   const [isCartOpen, setIsCartOpen] = useState(false);
-
-  /*
-   * تا زمانی که Hydration کامل نشده،
-   * اطلاعات localStorage را در HTML
-   * اولیه نمایش نمی‌دهیم.
-   */
-  const isHydrated = useHydrated();
 
   const { totalQuantity: cartQuantity } = useAppSelector(selectCartTotals);
 
@@ -136,6 +143,7 @@ export function SiteHeader({ hasAccessCookie }: { hasAccessCookie: boolean }) {
 
               {/* Admin */}
               <Link
+                prefetch={false}
                 href={isAdmin ? "/admin/orders" : "/admin/login"}
                 className="luxury-transition hidden size-10 items-center justify-center hover:bg-secondary sm:flex"
                 aria-label="مدیریت"
@@ -232,6 +240,7 @@ export function SiteHeader({ hasAccessCookie }: { hasAccessCookie: boolean }) {
             ))}
 
             <Link
+              prefetch={false}
               href={isAdmin ? "/admin/orders" : "/admin/login"}
               onClick={() => setIsMenuOpen(false)}
               className="mt-auto pt-8 text-sm text-muted-foreground"

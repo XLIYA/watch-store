@@ -1,6 +1,6 @@
 "use client";
 import { useState } from "react";
-import Image from "next/image";
+import { LoadingImage } from "@/components/common/loading-image";
 import { ZoomIn, ZoomOut } from "lucide-react";
 import {
   Dialog,
@@ -76,7 +76,7 @@ export function ImageCloseup({ src, name }: { src: string; name: string }) {
             className="relative"
             style={{ width: `${zoom * 100}%`, height: `${zoom * 100}%` }}
           >
-            <Image
+            <LoadingImage
               src={src}
               alt={name}
               fill

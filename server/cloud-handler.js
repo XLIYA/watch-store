@@ -4,21 +4,31 @@ const { createServer } = require('./server');
 
 /** درخواست‌های نسخهٔ ابری را سری می‌کند تا دو نمونهٔ سرور نتوانند یک موجودی یا بازهٔ تحویل را هم‌زمان بفروشند. */
 async function cloudHandler(req, res) {
-  // Unconfigured branch previews must never read private records or write to the live store.
-  if (previewOnly) {
-    if (!['GET', 'HEAD'].includes(req.method) ||
-        !/^\/(products|category|subcategory)(?:\/\d+)?\/?(?:\?|$)/.test(req.url)) {
-      return res.status(403).json({ code: 'READ_ONLY_PREVIEW' });
-    }
-    const jsonServer = require('json-server');
-    const { products, categories, groups } = await readCatalog();
-    const preview = jsonServer.create();
-    preview.use(jsonServer.router({ products, category: categories, subcategory: groups }));
-    return preview(req, res);
+  const publicCatalog = ['GET', 'HEAD'].includes(req.method) &&
+    /^\/(products|category|subcategory)(?:\/\d+)?\/?(?:\?|$)/.test(req.url);
+  if (previewOnly && !publicCatalog) {
+    return res.status(403).json({ code: 'READ_ONLY_PREVIEW' });
   }
   let client;
   const end = res.end.bind(res);
   try {
+    // Search, header and selection reads need one public snapshot, without
+    // opening a transaction or transferring private orders and sessions.
+    if (publicCatalog) {
+      const jsonServer = require('json-server');
+      const { products, categories, groups } = await readCatalog();
+      const catalog = jsonServer.create();
+      if (!previewOnly) {
+        catalog.use(require('cors')({
+          origin: process.env.STORE_ORIGIN || false,
+          credentials: true,
+          exposedHeaders: ['X-Total-Count', 'Link'],
+        }));
+      }
+      res.setHeader('Cache-Control', 'no-store');
+      catalog.use(jsonServer.router({ products, category: categories, subcategory: groups }));
+      return catalog(req, res);
+    }
     client = await pool.connect();
     const readOnly = ['GET', 'HEAD'].includes(req.method) &&
       /^\/(products|category|subcategory|reviews|files)(?:\/|\?|$)/.test(req.url);

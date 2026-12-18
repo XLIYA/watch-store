@@ -41,7 +41,7 @@ export function SiteFooter() {
               <Link href="/compare">مقایسهٔ ساعت‌ها</Link>
               <Link href="/favorites">علاقه‌مندی‌ها</Link>
               <Link href="/cart">سبد خرید</Link>
-              <Link href="/admin/login">مدیریت فروشگاه</Link>
+              <Link href="/admin/login" prefetch={false}>مدیریت فروشگاه</Link>
             </nav>
           </div>
         </div>

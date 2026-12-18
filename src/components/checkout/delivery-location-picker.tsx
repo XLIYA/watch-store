@@ -182,7 +182,7 @@ export function DeliveryLocationPicker({
       </div>
 
       <div
-        className={`relative overflow-hidden border ${
+        className={`relative min-h-[422px] overflow-hidden border ${
           error ? "border-destructive" : "border-border"
         }`}
       >
