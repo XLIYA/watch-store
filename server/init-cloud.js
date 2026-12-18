@@ -1,10 +1,11 @@
-const { pool } = require('./catalog');
+const { pool, previewOnly } = require('./catalog');
 const fs = require('node:fs');
 const path = require('node:path');
 const { randomBytes, scryptSync } = require('node:crypto');
 
 /** فقط اولین استقرار را seed می‌کند؛ اجرای دوباره هرگز سفارش یا موجودی نسخهٔ آنلاین را بازنویسی نمی‌کند. */
 async function initialize() {
+  if (previewOnly) return;
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is required');
   const client = await pool.connect();
   try {
