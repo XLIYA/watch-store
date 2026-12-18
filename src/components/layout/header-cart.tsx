@@ -65,7 +65,7 @@ export function HeaderCart({ onClose }: { onClose: () => void }) {
         </SheetHeader>
         {!items.length ? (
           <div className="flex flex-1 flex-col items-center justify-center gap-5 p-8 text-center">
-            <ShoppingBag className="size-12 text-forest" />
+            <ShoppingBag className="size-12 text-highlight" />
             <p>سبد خرید شما خالی است</p>
             <Button asChild>
               <Link href="/shop" onClick={onClose}>
