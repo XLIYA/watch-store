@@ -46,7 +46,7 @@ import { useHydrated } from "@/hooks/use-hydrated";
 
 import { useAppDispatch, useAppSelector } from "@/store/hooks";
 
-import { DeliveryLocationPicker } from "@/components/checkout/delivery-location-picker";
+import dynamic from "next/dynamic";
 
 import {
   syncCartStock,
@@ -61,6 +61,18 @@ import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 
 import { validateCheckoutStock } from "@/features/checkout/validate-checkout-stock";
+
+const DeliveryLocationPicker = dynamic(
+  () => import("./delivery-location-picker").then((m) => m.DeliveryLocationPicker),
+  {
+    ssr: false,
+    loading: () => (
+      <div role="status" className="grid h-[464px] place-items-center rounded-md bg-muted text-sm">
+        در حال بارگذاری نقشه…
+      </div>
+    ),
+  },
+);
 
 export function CheckoutPageContent() {
   const router = useRouter();
@@ -389,15 +401,6 @@ export function CheckoutPageContent() {
                 </div>
 
                 <div className="space-y-6">
-                  {/*
-                   * Map Placeholder
-                   *
-                   * در مرحله بعد با
-                   * نقشه واقعی جایگزین می‌شود
-                   * و latitude / longitude
-                   * داخل React Hook Form
-                   * ذخیره خواهند شد.
-                   */}
                   <DeliveryLocationPicker
                     latitude={latitude}
                     longitude={longitude}

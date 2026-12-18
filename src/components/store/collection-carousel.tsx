@@ -27,7 +27,7 @@ export function CollectionCarousel({
       opts={{ direction: "rtl", align: "start", loop: categories.length > 3 }}
     >
       <CarouselContent className="-mr-5">
-        {categories.map((category) => (
+        {categories.map((category, index) => (
           <CarouselItem
             key={category.id}
             className={
@@ -50,7 +50,9 @@ export function CollectionCarousel({
                     src={category.coverImage}
                     alt={category.name}
                     fill
-                    sizes="(max-width:768px) 85vw,40vw"
+                    priority={compact && index === 0}
+                    fetchPriority={compact && index === 0 ? "high" : "low"}
+                    sizes={compact ? "(max-width:640px) 75vw, (max-width:1024px) 47vw, 32vw" : "(max-width:768px) 85vw,40vw"}
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 )}
