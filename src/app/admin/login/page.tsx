@@ -1,4 +1,6 @@
 "use client";
+import { ThemeToggle } from "@/components/layout/theme-toggle";
+
 
 import { BrandLogo } from "@/components/brand/brand-logo";
 import { useState } from "react";
@@ -64,14 +66,17 @@ export default function AdminLoginPage() {
 
       <div className="relative z-10 grid w-full max-w-5xl overflow-hidden rounded-xl border border-border bg-card shadow-2xl shadow-primary/5 lg:grid-cols-2">
         {/* این معرفی فقط در صفحهٔ ورود است؛ ستون جدا فرم را خواناتر می‌کند و در موبایل بالای فرم می‌آید. */}
-        <aside className="relative flex flex-col justify-between bg-primary p-8 text-primary-foreground sm:p-12">
-          <BrandLogo className="mb-12 text-ivory" />
+        <aside className="relative flex flex-col justify-between bg-primary p-8 text-primary-foreground dark:bg-forest dark:text-ivory sm:p-12">
+          <div className="mb-12 flex items-center justify-between gap-2">
+            <BrandLogo className="text-ivory" />
+            <ThemeToggle />
+          </div>
           <div className="mb-6 text-right">
             <h1 className="mt-6 text-3xl font-medium leading-relaxed">
               ورود به پنل مدیریت
             </h1>
 
-            <p className="mt-4 max-w-sm text-sm leading-8 text-primary-foreground/70">
+            <p className="mt-4 max-w-sm text-sm leading-8 text-primary-foreground/70 dark:text-ivory/75">
               برای ورود به بخش مدیریت، نام کاربری و رمز عبور خود را وارد کنید.
             </p>
           </div>
