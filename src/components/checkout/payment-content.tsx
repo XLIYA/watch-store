@@ -1,4 +1,6 @@
 "use client";
+import { ThemeToggle } from "@/components/layout/theme-toggle";
+
 import { useEffect, useState, useSyncExternalStore } from "react";
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
@@ -119,6 +121,7 @@ export function PaymentContent({
             {showResult ? "نتیجهٔ پرداخت" : "درگاه پرداخت اینترنتی"}
           </h1>
           <p className="text-sm text-muted-foreground">خانهٔ ساعت</p>
+          <ThemeToggle />
         </header>
         {!online && (
           <p
@@ -202,7 +205,7 @@ export function PaymentContent({
                 {showResult ? (
                   <div className="space-y-4 text-center" role="status">
                     {order.paymentStatus === "paid" ? (
-                      <CheckCircle2 className="mx-auto size-16 text-forest" />
+                      <CheckCircle2 className="mx-auto size-16 text-highlight" />
                     ) : (
                       <XCircle className="mx-auto size-16 text-destructive" />
                     )}

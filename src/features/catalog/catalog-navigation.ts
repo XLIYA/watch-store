@@ -1,4 +1,4 @@
-/** سرگروه صفحهٔ مستقل ندارد؛ لینک آن به بخش مربوط در فروشگاه و لینک گروه به فهرست صفحه‌بندی‌شده می‌رود. */
+/** منوی اصلی به ویترین و لینک همهٔ مدل‌ها به فهرست صفحه‌بندی‌شده می‌رود. */
 export const categoryHref = (slug: string) =>
   `/shop#collection-${encodeURIComponent(slug)}`;
 export const groupHref = (slug: string) =>

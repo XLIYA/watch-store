@@ -1,6 +1,6 @@
 export function BrandLoader() {
     return (
-        <div role="status" className="fixed inset-0 z-[100] flex min-h-dvh items-center justify-center bg-white text-ink">
+        <div role="status" className="fixed inset-0 z-[100] flex min-h-dvh items-center justify-center bg-background text-foreground">
             <div className="flex flex-col items-center">
                 <p
                     dir="ltr"
@@ -10,7 +10,7 @@ export function BrandLoader() {
                 </p>
 
                 <div
-                    className="mt-7 size-5 animate-spin rounded-full border border-ink/15 border-t-ink"
+                    className="mt-7 size-5 animate-spin rounded-full border border-foreground/15 border-t-primary"
                     aria-hidden="true"
                 />
 

@@ -45,7 +45,7 @@ export function SiteFooter() {
             </nav>
           </div>
         </div>
-        <div className="flex flex-wrap justify-between gap-3 border-t border-white/10 py-6 text-[10px] text-ivory/45">
+        <div className="flex flex-wrap justify-between gap-3 border-t border-white/10 py-6 text-[10px] text-ivory/60">
           <p>
             ©{" "}
             {new Intl.NumberFormat("fa-IR", { useGrouping: false }).format(

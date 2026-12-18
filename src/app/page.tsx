@@ -44,7 +44,7 @@ export default async function LandingPage() {
               </div>
               <Link
                 href="/shop"
-                className="border-b border-gold pb-2 text-sm transition-colors hover:text-forest"
+                className="border-b border-gold pb-2 text-sm transition-colors hover:text-highlight"
               >
                 تماشای همهٔ ساعت‌ها ↖
               </Link>

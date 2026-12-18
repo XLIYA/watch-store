@@ -1,3 +1,4 @@
+import { formatNumber } from "@/lib/format";
 import Link from "next/link";
 import { ProductRow } from "@/components/store/product-row";
 import { CategoryIcon } from "./category-icon";
@@ -9,10 +10,12 @@ import type { Product } from "@/types/product";
 export function CategoryProductSection({
   category,
   products,
+  total,
   groups = [],
 }: {
   category: Category;
   products: Product[];
+  total: number;
   groups?: Subcategory[];
 }) {
   return (
@@ -35,6 +38,12 @@ export function CategoryProductSection({
             aria-label={`گروه‌های ${category.name}`}
             className="flex flex-wrap gap-2"
           >
+            <Link
+              className="rounded-md bg-primary px-4 py-2 text-xs text-primary-foreground hover:bg-primary/85"
+              href={groupHref(category.slug)}
+            >
+              همهٔ مدل‌ها ({formatNumber(total)})
+            </Link>
             {groups
               .filter((group) => group.category === category.id)
               .map((group) => (

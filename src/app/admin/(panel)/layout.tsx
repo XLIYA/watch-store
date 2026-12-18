@@ -1,4 +1,6 @@
 "use client";
+import { ThemeToggle } from "@/components/layout/theme-toggle";
+
 
 import { useEffect } from "react";
 import { useRouter } from "next/navigation";
@@ -63,6 +65,7 @@ export default function AdminPanelLayout({
           <div className="h-5 w-px bg-border" />
 
           <p className="text-sm text-muted-foreground">پنل مدیریت فروشگاه</p>
+          <div className="ms-auto"><ThemeToggle /></div>
         </header>
 
         <main className="admin-content mx-auto w-full max-w-screen-2xl flex-1 p-4 md:p-6 lg:p-8">

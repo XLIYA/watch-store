@@ -20,7 +20,7 @@ export function LandingHero({ products }: { products: Product[] }) {
   }
   return (
     <section
-      className="relative isolate overflow-hidden bg-forest text-ivory"
+      className="store-hero relative isolate overflow-hidden bg-forest text-ivory"
       aria-label="ویترین ساعت‌های منتخب"
     >
       <div
@@ -61,7 +61,7 @@ export function LandingHero({ products }: { products: Product[] }) {
               </Link>
             )}
           </div>
-          <div className="mt-14 flex gap-8 border-t border-white/15 pt-6 text-xs text-white/55">
+          <div className="mt-14 flex gap-8 border-t border-white/15 pt-6 text-xs text-white/70">
             <span>جزئیات دقیق</span>
             <span>طراحی ماندگار</span>
             <span>انتخاب شما</span>
@@ -76,7 +76,7 @@ export function LandingHero({ products }: { products: Product[] }) {
         >
           {product ? (
             <div key={product.id} className="hero-arrive relative">
-              <div className="group relative aspect-square overflow-hidden rounded-t-[46%] rounded-b-3xl bg-ivory shadow-2xl">
+              <div className="hero-display group relative aspect-square overflow-hidden rounded-t-[46%] rounded-b-3xl bg-ivory shadow-2xl">
                 <LoadingImage
                   src={product.thumbnail}
                   alt={product.name}
@@ -86,7 +86,7 @@ export function LandingHero({ products }: { products: Product[] }) {
                   sizes="(max-width:1024px) 90vw,48vw"
                   className="object-contain p-8 mix-blend-multiply transition-transform duration-1000 group-hover:scale-105 group-hover:-rotate-3"
                 />
-                <div className="absolute inset-x-5 bottom-5 rounded-2xl border border-white/60 bg-white/85 p-5 text-right text-forest backdrop-blur-md">
+                <div className="absolute inset-x-5 bottom-5 rounded-2xl border border-white/60 bg-white/85 p-5 text-right text-forest dark:border-gold/30 dark:bg-background/90 dark:text-ivory backdrop-blur-md">
                   <p
                     dir="auto"
                     className="text-right text-[10px] text-muted-foreground"
