@@ -1,4 +1,5 @@
 import { brand } from "@/config/brand";
+import { ThemeProvider } from "next-themes";
 import type { Metadata } from "next";
 
 import localFont from "next/font/local";
@@ -54,7 +55,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fa" dir="rtl" className={`${estedadLatin.variable} ${estedadArabic.variable}`}>
+    <html suppressHydrationWarning lang="fa" dir="rtl" className={`${estedadLatin.variable} ${estedadArabic.variable}`}>
       <body className={`${cormorant.variable} ${geistMono.variable}`}>
         {/*
          * هدف:
@@ -68,13 +69,21 @@ export default function RootLayout({
          * QueryProvider مسئول Server State، Cache و درخواست‌های API است.
          * TooltipProvider نیز Context مربوط به Tooltipهای shadcn را فراهم می‌کند.
          */}
-        <StoreProvider>
-          <QueryProvider>
-            <TooltipProvider>{children}</TooltipProvider>
-          </QueryProvider>
-        </StoreProvider>
+        <ThemeProvider
+          attribute="class"
+          storageKey="watch-store-theme"
+          defaultTheme="dark"
+          enableSystem={false}
+          disableTransitionOnChange
+        >
+          <StoreProvider>
+            <QueryProvider>
+              <TooltipProvider>{children}</TooltipProvider>
+            </QueryProvider>
+          </StoreProvider>
 
-        <Toaster position="top-center" richColors />
+          <Toaster position="top-center" richColors />
+        </ThemeProvider>
       </body>
     </html>
   );

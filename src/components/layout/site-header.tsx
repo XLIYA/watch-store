@@ -1,4 +1,6 @@
 "use client";
+import { ThemeToggle } from "@/components/layout/theme-toggle";
+
 
 import { useCategories, categoryHref } from "@/features/catalog/use-categories";
 
@@ -97,6 +99,7 @@ export function SiteHeader({ initialCategories }: { initialCategories?: Category
 
             {/* Header Actions */}
             <div className="flex shrink-0 items-center gap-1" dir="ltr">
+              <ThemeToggle />
               <SelectionLinks />
               {/* Search */}
               <button
