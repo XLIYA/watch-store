@@ -21,7 +21,7 @@ export function ProductCard({
         href={"/product/" + product.id}
         onClick={onNavigate}
         aria-label={"مشاهده " + product.name}
-        className="relative flex aspect-[3/4.3] flex-col justify-end overflow-hidden"
+        className="relative flex aspect-[3/4.3] min-h-[400px] flex-col justify-end overflow-hidden dark:bg-[#e3dfd5]"
       >
         {image && (
           <Image
@@ -30,18 +30,18 @@ export function ProductCard({
             fill
             priority={priority}
             sizes="(max-width:640px) 85vw,(max-width:1024px) 42vw,28vw"
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
+            className="object-cover transition-transform duration-700 group-hover:scale-105 dark:mix-blend-multiply"
           />
         )}
         {/* نیمهٔ بالای تصویر بدون رنگ می‌ماند؛ تیرگی فقط پشت اطلاعات پایین کارت قرار دارد. */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-forest via-forest/90 to-transparent" />
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-[255px] bg-gradient-to-t from-forest via-forest/95 via-55% to-transparent" />
         {/* سایهٔ نرم، نشان قیمت را روی تصاویر روشن از پس‌زمینه جدا می‌کند. */}
-        <span className="absolute right-4 top-4 rounded-full border border-white/60 bg-white/90 px-4 py-2.5 text-xs font-medium text-ink shadow-md shadow-ink/15 backdrop-blur-md">
+        <span className="absolute right-4 top-4 rounded-full border border-white/60 bg-white/90 dark:border-gold/40 dark:bg-background/95 dark:text-gold-light px-4 py-2.5 text-xs font-medium text-ink shadow-md shadow-ink/15 backdrop-blur-md">
           {formatPrice(product.price)}{" "}
           <span className="text-[10px]">تومان</span>
         </span>
         <div className="relative space-y-3 p-5 text-right text-white">
-          <p dir="auto" className="text-right text-xs text-white/70">
+          <p dir="auto" className="text-right text-xs text-white drop-shadow-sm">
             {product.brand}
           </p>
           <h3
@@ -57,7 +57,7 @@ export function ProductCard({
             </span>
             <span>{product.variants.length.toLocaleString("fa-IR")} رنگ</span>
           </div>
-          <span className="flex items-center justify-between rounded-full bg-ivory px-5 py-3.5 text-xs font-medium text-forest transition-colors group-hover:bg-gold-light">
+          <span className="flex items-center justify-between rounded-full bg-ivory dark:bg-gold-light dark:group-hover:bg-ivory px-5 py-3.5 text-xs font-medium text-forest transition-colors group-hover:bg-gold-light">
             کشف این ساعت{" "}
             <ArrowUpLeft className="size-4 transition-transform group-hover:-translate-x-1 group-hover:-translate-y-1" />
           </span>

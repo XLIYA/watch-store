@@ -75,7 +75,7 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
       <CarouselContent className="ml-0">
         {images.map((image, index) => (
           <CarouselItem key={`${image}-${index}`} className="basis-full pl-0">
-            <div className="relative aspect-[4/5] w-full overflow-hidden bg-secondary">
+            <div className="relative aspect-[4/5] w-full overflow-hidden bg-secondary dark:bg-[#ded9cc]">
               <ImageCloseup src={image} name={productName} />
               <LoadingImage
                 src={image}
@@ -107,12 +107,12 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
         <>
           <CarouselPrevious
             aria-label="تصویر قبلی"
-            className="luxury-transition !inset-y-auto !top-1/2 !bottom-auto !my-0 left-3 z-20 size-10 -translate-y-1/2 rounded-md border-white/25 bg-black/25 text-white opacity-100 backdrop-blur-sm hover:bg-black/45 hover:text-white md:left-5 md:size-11 md:opacity-0 md:group-hover:opacity-100"
+            className="luxury-transition !inset-y-auto !top-1/2 !bottom-auto !my-0 left-3 z-20 size-10 -translate-y-1/2 rounded-md border-white/25 bg-black/60 dark:bg-black/60 text-white opacity-100 backdrop-blur-sm hover:bg-black/80 dark:hover:bg-black/80 hover:text-white md:left-5 md:size-11 md:opacity-0 md:group-hover:opacity-100 md:focus-visible:opacity-100"
           />
 
           <CarouselNext
             aria-label="تصویر بعدی"
-            className="luxury-transition !inset-y-auto !top-1/2 !bottom-auto !my-0 right-3 z-20 size-10 -translate-y-1/2 rounded-md border-white/25 bg-black/25 text-white opacity-100 backdrop-blur-sm hover:bg-black/45 hover:text-white md:right-5 md:size-11 md:opacity-0 md:group-hover:opacity-100"
+            className="luxury-transition !inset-y-auto !top-1/2 !bottom-auto !my-0 right-3 z-20 size-10 -translate-y-1/2 rounded-md border-white/25 bg-black/60 dark:bg-black/60 text-white opacity-100 backdrop-blur-sm hover:bg-black/80 dark:hover:bg-black/80 hover:text-white md:right-5 md:size-11 md:opacity-0 md:group-hover:opacity-100 md:focus-visible:opacity-100"
           />
         </>
       ) : null}

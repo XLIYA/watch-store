@@ -27,14 +27,14 @@ export function ProductSelectionActions({
       <Button
         variant="outline"
         size={compact ? "icon" : "default"}
-        className={compact ? "rounded-full bg-card/95 shadow-sm" : ""}
+        className={compact ? "rounded-full bg-card/95 shadow-sm dark:bg-card/95 dark:hover:bg-secondary" : ""}
         aria-label={`علاقه‌مندی: ${name}`}
         aria-pressed={favorites.ids.includes(id)}
         onClick={() => favorites.toggle(id)}
       >
         <Heart
           className={
-            favorites.ids.includes(id) ? "fill-forest text-forest" : ""
+            favorites.ids.includes(id) ? "fill-highlight text-highlight" : ""
           }
         />
         {!compact && "ذخیرهٔ ساعت"}
@@ -42,12 +42,12 @@ export function ProductSelectionActions({
       <Button
         variant="outline"
         size={compact ? "icon" : "default"}
-        className={compact ? "rounded-full bg-card/95 shadow-sm" : ""}
+        className={compact ? "rounded-full bg-card/95 shadow-sm dark:bg-card/95 dark:hover:bg-secondary" : ""}
         aria-label={`مقایسه: ${name}`}
         aria-pressed={compare.ids.includes(id)}
         onClick={() => compare.toggle(id)}
       >
-        <Scale className={compare.ids.includes(id) ? "text-forest" : ""} />
+        <Scale className={compare.ids.includes(id) ? "text-highlight" : ""} />
         {!compact && "افزودن به مقایسه"}
       </Button>
     </div>

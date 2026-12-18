@@ -16,7 +16,7 @@ export function BrandLogo({
       className={`inline-flex items-center gap-3 ${className}`}
       aria-label={brand.title}
     >
-      <Image src={brand.mark} alt="" width={42} height={42} />
+      <Image className="rounded-[20%] dark:ring-1 dark:ring-gold/60" src={brand.mark} alt="" width={42} height={42} />
       <span className="grid gap-1">
         <span
           dir="rtl"

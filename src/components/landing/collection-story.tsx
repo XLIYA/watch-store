@@ -61,7 +61,7 @@ export function CollectionStory({
             </p>
             <Link
               href={categoryHref(category.slug)}
-              className="mt-6 inline-flex items-center gap-3 border-b border-gold pb-2 text-sm transition-colors hover:text-forest"
+              className="mt-6 inline-flex items-center gap-3 border-b border-gold pb-2 text-sm transition-colors hover:text-highlight"
             >
               تماشای مجموعه <ArrowUpLeft className="size-4" />
             </Link>
@@ -109,7 +109,7 @@ export function CollectionStory({
                       >
                         {product.name}
                       </h3>
-                      <p className="mt-2 text-xs text-forest">
+                      <p className="mt-2 text-xs text-highlight">
                         {formatPrice(product.price)} تومان
                       </p>
                     </Link>

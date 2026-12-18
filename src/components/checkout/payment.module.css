@@ -14,6 +14,22 @@
   background: #f4f6fb;
   color: var(--foreground);
 }
+:global(.dark) .gateway {
+  --background: #0b1515;
+  --foreground: #f5f0e5;
+  --card: #12201f;
+  --card-foreground: var(--foreground);
+  --primary: #e3c184;
+  --primary-foreground: #142021;
+  --secondary: #1b2e2c;
+  --muted-foreground: #afbfba;
+  --border: #2b403d;
+  --input: #415955;
+  --ring: #edcf94;
+  --forest: #91d6c6;
+  background: var(--background);
+}
+:global(.dark) .gateway label { color: var(--foreground); }
 .gateway input { border-radius: .625rem; box-shadow: none; }
 .gateway label { color: #344767; font-weight: 500; }
 .gateway header { border-bottom: 3px solid var(--primary); padding-bottom: 1.25rem; }

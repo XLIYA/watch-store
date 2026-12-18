@@ -132,7 +132,7 @@ export default function DashboardPage() {
               <article key={stat.label} className="surface space-y-4 p-5">
                 <div className="flex items-center justify-between gap-2 text-sm text-muted-foreground">
                   {stat.label}
-                  <stat.icon className="size-5 text-forest" />
+                  <stat.icon className="size-5 text-highlight" />
                 </div>
                 <p className="break-words text-xl font-semibold">
                   {stat.value}
@@ -153,7 +153,7 @@ export default function DashboardPage() {
                 </p>
               ) : (
                 <ChartContainer
-                  config={{ amount: { label: "مبلغ", color: "var(--forest)" } }}
+                  config={{ amount: { label: "مبلغ", color: "var(--chart-1)" } }}
                   className="h-72 w-full"
                   dir="ltr"
                 >
@@ -217,7 +217,7 @@ export default function DashboardPage() {
               ) : (
                 <ChartContainer
                   config={{
-                    count: { label: "تعداد سفارش", color: "var(--forest)" },
+                    count: { label: "تعداد سفارش", color: "var(--chart-1)" },
                   }}
                   className="h-72 w-full"
                   dir="ltr"
@@ -276,7 +276,7 @@ export default function DashboardPage() {
                       key={product.id}
                       className="flex items-center gap-3 py-4"
                     >
-                      <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-forest/10 text-forest">
+                      <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-forest/10 text-highlight">
                         {formatNumber(index + 1)}
                       </span>
                       <span
@@ -302,7 +302,7 @@ export default function DashboardPage() {
                 <h2 className="font-semibold">اولویت تأمین موجودی</h2>
                 <Link
                   href="/admin/inventory"
-                  className="text-xs text-forest underline underline-offset-4"
+                  className="text-xs text-highlight underline underline-offset-4"
                 >
                   مدیریت موجودی
                 </Link>

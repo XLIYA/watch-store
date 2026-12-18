@@ -201,7 +201,7 @@ export function PaymentForm({
                 {pin && (
                   <div
                     role="status"
-                    className="flex flex-wrap items-center gap-2 rounded-lg bg-blue-50 p-3 text-sm text-blue-900"
+                    className="flex flex-wrap items-center gap-2 rounded-lg bg-blue-50 p-3 text-sm text-blue-900 dark:bg-secondary dark:text-foreground"
                   >
                     <span>
                       رمز: <b dir="ltr">{persianDigits(pin)}</b> — اعتبار{" "}

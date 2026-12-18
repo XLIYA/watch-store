@@ -5,15 +5,14 @@ import { CategoryIcon } from "./category-icon";
 import type { Category, Subcategory } from "@/types/category";
 import { groupHref } from "@/features/catalog/catalog-navigation";
 
-/** هر سرگروه فقط عنوان بازشونده است؛ گروه‌های فرزند از API می‌آیند و به صفحهٔ مستقل خود لینک می‌شوند. */
 export function CatalogSidebar({
   categories,
   groups,
-  activeId,
+  activeSlug,
 }: {
   categories: Category[];
   groups: Subcategory[];
-  activeId: number;
+  activeSlug: string;
 }) {
   const [expanded, setExpanded] = useState(false);
   const navigationId = useId();
@@ -35,29 +34,40 @@ export function CatalogSidebar({
         aria-label="گروه‌های محصولات"
         className={`${expanded ? "block mt-4" : "hidden"} divide-y divide-border lg:block lg:mt-0`}
       >
+        <Link
+          href={groupHref("all")}
+          aria-current={activeSlug === "all" ? "page" : undefined}
+          className="block rounded-md px-3 py-2 text-sm hover:bg-secondary aria-[current=page]:bg-primary aria-[current=page]:text-primary-foreground"
+        >
+          همهٔ ساعت‌ها
+        </Link>
         {categories.map((category) => (
           <details
             key={category.id}
-            open={groups.some(
+            open={category.slug === activeSlug || groups.some(
               (group) =>
-                group.category === category.id && group.id === activeId,
+                group.category === category.id && group.slug === activeSlug,
             )}
-            className="py-3"
+            className="group py-3"
           >
             <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium">
               <CategoryIcon name={category.icon} className="size-4 text-gold" />
               {category.name}
-              <span className="mr-auto text-muted-foreground">＋</span>
+              <span aria-hidden className="mr-auto text-muted-foreground">
+                <span className="group-open:hidden">＋</span>
+                <span className="hidden group-open:inline">−</span>
+              </span>
             </summary>
             <ul className="mt-3 space-y-1 border-r border-border pr-3">
-              {groups
-                .filter((group) => group.category === category.id)
-                .map((group) => (
-                  <li key={group.id}>
+              {[
+                { slug: category.slug, name: "همهٔ مدل‌های " + category.name },
+                ...groups.filter((group) => group.category === category.id),
+              ].map((group) => (
+                  <li key={group.slug}>
                     <Link
                       href={groupHref(group.slug)}
-                      aria-current={group.id === activeId ? "page" : undefined}
-                      className={`block rounded-md px-3 py-2 text-sm transition-colors ${group.id === activeId ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-secondary"}`}
+                      aria-current={group.slug === activeSlug ? "page" : undefined}
+                      className={`block rounded-md px-3 py-2 text-sm transition-colors ${group.slug === activeSlug ? "bg-primary text-primary-foreground" : "text-muted-foreground hover:bg-secondary"}`}
                     >
                       {group.name}
                     </Link>

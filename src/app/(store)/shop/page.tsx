@@ -1,3 +1,6 @@
+import Link from "next/link";
+import { ArrowUpLeft } from "lucide-react";
+import { formatNumber } from "@/lib/format";
 import { TryOnTeaser } from "@/components/store/try-on-teaser";
 import { ExperienceIntro } from "@/components/store/experience-intro";
 import rules from "../../../../shared/product-rules.json";
@@ -10,13 +13,12 @@ export const revalidate = 60;
 /** تمام گروه‌ها قابل دسترسی‌اند، اما ویترین شش‌تایی فقط برای انتخاب ادمین ساخته می‌شود؛ گروه غیرمنتخب مخفی از فروش نیست. */
 export default async function ShopPage() {
   const { categories, groups, products } = await getCatalog();
-  const collections = categories.filter((category) => category.featured).map((category) => ({
-    category,
-    products: products
+  const collections = categories.filter((category) => category.featured).map((category) => {
+    const matches = products
       .filter((product) => product.category === category.id)
-      .sort((a, b) => b.createdAt - a.createdAt)
-      .slice(0, rules.featuredCount),
-  }));
+      .sort((a, b) => b.createdAt - a.createdAt);
+    return { category, total: matches.length, products: matches.slice(0, rules.featuredCount) };
+  });
   return (
     <main>
       <header className="overflow-hidden bg-forest text-ivory">
@@ -28,9 +30,13 @@ export default async function ShopPage() {
                 از کدام مجموعه شروع می‌کنید؟
               </h1>
             </div>
-            <p className="max-w-sm text-sm leading-7 text-white/60">
-              مجموعه‌ها را ورق بزنید و سبک مورد علاقه‌تان را کشف کنید.
-            </p>
+            <Link
+              href="/collections/all"
+              className="inline-flex items-center gap-3 rounded-full border border-gold-light/60 px-5 py-3 text-sm text-gold-light transition-colors hover:bg-gold-light hover:text-forest"
+            >
+              همهٔ ساعت‌ها · {formatNumber(products.length)} مدل
+              <ArrowUpLeft className="size-4" />
+            </Link>
           </div>
           <CollectionCarousel categories={categories} groups={groups} compact />
         </div>
