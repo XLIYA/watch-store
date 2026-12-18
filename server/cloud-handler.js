@@ -1,9 +1,21 @@
-const { pool } = require('./catalog');
+const { pool, previewOnly, readCatalog } = require('./catalog');
 const { randomBytes } = require('node:crypto');
 const { createServer } = require('./server');
 
 /** درخواست‌های نسخهٔ ابری را سری می‌کند تا دو نمونهٔ سرور نتوانند یک موجودی یا بازهٔ تحویل را هم‌زمان بفروشند. */
 async function cloudHandler(req, res) {
+  // Unconfigured branch previews must never read private records or write to the live store.
+  if (previewOnly) {
+    if (!['GET', 'HEAD'].includes(req.method) ||
+        !/^\/(products|category|subcategory)(?:\/\d+)?\/?(?:\?|$)/.test(req.url)) {
+      return res.status(403).json({ code: 'READ_ONLY_PREVIEW' });
+    }
+    const jsonServer = require('json-server');
+    const { products, categories, groups } = await readCatalog();
+    const preview = jsonServer.create();
+    preview.use(jsonServer.router({ products, category: categories, subcategory: groups }));
+    return preview(req, res);
+  }
   let client;
   const end = res.end.bind(res);
   try {
