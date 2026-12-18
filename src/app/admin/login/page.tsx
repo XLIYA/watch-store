@@ -90,7 +90,7 @@ export default function AdminLoginPage() {
                 htmlFor="username"
                 className="mb-2 block text-sm font-medium"
               >
-                نام کاربری
+                ایمیل یا نام کاربری
               </label>
 
               <div className="relative">
@@ -103,7 +103,10 @@ export default function AdminLoginPage() {
                   id="username"
                   type="text"
                   autoComplete="username"
-                  placeholder="نام کاربری"
+                  placeholder="ایمیل یا نام کاربری"
+                  dir="ltr"
+                  autoCapitalize="none"
+                  spellCheck={false}
                   disabled={isSubmitting}
                   className="h-12 rounded-xl bg-background pr-11"
                   {...register("username")}
