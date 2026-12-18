@@ -18,8 +18,8 @@ import { useHydrated } from "@/hooks/use-hydrated";
 import { selectCartTotals } from "@/features/cart/cart.selectors";
 import { useAppSelector } from "@/store/hooks";
 
-export function SiteHeader() {
-  const session = useAdminSession();
+export function SiteHeader({ hasAccessCookie }: { hasAccessCookie: boolean }) {
+  const session = useAdminSession(hasAccessCookie);
   const isAdmin = session.data?.user.role === "admin";
   const { data: categories = [] } = useCategories();
   const navigation = categories.map((category) => ({

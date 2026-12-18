@@ -12,8 +12,9 @@ import { getErrorStatus } from "@/services/api/api-error";
 
 export const sessionQueryKey = ["auth", "session"] as const;
 
-export function useAdminSession() {
+export function useAdminSession(enabled = true) {
   return useQuery({
+    enabled,
     queryKey: sessionQueryKey,
     queryFn: async ({ signal }) => {
       try {

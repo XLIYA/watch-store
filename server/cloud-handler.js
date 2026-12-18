@@ -1,18 +1,31 @@
-const { Pool } = require('pg');
+const { pool, previewOnly, readCatalog } = require('./catalog');
 const { randomBytes } = require('node:crypto');
 const { createServer } = require('./server');
-const pool = new Pool({ connectionString: process.env.DATABASE_URL, max: 3, connectionTimeoutMillis: 8000 });
 
 /** درخواست‌های نسخهٔ ابری را سری می‌کند تا دو نمونهٔ سرور نتوانند یک موجودی یا بازهٔ تحویل را هم‌زمان بفروشند. */
 async function cloudHandler(req, res) {
+  // Unconfigured branch previews must never read private records or write to the live store.
+  if (previewOnly) {
+    if (!['GET', 'HEAD'].includes(req.method) ||
+        !/^\/(products|category|subcategory)(?:\/\d+)?\/?(?:\?|$)/.test(req.url)) {
+      return res.status(403).json({ code: 'READ_ONLY_PREVIEW' });
+    }
+    const jsonServer = require('json-server');
+    const { products, categories, groups } = await readCatalog();
+    const preview = jsonServer.create();
+    preview.use(jsonServer.router({ products, category: categories, subcategory: groups }));
+    return preview(req, res);
+  }
   let client;
   const end = res.end.bind(res);
   try {
     client = await pool.connect();
-    await client.query('BEGIN');
+    const readOnly = ['GET', 'HEAD'].includes(req.method) &&
+      /^\/(products|category|subcategory|reviews|files)(?:\/|\?|$)/.test(req.url);
+    await client.query(readOnly ? 'BEGIN READ ONLY' : 'BEGIN');
     await client.query("SET LOCAL lock_timeout = '10s'");
     await client.query("SET LOCAL statement_timeout = '15s'");
-    const result = await client.query('SELECT data FROM store_state WHERE id = 1 FOR UPDATE');
+    const result = await client.query('SELECT data FROM store_state WHERE id = 1' + (readOnly ? '' : ' FOR UPDATE'));
     if (!result.rows.length) throw new Error('Store not initialized');
     const state = result.rows[0].data;
     const sessions = new Map(Object.entries(state.sessions || {}));
@@ -47,6 +60,7 @@ async function cloudHandler(req, res) {
         clearTimeout(timer);
         (async () => {
           if (res.statusCode >= 500) await client.query('ROLLBACK');
+          else if (readOnly) await client.query('COMMIT');
           else {
             const next = app.locals.store.getState();
             next.sessions = Object.fromEntries(sessions);

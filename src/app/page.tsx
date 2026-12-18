@@ -2,39 +2,33 @@ import { TryOnTeaser } from "@/components/store/try-on-teaser";
 import { ExperienceIntro } from "@/components/store/experience-intro";
 import { uiConfig } from "@/config/ui";
 import Link from "next/link";
-import { SiteHeader } from "@/components/layout/site-header";
+import { StoreHeader } from "@/components/layout/store-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { LandingHero } from "@/components/landing/landing-hero";
 import { CollectionStory } from "@/components/landing/collection-story";
 import { CollectionCarousel } from "@/components/store/collection-carousel";
 import { ScrollReveal } from "@/components/common/scroll-reveal";
-import { getCategories } from "@/services/categories.service";
-import { getHeroProducts, getProducts } from "@/services/products.service";
+import { getCatalog } from "@/services/catalog.service";
 export const dynamic = "force-dynamic";
 /** لندینگ روایت برند است؛ مجموعه‌های landingEnabled معرفی می‌شوند و کاتالوگ کامل در shop می‌ماند. */
 export default async function LandingPage() {
-  const [categories, heroProducts] = await Promise.all([
-    getCategories(),
-    getHeroProducts(),
-  ]);
+  const { categories, products } = await getCatalog();
+  const heroProducts = products
+    .filter((product) => product.isHero)
+    .sort((a, b) => (a.heroOrder ?? Infinity) - (b.heroOrder ?? Infinity));
   const selected = categories
     .filter((item) => item.landingEnabled)
     .sort((a, b) => a.landingOrder - b.landingOrder);
-  const stories = await Promise.all(
-    selected.slice(0, uiConfig.landingCollections).map(async (category) => ({
-      category,
-      products: (
-        await getProducts({
-          category: category.id,
-          limit: uiConfig.landingProductsPerCollection,
-          sort: "popular",
-        })
-      ).data,
-    })),
-  );
+  const stories = selected.slice(0, uiConfig.landingCollections).map((category) => ({
+    category,
+    products: products
+      .filter((product) => product.category === category.id)
+      .sort((a, b) => (b.soldCount ?? 0) - (a.soldCount ?? 0))
+      .slice(0, uiConfig.landingProductsPerCollection),
+  }));
   return (
     <>
-      <SiteHeader />
+      <StoreHeader />
       <main>
         <LandingHero products={heroProducts} />
         <ExperienceIntro />

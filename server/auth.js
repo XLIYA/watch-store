@@ -44,7 +44,19 @@ function createAuth(db, options = {}) {
     name: user.name,
     role: user.role,
   });
-  const findUser = (username) => db.get("users").find({ username }).value();
+  // Keep the local override out of the tracked JSON store and out of cloud sessions.
+  const localAdmin = !production && !options.sessions && process.env.LOCAL_ADMIN_USERNAME
+    ? {
+        username: process.env.LOCAL_ADMIN_USERNAME,
+        passwordSalt: process.env.LOCAL_ADMIN_SALT,
+        passwordHash: process.env.LOCAL_ADMIN_HASH,
+        name: db.get("users").find({ role: "admin" }).value()?.name,
+        role: "admin",
+      }
+    : null;
+  const findUser = (username) => localAdmin
+    ? (localAdmin.username === username ? localAdmin : null)
+    : db.get("users").find({ username }).value();
   const verify = (token, secret) =>
     jwt.verify(token, secret, { algorithms: ["HS256"] });
   const setAccess = (res, user, sid) => {

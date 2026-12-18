@@ -496,12 +496,12 @@
       "createdAt": 1787730353154
     },
     {
-      "name": "a158",
+      "name": "Vintage A158",
       "brand": "Casio",
       "slug": "casio-a158",
       "category": 1,
-      "subcategory": 1,
-      "description": "<p><strong>casio </strong><em>a158 </em>واقعا ساعت خوبیه بیا بخر </p>",
+      "subcategory": 19,
+      "description": "<p>ساعت دیجیتال کاسیو با نمایشگر مستطیلی، نور LED و بند فولادی. کرنومتر یک‌صدم ثانیه و زنگ روزانه برای استفادهٔ روزمره در دسترس‌اند.</p>",
       "price": 120000000,
       "quantity": 88,
       "variants": [
@@ -529,12 +529,12 @@
       "id": 37
     },
     {
-      "name": "f91w",
+      "name": "F-91W",
       "brand": "Casio",
       "slug": "casio-f91w",
       "category": 3,
-      "subcategory": 7,
-      "description": "<p><strong>casio-f91w </strong><em>عالیه</em> بخدا حال ندارم راجبش<strong> توضیح بدم</strong></p>",
+      "subcategory": 20,
+      "description": "<p>کاسیوی دیجیتال با قاب سبک و بند رزینی. نمایش روز و تاریخ، کرنومتر یک‌صدم ثانیه و زنگ روزانه از امکانات این مدل هستند.</p>",
       "price": 5000000,
       "quantity": 90,
       "variants": [
@@ -562,12 +562,12 @@
       "id": 38
     },
     {
-      "name": "a158wem-7d",
+      "name": "Vintage A158WEM-7D",
       "brand": "Casio",
       "slug": "a158wem-7d",
       "category": 1,
-      "subcategory": 1,
-      "description": "<p>این ساعت ساع خوبیه بیاید بخرید </p>",
+      "subcategory": 19,
+      "description": "<p>صفحهٔ روشن و بند توری فولادی، ظاهر این مدل دیجیتال را از دیگر ساعت‌های سری A158 متمایز می‌کنند. نمایش زمان، کرنومتر و زنگ روزانه با دکمه‌های کنار قاب کنترل می‌شوند.</p>",
       "price": 1500000000,
       "quantity": 89,
       "variants": [
@@ -593,6 +593,230 @@
       "soldCount": 0,
       "createdAt": 1790315283707,
       "id": 39
+    },
+    {
+      "id": 40,
+      "name": "Submariner Date 126610LV",
+      "slug": "rolex-submariner-126610lv",
+      "brand": "Rolex",
+      "category": 4,
+      "subcategory": 11,
+      "thumbnail": "/images/products/rolex-submariner-126610lv.webp",
+      "images": [
+        "/images/products/rolex-submariner-126610lv.webp",
+        "/images/products/rolex-submariner-126610lv-detail.webp"
+      ],
+      "description": "<p>حلقهٔ سرامیکی سبز دور صفحهٔ مشکی می‌چرخد و برای اندازه‌گیری زمان غواصی درجه‌بندی شده است.</p><ul><li>قاب ۴۱ میلی‌متری از فولاد اویستر، بند اویستر</li><li>موتور اتوماتیک ۳۲۳۵ و تاریخ با عدسی بزرگ‌نما</li><li>مقاومت در برابر آب تا ۳۰۰ متر</li></ul>",
+      "price": 1680000000,
+      "quantity": 3,
+      "variants": [
+        {
+          "id": "rolex-submariner-126610lv",
+          "name": "سبز و مشکی",
+          "hex": "#136249",
+          "quantity": 3
+        }
+      ],
+      "soldCount": 0,
+      "isHero": true,
+      "heroOrder": 1,
+      "createdAt": 1797609600000
+    },
+    {
+      "id": 41,
+      "name": "Cosmograph Daytona 126500LN",
+      "slug": "rolex-daytona-126500ln",
+      "brand": "Rolex",
+      "category": 5,
+      "subcategory": 14,
+      "thumbnail": "/images/products/rolex-daytona-126500ln.webp",
+      "images": [
+        "/images/products/rolex-daytona-126500ln.webp",
+        "/images/products/rolex-daytona-126500ln-detail.webp"
+      ],
+      "description": "<p>سه شمارنده با حاشیهٔ مشکی روی صفحهٔ سفید قرار گرفته‌اند. مقیاس روی حلقهٔ سرامیکی برای سنجش سرعت میانگین است.</p><ul><li>قطر ۴۰ میلی‌متر و شیشهٔ سافایر</li><li>کرنوگراف مکانیکی خودکار، کالیبر ۴۱۳۱</li><li>مقاومت در برابر آب تا ۱۰۰ متر</li></ul>",
+      "price": 2300000000,
+      "quantity": 2,
+      "variants": [
+        {
+          "id": "rolex-daytona-126500ln",
+          "name": "سفید و مشکی",
+          "hex": "#F4F2ED",
+          "quantity": 2
+        }
+      ],
+      "soldCount": 0,
+      "isHero": true,
+      "heroOrder": 3,
+      "createdAt": 1797609601000
+    },
+    {
+      "id": 42,
+      "name": "Explorer 40 224270",
+      "slug": "rolex-explorer-224270",
+      "brand": "Rolex",
+      "category": 3,
+      "subcategory": 9,
+      "thumbnail": "/images/products/rolex-explorer-224270.webp",
+      "images": [
+        "/images/products/rolex-explorer-224270.webp",
+        "/images/products/rolex-explorer-224270-detail.webp"
+      ],
+      "description": "<p>اعداد درشت ۳، ۶ و ۹ روی صفحهٔ مشکی و عقربه‌های شب‌تاب، خواندن ساعت را در نور کم آسان می‌کنند.</p><ul><li>قاب ۴۰ میلی‌متری و بند فولادی اویستر</li><li>موتور خودکار ۳۲۳۰، بدون پنجرهٔ تاریخ</li><li>مقاومت در برابر آب تا ۱۰۰ متر</li></ul>",
+      "price": 870000000,
+      "quantity": 4,
+      "variants": [
+        {
+          "id": "rolex-explorer-224270",
+          "name": "مشکی و نقره‌ای",
+          "hex": "#202328",
+          "quantity": 4
+        }
+      ],
+      "soldCount": 0,
+      "isHero": false,
+      "heroOrder": null,
+      "createdAt": 1797609602000
+    },
+    {
+      "id": 43,
+      "name": "Datejust 41 126334",
+      "slug": "rolex-datejust-126334",
+      "brand": "Rolex",
+      "category": 1,
+      "subcategory": 1,
+      "thumbnail": "/images/products/rolex-datejust-126334.webp",
+      "images": [
+        "/images/products/rolex-datejust-126334.webp",
+        "/images/products/rolex-datejust-126334-detail.webp"
+      ],
+      "description": "<p>نور روی بافت شعاعی صفحهٔ آبی تغییر می‌کند. حلقهٔ شیاردار طلای سفید و بند پنج‌تکهٔ جوبیلی جزئیات اصلی این مدل هستند.</p><ul><li>قاب ۴۱ میلی‌متری از فولاد و طلای سفید</li><li>موتور خودکار ۳۲۳۵ و نمایش تاریخ در ساعت ۳</li><li>مقاومت در برابر آب تا ۱۰۰ متر</li></ul>",
+      "price": 1450000000,
+      "quantity": 3,
+      "variants": [
+        {
+          "id": "rolex-datejust-126334",
+          "name": "آبی روشن",
+          "hex": "#375D85",
+          "quantity": 3
+        }
+      ],
+      "soldCount": 0,
+      "isHero": false,
+      "heroOrder": null,
+      "createdAt": 1797609603000
+    },
+    {
+      "id": 44,
+      "name": "G-SHOCK GA-2100-1A1",
+      "slug": "casio-ga-2100-1a1",
+      "brand": "Casio",
+      "category": 3,
+      "subcategory": 21,
+      "thumbnail": "/images/products/casio-ga-2100-1a1.webp",
+      "images": [
+        "/images/products/casio-ga-2100-1a1.webp",
+        "/images/products/casio-ga-2100-1a1-detail.webp"
+      ],
+      "description": "<p>در این جی‌شاک یک‌دست مشکی، نمایشگر دیجیتال کنار عقربه‌ها قرار دارد. محافظ تقویت‌شده با کربن از موتور در برابر ضربه محافظت می‌کند.</p><ul><li>قاب هشت‌ضلعی با عرض ۴۵٫۴ و ضخامت ۱۱٫۸ میلی‌متر</li><li>بند رزینی، ساعت جهانی، کرنومتر و تایمر</li><li>مقاومت در برابر آب تا ۲۰۰ متر</li></ul>",
+      "price": 14800000,
+      "quantity": 12,
+      "variants": [
+        {
+          "id": "casio-ga-2100-1a1",
+          "name": "مشکی مات",
+          "hex": "#21232F",
+          "quantity": 12
+        }
+      ],
+      "soldCount": 0,
+      "isHero": true,
+      "heroOrder": 2,
+      "createdAt": 1797609604000
+    },
+    {
+      "id": 45,
+      "name": "Duro MDV-106-1AV",
+      "slug": "casio-duro-mdv-106-1av",
+      "brand": "Casio",
+      "category": 4,
+      "subcategory": 22,
+      "thumbnail": "/images/products/casio-duro-mdv-106-1av.webp",
+      "images": [
+        "/images/products/casio-duro-mdv-106-1av.webp",
+        "/images/products/casio-duro-mdv-106-1av-detail.webp"
+      ],
+      "description": "<p>عقربهٔ ثانیه‌شمار قرمز روی صفحهٔ مشکی حرکت می‌کند. حلقهٔ چرخان یک‌طرفه برای اندازه‌گیری زمان سپری‌شده است.</p><ul><li>قاب فولادی با عرض ۴۴٫۲ میلی‌متر و بند رزینی</li><li>موتور کوارتز، نمایش تاریخ و دسته‌کوک پیچی</li><li>مقاومت در برابر آب تا ۲۰۰ متر</li></ul>",
+      "price": 9600000,
+      "quantity": 9,
+      "variants": [
+        {
+          "id": "casio-duro-mdv-106-1av",
+          "name": "مشکی",
+          "hex": "#111318",
+          "quantity": 9
+        }
+      ],
+      "soldCount": 0,
+      "isHero": false,
+      "heroOrder": null,
+      "createdAt": 1797609605000
+    },
+    {
+      "id": 46,
+      "name": "EDIFICE EFR-S108D-2AV",
+      "slug": "casio-edifice-efr-s108d-2av",
+      "brand": "Casio",
+      "category": 2,
+      "subcategory": 6,
+      "thumbnail": "/images/products/casio-edifice-efr-s108d-2av.webp",
+      "images": [
+        "/images/products/casio-edifice-efr-s108d-2av.webp",
+        "/images/products/casio-edifice-efr-s108d-2av-detail.webp"
+      ],
+      "description": "<p>صفحهٔ آبی برس‌خورده با قاب هشت‌ضلعی و بند فولادی هماهنگ شده است. بدنهٔ باریک به‌راحتی زیر سرآستین قرار می‌گیرد.</p><ul><li>عرض ۳۹٫۹ میلی‌متر و ضخامت ۷٫۸ میلی‌متر</li><li>شیشهٔ سافایر با پوشش ضدبازتاب و نمایش تاریخ</li><li>وزن ۱۱۰ گرم و مقاومت در برابر آب تا ۱۰۰ متر</li></ul>",
+      "price": 19500000,
+      "quantity": 8,
+      "variants": [
+        {
+          "id": "casio-edifice-efr-s108d-2av",
+          "name": "آبی و نقره‌ای",
+          "hex": "#548BA7",
+          "quantity": 8
+        }
+      ],
+      "soldCount": 0,
+      "isHero": false,
+      "heroOrder": null,
+      "createdAt": 1797609606000
+    },
+    {
+      "id": 47,
+      "name": "Vintage AQ-230A-7D",
+      "slug": "casio-vintage-aq-230a-7d",
+      "brand": "Casio",
+      "category": 1,
+      "subcategory": 3,
+      "thumbnail": "/images/products/casio-vintage-aq-230a-7d.webp",
+      "images": [
+        "/images/products/casio-vintage-aq-230a-7d.webp",
+        "/images/products/casio-vintage-aq-230a-7d-detail.webp"
+      ],
+      "description": "<p>زیر عقربه‌های ظریف صفحهٔ سفید، یک نمایشگر دیجیتال برای زمان دوم یا روز و تاریخ قرار دارد.</p><ul><li>قاب مستطیلی و بند فولادی با قفل قابل تنظیم</li><li>کرنومتر با دقت یک‌صدم ثانیه و زنگ روزانه</li><li>مقاوم در برابر پاشش آب</li></ul>",
+      "price": 6800000,
+      "quantity": 15,
+      "variants": [
+        {
+          "id": "casio-vintage-aq-230a-7d",
+          "name": "سفید و نقره‌ای",
+          "hex": "#D1D5D6",
+          "quantity": 15
+        }
+      ],
+      "soldCount": 0,
+      "isHero": false,
+      "heroOrder": null,
+      "createdAt": 1797609607000
     }
   ],
   "category": [
@@ -771,6 +995,30 @@
       "name": "Artistic",
       "slug": "artistic",
       "category": 6
+    },
+    {
+      "id": 19,
+      "name": "دیجیتال کلاسیک",
+      "slug": "vintage-digital",
+      "category": 1
+    },
+    {
+      "id": 20,
+      "name": "دیجیتال ورزشی",
+      "slug": "sport-digital",
+      "category": 3
+    },
+    {
+      "id": 21,
+      "name": "عقربه‌ای و دیجیتال",
+      "slug": "analog-digital",
+      "category": 3
+    },
+    {
+      "id": 22,
+      "name": "ورزش‌های آبی",
+      "slug": "water-sports",
+      "category": 4
     }
   ],
   "reviews": [],

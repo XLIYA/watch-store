@@ -1,4 +1,6 @@
-const baseURL = process.env.NEXT_PUBLIC_API_BASE_URL;
+const previewOrigin = process.env.NEXT_PUBLIC_PREVIEW_ORIGIN;
+const baseURL = process.env.NEXT_PUBLIC_API_BASE_URL ||
+  (previewOrigin && (typeof window === "undefined" ? previewOrigin : window.location.origin));
 if (!baseURL) throw new Error("NEXT_PUBLIC_API_BASE_URL is not defined");
 const apiOrigin = new URL(baseURL);
 if (!["http:", "https:"].includes(apiOrigin.protocol))

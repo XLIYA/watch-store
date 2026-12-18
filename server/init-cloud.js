@@ -1,12 +1,12 @@
-const { Pool } = require('pg');
+const { pool, previewOnly } = require('./catalog');
 const fs = require('node:fs');
 const path = require('node:path');
 const { randomBytes, scryptSync } = require('node:crypto');
 
 /** فقط اولین استقرار را seed می‌کند؛ اجرای دوباره هرگز سفارش یا موجودی نسخهٔ آنلاین را بازنویسی نمی‌کند. */
 async function initialize() {
+  if (previewOnly) return;
   if (!process.env.DATABASE_URL) throw new Error('DATABASE_URL is required');
-  const pool = new Pool({ connectionString: process.env.DATABASE_URL });
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
@@ -23,6 +23,7 @@ async function initialize() {
       const passwordSalt = randomBytes(16).toString('hex');
       const rest = { ...user };
       delete rest.password;
+      if (process.env.CLOUD_ADMIN_USERNAME) rest.username = process.env.CLOUD_ADMIN_USERNAME.trim();
       return { ...rest, passwordSalt, passwordHash: scryptSync(process.env.CLOUD_ADMIN_PASSWORD, passwordSalt, 64).toString('hex') };
     });
     if (!state.users.length) throw new Error('Admin user missing');
