@@ -1,108 +1,93 @@
-# خانهٔ ساعت
+<p align="center">
+  <img src="./public/brand-mark.svg" width="62" height="62" alt="">
+</p>
 
-فروشگاه ساعت فارسی با رابط راست‌به‌چپ، پنل مدیریت، سبد خرید، ثبت سفارش و تجربهٔ پرو ساعت روی مچ نمونه.
+<h1 align="center">Watch Store · خانهٔ ساعت</h1>
 
-نسخهٔ آنلاین: https://watch-store-nu-ten.vercel.app
+<p align="center">
+  A Persian, right-to-left watch store built with Next.js, TypeScript and PostgreSQL.<br>
+  Explore 226 watches, compare three side by side and preview twelve on a sample wrist.
+</p>
 
-## امکانات
+<p align="center">
+  <a href="https://watch-store-nu-ten.vercel.app/"><strong>Visit the store</strong></a> &nbsp; · &nbsp;
+  <a href="https://watch-store-nu-ten.vercel.app/collections/all">All watches</a> &nbsp; · &nbsp;
+  <a href="https://watch-store-nu-ten.vercel.app/try-on">Wrist preview</a> &nbsp; · &nbsp;
+  <a href="https://github.com/XLIYA/watch-store/releases/latest">Release notes</a> &nbsp; · &nbsp;
+  <a href="./README.fa.md" lang="fa">راهنمای فارسی</a>
+</p>
 
-- کاتالوگ، مجموعه‌ها و گروه‌ها با فیلتر قیمت، جستجو و صفحه‌بندی
-- جزئیات محصول، انتخاب رنگ، کنترل موجودی و نمای نزدیک تصاویر
-- علاقه‌مندی‌های محلی، مقایسهٔ سه ساعت و راهنمای انتخاب
-- پرو ۱۲ مدل روی مچ ثابت با انتخاب تصویری و ورق‌زدن
-- سبد خرید، فرم نشانی، نقشه و پیشنهاد آدرس قابل‌ویرایش
-- بازه‌های تحویل با کنترل ظرفیت و اعتبارسنجی سمت سرور
-- جریان پرداخت نمایشی با وضعیت موفق، ناموفق و انقضای نشست؛ بدون اتصال به شبکهٔ بانکی
-- مدیریت محصولات، موجودی رنگ‌ها، سفارش‌ها و نمودارهای داشبورد
-- احراز هویت ادمین با کوکی HttpOnly و تمدید access token
+[![Dark storefront with a green-bezel watch, Persian typography and a gold theme switch](./docs/screenshots/storefront.jpg)](https://watch-store-nu-ten.vercel.app/)
 
-## فناوری‌ها
+## A quick tour
 
-Next.js App Router، React، TypeScript، Tailwind CSS، shadcn/ui، TanStack Query، Axios، Redux Toolkit، React Hook Form، Zod، Embla Carousel، Leaflet، Tiptap و Recharts.
+| [Preview a watch on the wrist](https://watch-store-nu-ten.vercel.app/try-on) | [Explore the Junghans Max Bill](https://watch-store-nu-ten.vercel.app/product/75) |
+| :--- | :--- |
+| [![Light theme with a sample wrist and twelve watch choices](./docs/screenshots/try-on.jpg)](https://watch-store-nu-ten.vercel.app/try-on) | [![Dark product page with a yellow dial and Persian product details](./docs/screenshots/product.jpg)](https://watch-store-nu-ten.vercel.app/product/75) |
+| Switch models to see how the dial and strap look on the same wrist. The preview uses a fixed photo and needs no camera. | Zoom in on the dial, pick a color and add it to the cart. Change the theme and refresh to see what the browser remembers. |
 
-قرارداد API با JSON Server و Express پیاده‌سازی شده است. اجرای محلی از server/db.json و server/uploads استفاده می‌کند. در Vercel داده‌ها، نشست‌ها و فایل‌های آپلودی در PostgreSQL ذخیره می‌شوند.
+1. **Find a shortlist.** Open the [watch finder](https://watch-store-nu-ten.vercel.app/finder) and narrow the six collections and 22 groups by price. Save favorites with the heart icon.
+2. **Compare the details.** Select the scales icon on up to three cards, then [show only the differences](https://watch-store-nu-ten.vercel.app/compare).
+3. **Try checkout locally.** Place a pin on the map, pick a delivery slot and follow a simulated payment through to the order result. The server checks availability, prices and slot capacity before accepting the order.
 
-## اجرای محلی
+> [!NOTE]
+> This is a portfolio demo. Prices in tomans and inventory are illustrative. Payments are simulated. Use fictional contact and delivery details when testing.
 
-پیش‌نیاز: Node.js 22 یا جدیدتر و npm.
+## How it works
 
-```bash
+| Area | Implementation |
+| --- | --- |
+| [Storefront](./src/app/%28store%29) | Next.js App Router and React 19 render the Persian interface. Tailwind CSS and shadcn/ui share the same light and dark palette. |
+| [Catalog](./server/catalog.js) | A server render reads products, categories and groups together. Public catalog reads avoid the order write lock. |
+| [Shopping and admin](./src/app/admin) | Redux Toolkit manages the cart. TanStack Query backs admin views for products, stock by color, fulfillment and dashboard charts. |
+| [Orders](./server/orders.js) | Order lines retain the purchased name, color and price. The API checks stock and [delivery capacity](./server/delivery-capacity.js) and handles repeated submissions. |
+| [Storage](./server/cloud-handler.js) | The local API uses Express and JSON Server. The Vercel deployment persists store data, sessions and uploads in PostgreSQL. |
+
+## Run locally
+
+Use Node.js 22 or later and npm. From a new checkout, install both sets of dependencies and copy the example files. The copy step works in PowerShell and Bash. It stops if a destination already exists.
+
+```sh
+git clone https://github.com/XLIYA/watch-store.git
+cd watch-store
 npm ci
 npm ci --prefix server
+node -e "const fs = require('node:fs')
+fs.copyFileSync('.env.example', '.env.local', fs.constants.COPYFILE_EXCL)
+fs.copyFileSync('server/.env.example', 'server/.env', fs.constants.COPYFILE_EXCL)"
 ```
 
-از `.env.example` یک فایل `.env.local` بسازید:
+Start the API with `npm run backend`. In a second terminal, run `npm run dev` and open [localhost:3000](http://localhost:3000). The API listens on port 3002. Local writes change `server/db.json` and `server/uploads`, so review your working tree after testing.
 
-```dotenv
-NEXT_PUBLIC_API_BASE_URL=http://localhost:3002
-```
+<details>
+<summary><strong>Local admin, checks and production build</strong></summary>
 
-از `server/.env.example` یک فایل `server/.env` بسازید. برای `AUTH_JWT_SECRET` و `AUTH_REFRESH_SECRET` دو مقدار تصادفی متفاوت تنظیم کنید؛ این فایل‌ها را کامیت نکنید. برای ورود محلی می‌توانید در همین فایل مقادیر LOCAL_ADMIN_USERNAME و LOCAL_ADMIN_SALT و LOCAL_ADMIN_HASH را تنظیم کنید. مقدار salt یک رشتهٔ تصادفی هگز و هش، خروجی ۶۴ بایتی scrypt با همان رشته به صورت هگز است. با این تنظیمات حساب محلی جایگزین حساب نمونه می‌شود.
+For a private local admin, set `LOCAL_ADMIN_USERNAME`, `LOCAL_ADMIN_SALT` and `LOCAL_ADMIN_HASH` in `server/.env`. Use a random hex salt and the hex encoding of a 64-byte scrypt result with that salt string. Restart the backend and open [admin login](http://localhost:3000/admin/login). See [authentication](./server/auth.js) for the exact check.
 
-در دو ترمینال جدا اجرا کنید:
+Local sessions use new keys at startup unless you set two independent random values for `AUTH_JWT_SECRET` and `AUTH_REFRESH_SECRET`. Keep credentials out of Git.
 
-```bash
-npm run backend
-```
-
-```bash
-npm run dev
-```
-
-فروشگاه: `http://localhost:3000` — ورود مدیریت: `http://localhost:3000/admin/login`.
-
-## کنترل کیفیت و ساخت
-
-```bash
+```sh
 npm run lint
 npm run build
+npx tsc --noEmit
 npm run start
 ```
 
-سرور API باید هنگام استفاده از صفحات متصل به داده در دسترس باشد. `npm run start` فقط برنامهٔ Next.js را اجرا می‌کند.
+Keep the API running. Stop the development frontend before starting the production build on the same port.
 
-## ساختار
+</details>
 
-| مسیر | مسئولیت |
-| --- | --- |
-| `src/app` | مسیرها، صفحات فروشگاه و مدیریت |
-| `src/components` | کنترل‌های مشترک و بخش‌های رابط |
-| `src/features` | منطق دامنه، اعتبارسنجی و انتخاب محصولات |
-| `src/services` | قراردادهای درخواست و کلاینت مشترک API |
-| `src/config` | تنظیمات API و پرو ساعت |
-| `shared` | قواعد مشترک فرانت و سرور |
-| `server` | ورود، محصولات، سفارش، ظرفیت تحویل و پرداخت |
-| `public/images` | تصاویر عمومی فروشگاه |
+<details>
+<summary><strong>Vercel and PostgreSQL</strong></summary>
 
-## تصاویر محصولات و پرو
+Connect the repository to Vercel and provide a PostgreSQL connection in `DATABASE_URL`. Set `NEXT_PUBLIC_API_BASE_URL` and `STORE_ORIGIN` to the HTTPS storefront origin without a trailing slash. Supply separate, private `AUTH_JWT_SECRET` and `AUTH_REFRESH_SECRET` values.
 
-کاتالوگ اولیه ۲۶ محصول دارد. منبع مشخصات و هر دو تصویر هشت مدل اضافه‌شده از کاسیو و رولکس در `server/catalog-sources.json` ثبت شده است. قیمت‌ها به تومان و موجودی‌ها برای نمایش فروشگاه نمونه‌اند.
+For the first deployment, set `CLOUD_ADMIN_USERNAME` and `CLOUD_ADMIN_PASSWORD`. The [build command](./vercel.json) runs the [initializer](./server/init-cloud.js) before Next.js. It hashes the password and seeds an empty store once. Remove the bootstrap password after initialization. Later builds preserve existing store data, so changes to the seed require a separate import.
 
-هر محصول تصویر اصلی اختصاصی دارد. شناسهٔ محصولات ثابت می‌ماند تا لینک‌ها و سفارش‌های تاریخی تغییر نکنند. اطلاعات نام، قیمت و رنگ سفارش‌ها به‌صورت snapshot نگهداری می‌شود.
+A Vercel preview without `NEXT_PUBLIC_API_BASE_URL` uses the public sample catalog. Use an isolated database and separate credentials to test sign-in and order writes in a preview.
 
-تصاویر پرو در `public/images/try-on/watches` قرار دارند. اتصال نام فایل به شناسهٔ محصول و محل قرارگیری روی مچ در `src/config/try-on.json` تنظیم می‌شود. نام ترتیبی عکس، به‌تنهایی شناسهٔ محصول نیست. محدودهٔ پیکسل‌های قابل‌مشاهده برای تصاویر جدید باید تنظیم شود تا حاشیهٔ شفاف باعث اختلاف اندازه نشود.
+</details>
 
-پرو از تصویر دست ثابت و ماسک استفاده می‌کند؛ نیاز به دوربین ندارد و اندازهٔ واقعی ساعت روی دست کاربر را محاسبه نمی‌کند.
+## Catalog and photography
 
-## استقرار روی Vercel
-
-اگر در محیط Preview مقدار `NEXT_PUBLIC_API_BASE_URL` تنظیم نشده باشد، ویترین از اطلاعات عمومی نمونه استفاده می‌کند. در این حالت اتصال به دیتابیس فروشگاه، ورود مدیر و ثبت سفارش غیرفعال است. برای آزمون کامل در Preview، تنظیمات API، نشست و دیتابیس مستقل همان محیط را فراهم کنید.
-
-فروشگاه و API در یک پروژهٔ Next.js مستقر می‌شوند. مسیرهای API در `next.config.ts` به تابع `/api/backend/[...path]` بازنویسی می‌شوند؛ کوکی‌های ورود روی دامنهٔ فروشگاه باقی می‌مانند.
-
-1. پروژه را به Vercel متصل کنید و از Marketplace دیتابیس Neon بسازید. اتصال باید `DATABASE_URL` را در محیط Production تنظیم کند.
-2. `NEXT_PUBLIC_API_BASE_URL` و `STORE_ORIGIN` را برابر آدرس HTTPS فروشگاه، بدون اسلش پایانی، قرار دهید.
-3. برای `AUTH_JWT_SECRET` و `AUTH_REFRESH_SECRET` دو مقدار تصادفی متفاوت و خصوصی تنظیم کنید.
-4. برای اولین استقرار، نام کاربری مدیر را در CLOUD_ADMIN_USERNAME و رمز جدید را در متغیر خصوصی `CLOUD_ADMIN_PASSWORD` قرار دهید. اسکریپت راه‌اندازی آن را با scrypt و salt مستقل هش می‌کند؛ رمز محلی به نسخهٔ عمومی منتقل نمی‌شود.
-5. `vercel --prod` را اجرا کنید. فرمان ساخت در `vercel.json` ابتدا جدول‌ها و دادهٔ اولیه را ایجاد می‌کند، سپس Next.js را می‌سازد. اجرای مجدد، دیتابیس آنلاین را بازنویسی نمی‌کند.
-6. پس از راه‌اندازی موفق، `CLOUD_ADMIN_PASSWORD` را از محیط Vercel حذف کنید؛ ورود از هش ذخیره‌شده استفاده می‌کند. بازنشانی رمز با به‌روزرسانی هش و salt و لغو نشست‌ها انجام می‌شود، نه تغییر دادهٔ seed.
-
-### روش ذخیره‌سازی
-
-`server/cloud-handler.js` برای عملیات تغییر داده و درخواست‌های مرتبط با سفارش و نشست، سطر `store_state` را با `SELECT ... FOR UPDATE` قفل می‌کند. مسیرهای موجود روی یک snapshot حافظه‌ای کار می‌کنند؛ سپس داده‌ها و نشست‌ها پیش از ارسال پاسخ در همان تراکنش ثبت می‌شوند. خطای ذخیره، پاسخ موفق تولید نمی‌کند. به این ترتیب نمونه‌های مختلف سرور نمی‌توانند یک موجودی یا بازهٔ تحویل را هم‌زمان بفروشند.
-
-صفحات خانه، فروشگاه، پرو و جزئیات محصول در سرور با یک خواندن از `server/catalog.js` فقط محصولات و گروه‌ها را می‌گیرند. درخواست‌های عمومی خواندن محصول، گروه، نظر و فایل هم تراکنش فقط‌خواندنی دارند و سطر فروشگاه را بازنویسی نمی‌کنند. برای ترافیک بالا باید محصولات، سفارش‌ها، نشست‌ها و ظرفیت به جدول‌های مستقل و قفل‌های ریزتر منتقل شوند. تصاویر JPEG آپلودی، با محدودیت حجم مشترک فرم و سرور، به‌صورت bytea در جدول `store_files` نگهداری می‌شوند؛ با رشد تعداد فایل‌ها، object storage مناسب‌تر است.
-
-در ابر هیچ سفارش یا نشست جدیدی به دیسک محلی یا `/tmp` وابسته نیست. تصاویر ثابت همراه پروژه منتشر می‌شوند. فایل‌های `.env` و نسخه‌های پشتیبان نباید کامیت شوند یا در `public` قرار بگیرند. محیط Preview باید دیتابیس مستقل داشته باشد.
-
-پرداخت پروژه به بانک متصل نیست و برداشت وجه انجام نمی‌دهد. برای پرداخت واقعی، ایجاد تراکنش و تأیید مبلغ باید در سرور با API رسمی ارائه‌دهندهٔ پرداخت جایگزین شود.
+The [seed catalog](./server/db.json) contains 226 products. The [source list](./server/catalog-sources.json) records product and image links for 208 models, including the 200 additions in v0.7.0. The [wrist configuration](./src/config/try-on.json) maps twelve images to product IDs and placement settings. Photos and trademarks belong to their respective owners. Check reuse rights before republishing assets.
