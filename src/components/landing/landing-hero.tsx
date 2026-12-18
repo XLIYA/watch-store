@@ -108,8 +108,8 @@ export function LandingHero({ products }: { products: Product[] }) {
             </div>
           )}
           {products.length > 1 && (
-            <div className="mt-6 flex items-center justify-between gap-4">
-              <div className="flex gap-2">
+            <div className="mt-6 flex flex-wrap items-center justify-between gap-4">
+              <div className="flex max-w-full flex-wrap gap-2">
                 {products.map((item, i) => (
                   <Button
                     key={item.id}
@@ -119,7 +119,7 @@ export function LandingHero({ products }: { products: Product[] }) {
                     aria-pressed={active === i}
                     onClick={() => setIndex(i)}
                     className={
-                      "relative size-12 overflow-hidden rounded-xl border p-0 transition-opacity " +
+                      "relative size-10 overflow-hidden rounded-xl border bg-ivory p-0 sm:size-12 transition-opacity " +
                       (active === i
                         ? "border-gold-light opacity-100"
                         : "border-white/20 opacity-45 hover:opacity-100")
@@ -130,12 +130,12 @@ export function LandingHero({ products }: { products: Product[] }) {
                       alt=""
                       fill
                       sizes="48px"
-                      className="object-cover"
+                      className="object-contain"
                     />
                   </Button>
                 ))}
               </div>
-              <div className="flex items-center gap-3">
+              <div className="ms-auto flex items-center gap-3">
                 <span className="text-xs text-white/60">
                   {formatNumber(active + 1)} / {formatNumber(products.length)}
                 </span>
