@@ -11,7 +11,7 @@ import { toPaginatedResult } from "@/services/api/pagination";
 import { CatalogSidebar } from "@/components/store/catalog-sidebar";
 import { ProductCard } from "@/components/store/product-card";
 import {
-  categoryHref,
+  groupHref,
   collectionPageHref,
   paginationWindow,
 } from "@/features/catalog/catalog-navigation";
@@ -40,12 +40,11 @@ export default async function CollectionPage({
     getCatalog(),
   ]);
   const group = groups.find((item) => item.slug === categorySlug);
-  if (!group) {
-    const parent = categories.find((item) => item.slug === categorySlug);
-    if (parent) redirect(categoryHref(parent.slug));
-    notFound();
-  }
-  const parent = categories.find((item) => item.id === group.category);
+  const parent = group
+    ? categories.find((item) => item.id === group.category)
+    : categories.find((item) => item.slug === categorySlug);
+  if (!parent && categorySlug !== "all") notFound();
+  const title = group?.name ?? parent?.name ?? "همهٔ ساعت‌ها";
   const requestedPage = Number(query.page ?? 1);
   const page =
     Number.isSafeInteger(requestedPage) && requestedPage > 0
@@ -54,7 +53,7 @@ export default async function CollectionPage({
   const sort =
     sorting.find((option) => option.value === query.sort)?.value ?? "newest";
   const matching = products
-    .filter((p) => p.category === group.category && p.subcategory === group.id)
+    .filter((p) => (!parent || p.category === parent.id) && (!group || p.subcategory === group.id))
     .sort((a, b) => {
       switch (sort) {
         case "popular": return b.soldCount - a.soldCount;
@@ -72,7 +71,7 @@ export default async function CollectionPage({
   );
   if (page > Math.max(1, result.totalPages))
     redirect(
-      collectionPageHref(group.slug, Math.max(1, result.totalPages), sort),
+      collectionPageHref(categorySlug, Math.max(1, result.totalPages), sort),
     );
   return (
     <main className="site-container py-10 md:py-16">
@@ -82,14 +81,18 @@ export default async function CollectionPage({
       >
         <Link href="/shop">فروشگاه</Link>
         <span>/</span>
-        <span>{parent?.name}</span>
-        <span>/</span>
-        <span className="text-foreground">{group.name}</span>
+        {group && parent && (
+          <>
+            <Link href={groupHref(parent.slug)}>{parent.name}</Link>
+            <span>/</span>
+          </>
+        )}
+        <span className="text-foreground">{title}</span>
       </nav>
       <header className="mb-12 flex flex-wrap items-end justify-between gap-6">
         <div>
           <p className="section-kicker mb-4">انتخابی برای هر لحظه</p>
-          <h1 className="editorial-title">{group.name}</h1>
+          <h1 className="editorial-title">{title}</h1>
         </div>
         <p className="text-sm text-muted-foreground">
           {formatNumber(result.total)} ساعت در این مجموعه
@@ -100,19 +103,19 @@ export default async function CollectionPage({
           <CatalogSidebar
             categories={categories}
             groups={groups}
-            activeId={group.id}
+            activeSlug={categorySlug}
           />
-          <section aria-label={`ساعت‌های ${group.name}`}>
+          <section aria-label={`ساعت‌های ${title}`}>
             <nav
               aria-label="مرتب‌سازی محصولات"
-              className="mb-7 flex flex-wrap gap-2"
+              className="mb-7 grid grid-cols-2 gap-2 sm:flex sm:flex-wrap"
             >
               {sorting.map((option) => (
                 <CollectionNavigationLink
                   key={option.value}
-                  href={collectionPageHref(group.slug, 1, option.value)}
+                  href={collectionPageHref(categorySlug, 1, option.value)}
                   aria-current={sort === option.value ? "true" : undefined}
-                  className={`rounded-md border px-4 py-2 text-xs ${sort === option.value ? "border-primary bg-primary text-primary-foreground" : "border-border hover:bg-secondary"}`}
+                  className={`rounded-md border px-4 py-3 text-center text-xs transition-colors sm:py-2 ${sort === option.value ? "border-primary bg-primary text-primary-foreground" : "border-border hover:bg-secondary"}`}
                 >
                   {option.label}
                 </CollectionNavigationLink>
@@ -120,8 +123,8 @@ export default async function CollectionPage({
             </nav>
             {result.data.length ? (
               <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-3">
-                {result.data.map((product) => (
-                  <ProductCard key={product.id} product={product} />
+                {result.data.map((product, index) => (
+                  <ProductCard key={product.id} product={product} priority={index === 0} />
                 ))}
               </div>
             ) : (
@@ -132,7 +135,7 @@ export default async function CollectionPage({
                 </p>
               </div>
             )}
-            {
+            {result.totalPages > 1 && (
               <nav
                 aria-label="صفحه‌بندی محصولات"
                 className="mt-10 flex flex-wrap items-center justify-center gap-2"
@@ -142,7 +145,7 @@ export default async function CollectionPage({
                 {page > 1 ? (
                   <Button asChild variant="outline">
                     <CollectionNavigationLink
-                      href={collectionPageHref(group.slug, page - 1, sort)}
+                      href={collectionPageHref(categorySlug, page - 1, sort)}
                     >
                       قبلی
                     </CollectionNavigationLink>
@@ -164,7 +167,7 @@ export default async function CollectionPage({
                       >
                         <CollectionNavigationLink
                           aria-current={value === page ? "page" : undefined}
-                          href={collectionPageHref(group.slug, value, sort)}
+                          href={collectionPageHref(categorySlug, value, sort)}
                         >
                           {formatNumber(value)}
                         </CollectionNavigationLink>
@@ -175,7 +178,7 @@ export default async function CollectionPage({
                 {page < result.totalPages ? (
                   <Button asChild variant="outline">
                     <CollectionNavigationLink
-                      href={collectionPageHref(group.slug, page + 1, sort)}
+                      href={collectionPageHref(categorySlug, page + 1, sort)}
                     >
                       بعدی
                     </CollectionNavigationLink>
@@ -186,7 +189,7 @@ export default async function CollectionPage({
                   </Button>
                 )}
               </nav>
-            }
+            )}
           </section>
         </div>
       </CollectionNavigation>
