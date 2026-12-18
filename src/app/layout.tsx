@@ -1,6 +1,7 @@
 import { brand } from "@/config/brand";
 import type { Metadata } from "next";
 
+import localFont from "next/font/local";
 import { Cormorant_Garamond, Geist_Mono } from "next/font/google";
 
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -11,8 +12,24 @@ import { StoreProvider } from "@/store/store-provider";
 import "@fontsource-variable/estedad/wght.css";
 import "./globals.css";
 
+// Preload only the two subsets used above the fold. Fontsource still provides
+// extended Latin and Vietnamese on demand.
+const estedadArabic = localFont({
+  src: "../../node_modules/@fontsource-variable/estedad/files/estedad-arabic-wght-normal.woff2",
+  variable: "--font-estedad-arabic",
+  weight: "100 900",
+  adjustFontFallback: false,
+});
+const estedadLatin = localFont({
+  src: "../../node_modules/@fontsource-variable/estedad/files/estedad-latin-wght-normal.woff2",
+  variable: "--font-estedad-latin",
+  weight: "100 900",
+  adjustFontFallback: false,
+});
+
 const cormorant = Cormorant_Garamond({
   subsets: ["latin"],
+  preload: false,
   weight: ["400", "500", "600", "700"],
   variable: "--font-cormorant",
   display: "swap",
@@ -20,6 +37,7 @@ const cormorant = Cormorant_Garamond({
 
 const geistMono = Geist_Mono({
   subsets: ["latin"],
+  preload: false,
   variable: "--font-geist-mono",
   display: "swap",
 });
@@ -36,7 +54,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="fa" dir="rtl">
+    <html lang="fa" dir="rtl" className={`${estedadLatin.variable} ${estedadArabic.variable}`}>
       <body className={`${cormorant.variable} ${geistMono.variable}`}>
         {/*
          * هدف:

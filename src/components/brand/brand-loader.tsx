@@ -1,6 +1,6 @@
 export function BrandLoader() {
     return (
-        <div className="fixed inset-0 z-[100] flex min-h-dvh items-center justify-center bg-white text-ink">
+        <div role="status" className="fixed inset-0 z-[100] flex min-h-dvh items-center justify-center bg-white text-ink">
             <div className="flex flex-col items-center">
                 <p
                     dir="ltr"

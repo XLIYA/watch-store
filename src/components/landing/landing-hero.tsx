@@ -2,6 +2,7 @@
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { LoadingImage } from "@/components/common/loading-image";
 import { ArrowLeft, ArrowRight, ArrowUpLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { formatPrice, formatNumber } from "@/lib/format";
@@ -76,11 +77,12 @@ export function LandingHero({ products }: { products: Product[] }) {
           {product ? (
             <div key={product.id} className="hero-arrive relative">
               <div className="group relative aspect-square overflow-hidden rounded-t-[46%] rounded-b-3xl bg-ivory shadow-2xl">
-                <Image
+                <LoadingImage
                   src={product.thumbnail}
                   alt={product.name}
                   fill
                   priority
+                  fetchPriority="high"
                   sizes="(max-width:1024px) 90vw,48vw"
                   className="object-contain p-8 mix-blend-multiply transition-transform duration-1000 group-hover:scale-105 group-hover:-rotate-3"
                 />
@@ -129,6 +131,7 @@ export function LandingHero({ products }: { products: Product[] }) {
                       src={item.thumbnail}
                       alt=""
                       fill
+                      fetchPriority="low"
                       sizes="48px"
                       className="object-contain"
                     />

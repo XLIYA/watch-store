@@ -33,6 +33,7 @@ export function SelectionLinks() {
           className="relative size-9 sm:size-10"
         >
           <Link
+            prefetch={false}
             href={href}
             aria-label={`${title}، ${formatNumber(ids.length)} ساعت`}
           >

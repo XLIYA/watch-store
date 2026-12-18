@@ -1,7 +1,7 @@
 "use client";
 import { ImageCloseup } from "./image-closeup";
 
-import Image from "next/image";
+import { LoadingImage } from "@/components/common/loading-image";
 
 import {
   Carousel,
@@ -77,11 +77,12 @@ export function ProductGallery({ images, productName }: ProductGalleryProps) {
           <CarouselItem key={`${image}-${index}`} className="basis-full pl-0">
             <div className="relative aspect-[4/5] w-full overflow-hidden bg-secondary">
               <ImageCloseup src={image} name={productName} />
-              <Image
+              <LoadingImage
                 src={image}
                 alt={`${productName} - تصویر ${index + 1}`}
                 fill
                 priority={index === 0}
+                fetchPriority={index === 0 ? "high" : "low"}
                 draggable={false}
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 className="select-none object-contain p-6 mix-blend-multiply"

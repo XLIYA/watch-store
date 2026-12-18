@@ -6,7 +6,7 @@ import { CollectionCarousel } from "@/components/store/collection-carousel";
 
 import { getCatalog } from "@/services/catalog.service";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 /** تمام گروه‌ها قابل دسترسی‌اند، اما ویترین شش‌تایی فقط برای انتخاب ادمین ساخته می‌شود؛ گروه غیرمنتخب مخفی از فروش نیست. */
 export default async function ShopPage() {
   const { categories, groups, products } = await getCatalog();

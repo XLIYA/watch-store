@@ -58,9 +58,9 @@
   --color-forest: var(--forest);
   --color-forest-light: var(--forest-light);
 
-  --font-sans: "Estedad Variable", sans-serif;
+  --font-sans: var(--font-estedad-latin), var(--font-estedad-arabic), "Estedad Variable", sans-serif;
   --font-mono: var(--font-geist-mono);
-  --font-heading: "Estedad Variable", sans-serif;
+  --font-heading: var(--font-estedad-latin), var(--font-estedad-arabic), "Estedad Variable", sans-serif;
 
   --radius-sm: calc(var(--radius) * 0.65);
   --radius-md: calc(var(--radius) * 0.85);

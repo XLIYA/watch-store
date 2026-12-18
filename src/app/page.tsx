@@ -2,14 +2,14 @@ import { TryOnTeaser } from "@/components/store/try-on-teaser";
 import { ExperienceIntro } from "@/components/store/experience-intro";
 import { uiConfig } from "@/config/ui";
 import Link from "next/link";
-import { StoreHeader } from "@/components/layout/store-header";
+import { SiteHeader } from "@/components/layout/site-header";
 import { SiteFooter } from "@/components/layout/site-footer";
 import { LandingHero } from "@/components/landing/landing-hero";
 import { CollectionStory } from "@/components/landing/collection-story";
 import { CollectionCarousel } from "@/components/store/collection-carousel";
 import { ScrollReveal } from "@/components/common/scroll-reveal";
 import { getCatalog } from "@/services/catalog.service";
-export const dynamic = "force-dynamic";
+export const revalidate = 60;
 /** لندینگ روایت برند است؛ مجموعه‌های landingEnabled معرفی می‌شوند و کاتالوگ کامل در shop می‌ماند. */
 export default async function LandingPage() {
   const { categories, products } = await getCatalog();
@@ -28,7 +28,7 @@ export default async function LandingPage() {
   }));
   return (
     <>
-      <StoreHeader />
+      <SiteHeader initialCategories={categories} />
       <main>
         <LandingHero products={heroProducts} />
         <ExperienceIntro />

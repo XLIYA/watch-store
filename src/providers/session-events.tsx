@@ -14,13 +14,14 @@ import {
   SESSION_CHANNEL,
   SESSION_ENDED_EVENT,
 } from "@/services/api/api-client";
-import { removeLegacyTokens } from "@/services/auth.service";
+import { removeLegacyTokens, setSessionHint } from "@/services/auth.service";
 
 export function SessionEvents() {
   const client = useQueryClient();
   useEffect(() => {
     removeLegacyTokens();
     const clearPrivateData = () => {
+      setSessionHint(false);
       // cart عمومی باقی می‌ماند؛ درخواست دیررس ادمین اجازهٔ پرکردن دوبارهٔ cache را ندارد.
       void client.cancelQueries({ queryKey: ["admin"] });
       client.removeQueries({ queryKey: ["admin"] });
