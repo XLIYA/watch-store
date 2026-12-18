@@ -3,7 +3,6 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // parser نسخهٔ جدید ESM است؛ bundling مانع require مستقیم آن در runtime تابع ابری می‌شود.
   transpilePackages: ["sanitize-html", "htmlparser2"],
-  outputFileTracingIncludes: { '/*': ['./public/images/try-on/**/*'] },
   async rewrites() {
     if (!process.env.DATABASE_URL) return [];
     return ['products', 'category', 'subcategory', 'reviews', 'orders', 'dashboard', 'delivery', 'payments', 'upload', 'files',
