@@ -138,7 +138,7 @@ export function WristPreview({
           >
             {item.product.name}
           </h2>
-          <p className="mt-4 text-lg text-forest">
+          <p className="mt-4 text-lg text-highlight">
             {formatPrice(item.product.price)} تومان
           </p>
         </div>

@@ -123,7 +123,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   {category ? (
                     <Link
                       href={categoryHref(category.slug)}
-                      className="rounded-full border border-forest/20 bg-forest/5 px-4 py-2 text-forest transition-colors hover:bg-forest/10"
+                      className="rounded-full border border-highlight/20 bg-forest/5 px-4 py-2 text-highlight transition-colors hover:bg-forest/10"
                     >
                       {category.name}
                     </Link>
@@ -136,7 +136,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   {subcategory ? (
                     <Link
                       href={groupHref(subcategory.slug)}
-                      className="rounded-full border border-forest/20 px-4 py-2 text-forest underline-offset-4 transition-colors hover:bg-forest/5 hover:underline"
+                      className="rounded-full border border-highlight/20 px-4 py-2 text-highlight underline-offset-4 transition-colors hover:bg-forest/5 hover:underline"
                     >
                       {subcategory.name} ↖
                     </Link>
@@ -188,7 +188,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 >
                   <h2
                     id="product-description"
-                    className="mb-4 text-base font-medium text-forest"
+                    className="mb-4 text-base font-medium text-highlight"
                   >
                     دربارهٔ این ساعت
                   </h2>

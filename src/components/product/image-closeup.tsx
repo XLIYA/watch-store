@@ -24,7 +24,7 @@ export function ImageCloseup({ src, name }: { src: string; name: string }) {
       <DialogTrigger asChild>
         <Button
           variant="outline"
-          className="absolute bottom-4 right-4 z-10 bg-card/95 shadow-sm"
+          className="absolute bottom-4 right-4 z-10 bg-card/95 shadow-sm dark:bg-card/95 dark:hover:bg-secondary"
         >
           <ZoomIn />
           نمای نزدیک
@@ -68,7 +68,7 @@ export function ImageCloseup({ src, name }: { src: string; name: string }) {
           </span>
         </div>
         <div
-          className="h-[55dvh] overflow-auto rounded-xl border bg-secondary"
+          className="h-[55dvh] overflow-auto rounded-xl border bg-secondary dark:bg-[#ded9cc]"
           tabIndex={0}
           aria-label="تصویر قابل جابه‌جایی"
         >

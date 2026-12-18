@@ -216,7 +216,7 @@ export function SelectedProducts({
                       </div>
                       <Link
                         href={`/product/${p.id}`}
-                        className="font-medium leading-7 hover:text-forest"
+                        className="font-medium leading-7 hover:text-highlight"
                       >
                         {p.name}
                       </Link>
