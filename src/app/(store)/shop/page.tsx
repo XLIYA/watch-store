@@ -1,19 +1,22 @@
 import { TryOnTeaser } from "@/components/store/try-on-teaser";
 import { ExperienceIntro } from "@/components/store/experience-intro";
-import { getCategories, getSubcategories } from "@/services/categories.service";
+import rules from "../../../../shared/product-rules.json";
 import { CategoryProductSection } from "@/components/store/category-product-section";
 import { CollectionCarousel } from "@/components/store/collection-carousel";
 
-import { getFeaturedCollections } from "@/services/catalog.service";
+import { getCatalog } from "@/services/catalog.service";
 
 export const dynamic = "force-dynamic";
 /** تمام گروه‌ها قابل دسترسی‌اند، اما ویترین شش‌تایی فقط برای انتخاب ادمین ساخته می‌شود؛ گروه غیرمنتخب مخفی از فروش نیست. */
 export default async function ShopPage() {
-  const [categories, groups] = await Promise.all([
-    getCategories(),
-    getSubcategories(),
-  ]);
-  const collections = await getFeaturedCollections(categories);
+  const { categories, groups, products } = await getCatalog();
+  const collections = categories.filter((category) => category.featured).map((category) => ({
+    category,
+    products: products
+      .filter((product) => product.category === category.id)
+      .sort((a, b) => b.createdAt - a.createdAt)
+      .slice(0, rules.featuredCount),
+  }));
   return (
     <main>
       <header className="overflow-hidden bg-forest text-ivory">

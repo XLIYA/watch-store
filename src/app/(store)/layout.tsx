@@ -1,5 +1,5 @@
 import { SiteFooter } from "@/components/layout/site-footer";
-import { SiteHeader } from "@/components/layout/site-header";
+import { StoreHeader } from "@/components/layout/store-header";
 
 interface StoreLayoutProps {
     children: React.ReactNode;
@@ -10,7 +10,7 @@ export default function StoreLayout({
 }: StoreLayoutProps) {
     return (
         <div className="flex min-h-screen flex-col">
-            <SiteHeader />
+            <StoreHeader />
 
             <div className="flex-1">
                 {children}

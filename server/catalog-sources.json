@@ -1,0 +1,50 @@
+[
+  {
+    "model": "Submariner Date 126610LV",
+    "reference": "https://www.rolex.com/watches/submariner/m126610lv-0002",
+    "front": "https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-majesty/c_limit,w_1200/v1/catalogue/2024/upright-c/m126610lv-0002",
+    "detail": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7/c_limit,w_1024/v1/a677b2c664f6/catalogue/2026/raw-dial-constant-size-with-shadow/m126610lv-0002"
+  },
+  {
+    "model": "Cosmograph Daytona 126500LN",
+    "reference": "https://www.rolex.com/watches/cosmograph-daytona/m126500ln-0001",
+    "front": "https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-majesty/c_limit,w_1200/v1/catalogue/2024/upright-c/m126500ln-0001",
+    "detail": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7/c_limit,w_1024/v1/a677b2c664f6/catalogue/2026/raw-dial-constant-size-with-shadow/m126500ln-0001"
+  },
+  {
+    "model": "Explorer 40 224270",
+    "reference": "https://www.rolex.com/watches/explorer/m224270-0001",
+    "front": "https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-majesty/c_limit,w_1200/v1/catalogue/2024/upright-c/m224270-0001",
+    "detail": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7/c_limit,w_1024/v1/a677b2c664f6/catalogue/2026/raw-dial-constant-size-with-shadow/m224270-0001"
+  },
+  {
+    "model": "Datejust 41 126334",
+    "reference": "https://www.rolex.com/watches/datejust/m126334-0002",
+    "front": "https://media.rolex.com/image/upload/q_auto:eco/f_auto/t_v7-majesty/c_limit,w_1200/v1/catalogue/2024/upright-c/m126334-0002",
+    "detail": "https://media.rolex.com/image/upload/q_auto/f_auto/t_v7/c_limit,w_1024/v1/a677b2c664f6/catalogue/2026/raw-dial-constant-size-with-shadow/m126334-0002"
+  },
+  {
+    "model": "G-SHOCK GA-2100-1A1",
+    "reference": "https://www.casio.com/us/watches/gshock/product.GA-2100-1A1/",
+    "front": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/G/GA/GA2/GA-2100-1A1/assets/GA-2100-1A1_Seq01.png.transform/main-visual-sp/image.png",
+    "detail": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/G/GA/GA2/GA-2100-1A1/assets/GA-2100-1A1_Seq02.jpg.transform/main-visual-sp/image.jpg"
+  },
+  {
+    "model": "Duro MDV-106-1AV",
+    "reference": "https://www.casio.com/us/watches/casio/product.MDV-106-1AV/",
+    "front": "https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/M/md/mdv/mdv-106-1av/us-assets/MDV106-1A.png.transform/main-visual-sp/image.png",
+    "detail": "https://www.casio.com/content/dam/casio/product-info/locales/us/en/timepiece/product/watch/M/md/mdv/mdv-106-1av/us-assets/MDV-106-1AVCF_RIGHT.jpg.transform/main-visual-pc/image.jpg"
+  },
+  {
+    "model": "EDIFICE EFR-S108D-2AV",
+    "reference": "https://www.casio.com/intl/watches/edifice/product.EFR-S108D-2AV/",
+    "front": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/E/EF/EFR/efr-s108d-2av/assets/EFR-S108D-2AVU.png.transform/main-visual-sp/image.png",
+    "detail": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/E/EF/EFR/efr-s108d-2av/assets/EFR-S108D-2AV_theme03.jpg.transform/main-visual-sp/image.jpg"
+  },
+  {
+    "model": "Vintage AQ-230A-7D",
+    "reference": "https://www.casio.com/intl/watches/casio/product.AQ-230A-7DMQ/",
+    "front": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/A/AQ/AQ2/AQ-230A-7DMQ/assets/AQ-230A-7DMQ_Seq1.png.transform/main-visual-sp/image.png",
+    "detail": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/A/AQ/AQ2/AQ-230A-7DMQ/assets/AQ-230A-7D_square.jpg.transform/main-visual-sp/image.jpg"
+  }
+]

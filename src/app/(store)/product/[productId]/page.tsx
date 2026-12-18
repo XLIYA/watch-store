@@ -2,7 +2,6 @@ import { ProductSelectionActions } from "@/components/store/product-selection-ac
 import { categoryHref, groupHref } from "@/features/catalog/catalog-navigation";
 
 import { formatNumber } from "@/lib/format";
-import { getErrorStatus } from "@/services/api/api-error";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
@@ -12,12 +11,7 @@ import { ProductGallery } from "@/components/product/product-gallery";
 import { ProductPurchasePanel } from "@/components/product/product-purchase-panel";
 import { SimilarProducts } from "@/components/product/similar-products";
 
-import {
-  getCategoryById,
-  getSubcategoryById,
-} from "@/services/categories.service";
-
-import { getProductById, getProducts } from "@/services/products.service";
+import { getCatalog } from "@/services/catalog.service";
 
 interface ProductPageProps {
   params: Promise<{
@@ -36,48 +30,19 @@ export default async function ProductPage({ params }: ProductPageProps) {
     notFound();
   }
 
-  let product;
+  const { products, categories, groups } = await getCatalog();
+  const product = products.find((item) => item.id === numericProductId);
+  if (!product) notFound();
 
-  try {
-    product = await getProductById(numericProductId);
-  } catch (error) {
-    if (getErrorStatus(error) === 404) notFound();
-    throw error;
-  }
-
-  if (!product) {
-    notFound();
-  }
-
-  const [category, subcategory, similarResult] = await Promise.all([
-    getCategoryById(product.category),
-
-    getSubcategoryById(product.subcategory),
-
-    getProducts({
-      category: product.category,
-      page: 1,
-      limit: 7,
-      sort: "popular",
-    }),
-  ]);
-
-  let similarProducts = similarResult.data
+  const category = categories.find((item) => item.id === product.category) ?? null;
+  const subcategory = groups.find((item) => item.id === product.subcategory) ?? null;
+  const similarProducts = products
     .filter((item) => item.id !== product.id)
+    .sort((a, b) =>
+      Number(b.category === product.category) - Number(a.category === product.category) ||
+      (b.soldCount ?? 0) - (a.soldCount ?? 0)
+    )
     .slice(0, 6);
-
-  // گروه کوچک با محصولات محبوب تکمیل می‌شود؛ خود محصول و شناسه‌های تکراری دوباره نمایش داده نمی‌شوند.
-  if (similarProducts.length < 6) {
-    const additional = await getProducts({ limit: 7, sort: "popular" });
-    const existing = new Set([
-      product.id,
-      ...similarProducts.map((item) => item.id),
-    ]);
-    similarProducts = [
-      ...similarProducts,
-      ...additional.data.filter((item) => !existing.has(item.id)),
-    ].slice(0, 6);
-  }
   const images =
     product.images?.length > 0
       ? product.images

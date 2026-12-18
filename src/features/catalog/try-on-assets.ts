@@ -1,9 +1,6 @@
 import "server-only";
-import { readdir, access } from "node:fs/promises";
-import path from "node:path";
 import config from "@/config/try-on.json";
-import { getProductById } from "@/services/products.service";
-import { getErrorStatus } from "@/services/api/api-error";
+import { getCatalog } from "@/services/catalog.service";
 
 export type WatchPlacement = {
   x: number;
@@ -21,13 +18,9 @@ export type WatchImageBounds = {
 
 /** تصاویر با نگاشت صریح نام فایل به شناسهٔ محصول متصل می‌شوند؛ شمارهٔ ترتیبی عکس نباید قیمت یا لینک محصول دیگری را نمایش دهد. */
 export async function getTryOnAssets() {
-  const root = path.join(process.cwd(), "public");
-  try {
-    await access(path.join(root, config.wristImage));
-  } catch {
-    return null;
-  }
-  const files = await readdir(path.join(root, "images/try-on/watches"));
+  const { products } = await getCatalog();
+  const byId = new Map(products.map((product) => [product.id, product]));
+  const files = Object.keys(config.watchProducts);
   const productIds = config.watchProducts as Record<string, number>;
   const candidates = [
     ...new Map(
@@ -44,27 +37,19 @@ export async function getTryOnAssets() {
     ).entries(),
   ];
   const overrides = config.products as Record<string, Partial<WatchPlacement>>;
-  const items = await Promise.all(
-    candidates.map(async ([id, file]) => {
-      try {
-        const product = await getProductById(id);
-        return {
-          product,
-          image: `/images/try-on/watches/${file}`,
-          bounds: (config.imageBounds as Record<string, WatchImageBounds>)[
-            file
-          ],
-          placement: { ...config.placement, ...overrides[String(id)] },
-        };
-      } catch (error) {
-        if (getErrorStatus(error) === 404) return null;
-        throw error;
-      }
-    }),
-  );
+  const items = candidates.flatMap(([id, file]) => {
+    const product = byId.get(id);
+    if (!product) return [];
+    return [{
+      product,
+      image: `/images/try-on/watches/${file}`,
+      bounds: (config.imageBounds as Record<string, WatchImageBounds>)[file],
+      placement: { ...config.placement, ...overrides[String(id)] },
+    }];
+  });
   return {
     wristImage: config.wristImage,
     aspectRatio: config.wristAspectRatio,
-    items: items.filter((item) => item !== null),
+    items,
   };
 }
