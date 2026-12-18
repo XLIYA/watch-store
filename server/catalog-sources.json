@@ -46,5 +46,1634 @@
     "reference": "https://www.casio.com/intl/watches/casio/product.AQ-230A-7DMQ/",
     "front": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/A/AQ/AQ2/AQ-230A-7DMQ/assets/AQ-230A-7DMQ_Seq1.png.transform/main-visual-sp/image.png",
     "detail": "https://www.casio.com/content/dam/casio/product-info/locales/intl/en/timepiece/product/watch/A/AQ/AQ2/AQ-230A-7DMQ/assets/AQ-230A-7D_square.jpg.transform/main-visual-sp/image.jpg"
+  },
+  {
+    "model": "Datejust 279173",
+    "brand": "Rolex",
+    "slug": "rolex-datejust-279173",
+    "reference": "https://shop.hodinkee.com/products/rolex-datejust-279173-10-21-rol-q8cgdg",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Datejust-279173-10-21-ROL-Q8CGDG-b38b3d1d4f34.jpg?v=1721317941",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Datejust-279173-10-21-ROL-Q8CGDG-8ac48f2b751f.jpg?v=1721317941"
+  },
+  {
+    "model": "Datejust 126201",
+    "brand": "Rolex",
+    "slug": "rolex-datejust-126201",
+    "reference": "https://shop.hodinkee.com/products/rolex-datejust-126201-10-21-rol-3f9b8v",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Datejust-126201-10-21-ROL-3F9B8V-27cb980dc141.jpg?v=1717687182",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Datejust-126201-10-21-ROL-3F9B8V-3dc3e2e65b2a.jpg?v=1717687182"
+  },
+  {
+    "model": "Oyster Perpetual 176200",
+    "brand": "Rolex",
+    "slug": "rolex-oyster-perpetual-176200",
+    "reference": "https://shop.hodinkee.com/products/rolex-oyster-perpetual-176200-10-21-rol-g93jr4",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Oyster-Perpetual-176200-10-21-ROL-G93JR4-5720f82a5cb5.jpg?v=1714585940",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Non-Date-176200-10-21-ROL-G93JR4-354984bd371d.jpg?v=1714585940"
+  },
+  {
+    "model": "Datejust 41 116334",
+    "brand": "Rolex",
+    "slug": "rolex-datejust-41-116334",
+    "reference": "https://shop.hodinkee.com/products/rolex-datejust-41-116334-10-21-rol-j01csg",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Datejust-41-116334-10-21-ROL-J01CSG-981801d852ef.jpg?v=1714848213",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Datejust-41-116334-10-21-ROL-J01CSG-277c3ca3d1a2.jpg?v=1714848213"
+  },
+  {
+    "model": "Aqua Terra 231.10.42.21.01.004",
+    "brand": "Omega",
+    "slug": "omega-aqua-terra-231-10-42-21-01-004",
+    "reference": "https://shop.hodinkee.com/products/omega-aqua-terra-231-10-42-21-01-004-10-21-ome-zm5s7n",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Aqua-Terra-231-10-42-21-01-004-10-21-OME-ZM5S7N-8952b19806e9.jpg?v=1714572602",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Aqua-Terra-231-10-42-21-01-004-10-21-OME-ZM5S7N-0545861d6da9.jpg?v=1714572603"
+  },
+  {
+    "model": "Aqua Terra 220.10.41.21.06.001",
+    "brand": "Omega",
+    "slug": "omega-aqua-terra-220-10-41-21-06-001",
+    "reference": "https://shop.hodinkee.com/products/omega-aqua-terra-220-10-41-21-06-001-10-21-ome-t4le4r",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Aqua-Terra-220-10-41-21-06-001-10-21-OME-T4LE4R-9a574ad4d13c.jpg?v=1714572505",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Aqua-Terra-220-10-41-21-06-001-10-21-OME-T4LE4R-fa345182f4b5.jpg?v=1714572505"
+  },
+  {
+    "model": "Series8 831 Automatic 40mm Green",
+    "brand": "Citizen",
+    "slug": "citizen-series8-831-automatic-40mm-green",
+    "reference": "https://teddybaldassarre.com/products/citizen-series8-831-automatic-40mm-green-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NB6050-51W_1.png?v=1796762245",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NB6050-51W_2.png?v=1796762245"
+  },
+  {
+    "model": "Tsuyosa Automatic 40mm Green",
+    "brand": "Citizen",
+    "slug": "citizen-tsuyosa-automatic-40mm-green",
+    "reference": "https://teddybaldassarre.com/products/citizen-tsuyosa-automatic-40mm-green-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NJ0152-51X.png?v=1796762548",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Untitled-1_7974f987-24fa-46dc-a45b-6a251753a44d.jpg?v=1754671077"
+  },
+  {
+    "model": "American Classic Cushion Gold 30mm",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-cushion-gold-30mm",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-cushion-mechanical-pvd-gold-tone-30mm-beige-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_8273668b-fcbf-49fb-a7f6-c23585eb0e84.png?v=1790873005",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_9767f7c5-710c-4ca8-be0c-8ca89b4c7ac0.png?v=1790873007"
+  },
+  {
+    "model": "American Classic Cushion White 30mm",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-cushion-white-30mm",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-cushion-mechanical-30mm-white-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_cd5f0672-15e3-4a8e-aac9-00d8392d3879.png?v=1790873160",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_8c3983c3-ed17-4a0a-8691-857f32ed045b.png?v=1790873162"
+  },
+  {
+    "model": "American Classic Cushion Silver 34mm",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-cushion-silver-34mm",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-cushion-mechanical-34mm-silver-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_9eacddf1-4fd9-4743-b780-980264dd30c4.png?v=1790872509",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_0e0442d3-1bbd-4b75-9b9b-97e8b58257ff.png?v=1790872510"
+  },
+  {
+    "model": "American Classic Cushion Black 34mm",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-cushion-black-34mm",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-cushion-mechanical-34mm-black-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_681ec611-4c06-4822-b546-d3cbdf6206bd.png?v=1790872845",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3_a30e5b61-de15-44f6-a01f-6b159390afb1.png?v=1790872846"
+  },
+  {
+    "model": "GPM Tritium Mechanical Type II 34mm",
+    "brand": "Marathon",
+    "slug": "marathon-gpm-tritium-mechanical-type-ii-34mm",
+    "reference": "https://teddybaldassarre.com/products/marathon-desert-tan-gpm-standard-issue-tritium-field-mechanical-type-ii-34mm-ww194003dt-0103",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Screenshot2026-07-16at2.05.41PM_clipped_rev_1.jpg?v=1784225196",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Screenshot2026-07-16at2.05.48PM_clipped_rev_1.jpg?v=1784225196"
+  },
+  {
+    "model": "Khaki Field Mechanical Special Edition 36mm Black",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-mechanical-special-edition-36mm-black",
+    "reference": "https://teddybaldassarre.com/products/hamilton-khaki-field-mechanical-special-edition-36mm-black-on-fabric-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_8d545ebf-8dfe-45c0-be80-72a3847d1af8.png?v=1784060522",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/5_3cef5eba-4c8f-4dcc-9750-db062e7e0726.png?v=1784060522"
+  },
+  {
+    "model": "Khaki Field Power Reserve 40mm Green",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-power-reserve-40mm-green",
+    "reference": "https://teddybaldassarre.com/products/khaki-field-power-resrve-mechanical-40mm-green-on-fabric-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/4-1_2209fb66-480b-4a8f-a9c3-99cb9f679446.png?v=1781033226",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/4-2_dcb4726b-64db-4c14-8699-77c190b8ba4c.png?v=1781033226"
+  },
+  {
+    "model": "Khaki Field Power Reserve 40mm Blue",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-power-reserve-40mm-blue",
+    "reference": "https://teddybaldassarre.com/products/khaki-field-power-resrve-mechanical-40mm-blue-on-fabric-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3-1_51124915-e4ad-40b4-8a2c-34a6430d6e56.png?v=1781033277",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3-2_1aebc8ca-e3bc-4121-b8b6-0941636d8c0f.png?v=1781033277"
+  },
+  {
+    "model": "Speedmaster Moonwatch 3570.50.00",
+    "brand": "Omega",
+    "slug": "omega-speedmaster-moonwatch-3570-50-00",
+    "reference": "https://shop.hodinkee.com/products/omega-speedmaster-professional-moonwatch-3570-50-00-10-10-ome-ly3rz2",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-Professional-Moonwatch-3570-50-00-10-10-OME-LY3RZ2-0a0109f2269f.jpg?v=1714098200",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-Professional-Moonwatch-3570-50-00-10-10-OME-LY3RZ2-309b51cde90f.jpg?v=1714098200"
+  },
+  {
+    "model": "Heritage Worldtimer × Hodinkee",
+    "brand": "Carl F. Bucherer",
+    "slug": "carl-f-bucherer-heritage-worldtimer-hodinkee",
+    "reference": "https://shop.hodinkee.com/products/carl-f-bucherer-heritage-worldtimer-limited-edition-for-hodinkee",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/SOLDIER-BRACELET-CARLFBUCHERER_b9be77de-d043-4207-850a-82ba4bc340f4.jpg?v=1719250184",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/PDP1_d8bdf759-5b34-4b65-ad60-840b9352d5f5.png?v=1719250184"
+  },
+  {
+    "model": "Q Vintage × Hodinkee",
+    "brand": "Timex",
+    "slug": "timex-q-vintage-hodinkee",
+    "reference": "https://shop.hodinkee.com/products/q-timex-vintage-hodinkee-limited-edition",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/products/Q-TIMEX-LE_PRODUCT_Front.jpg?v=1666707917",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/products/PDP-7.png?v=1666882059"
+  },
+  {
+    "model": "Heritage Spring Drive Sōkō SBGA427",
+    "brand": "Grand Seiko",
+    "slug": "grand-seiko-heritage-spring-drive-soko-sbga427",
+    "reference": "https://shop.hodinkee.com/products/grand-seiko-heritage-spring-drive-sbga427-10-10-grs-ym6sb3",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-Heritage-Spring-Drive-SBGA427-10-10-GRS-YM6SB3-0b175ff249b4.jpg?v=1714400754",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-Heritage-Spring-Drive-SBGA427-10-10-GRS-YM6SB3-92f4795ac52f.jpg?v=1714400754"
+  },
+  {
+    "model": "Heritage Black Bay GMT Pepsi 79830",
+    "brand": "Tudor",
+    "slug": "tudor-heritage-black-bay-gmt-pepsi-79830",
+    "reference": "https://shop.hodinkee.com/products/tudor-heritage-black-bay-gmt-79830-10-10-tud-lztg1h",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Heritage-Black-Bay-GMT-79830-10-10-TUD-LZTG1H-e7b60b3015b9_0318dedb-714b-4d2a-baa0-61dd46c84d1d.jpg?v=1718472483",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Heritage-Black-Bay-GMT-79830-10-10-TUD-LZTG1H-4f24da6b6510_974bf4b2-67d6-4ef0-b9be-41b91e4382ab.jpg?v=1718472483"
+  },
+  {
+    "model": "Heritage Automatic Limited Edition SBGH311G",
+    "brand": "Grand Seiko",
+    "slug": "grand-seiko-heritage-automatic-limited-edition-sbgh311g",
+    "reference": "https://shop.hodinkee.com/products/grand-seiko-heritage-automatic-sbgh311g-10-10-grs-3t2zbe",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-Heritage-Collection-Cal-9S-25th-Anniversary-Limited-Edition--Sea-of-Clouds--SBGH311G-10-10-GRS-3T2ZBE-b8edaa778abc.jpg?v=1714762898",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-Heritage-Collection-Cal-9S-25th-Anniversary-Limited-Edition--Sea-of-Clouds--SBGH311G-10-10-GRS-3T2ZBE-60e2f3a7daca.jpg?v=1714762898"
+  },
+  {
+    "model": "Heritage Spring Drive Power Reserve SBGA467",
+    "brand": "Grand Seiko",
+    "slug": "grand-seiko-heritage-spring-drive-power-reserve-sbga467",
+    "reference": "https://shop.hodinkee.com/products/grand-seiko-heritage-spring-drive-sbga467-10-10-grs-g70esx",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-Spring-Drive-Automatic-Date-SBGA467-10-10-GRS-G70ESX-c4ff83dbb01f_f9460478-27d6-426f-8527-5ed17dc3998e.jpg?v=1717169047",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-Spring-Drive-Automatic-Date-SBGA467-10-10-GRS-G70ESX-5a5e1e0cfa0a_d5d6065e-2d0f-4fcb-9a39-83e99d3614f1.jpg?v=1717169047"
+  },
+  {
+    "model": "Heritage Manual Wind SBGW293",
+    "brand": "Grand Seiko",
+    "slug": "grand-seiko-heritage-manual-wind-sbgw293",
+    "reference": "https://shop.hodinkee.com/products/grand-seiko-heritage-manual-wind-sbgw293-10-10-grs-gk0l1t",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-SBGW293-SBGW293-10-10-GRS-GK0L1T-99996e934889.jpg?v=1720822852",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Grand-Seiko-SBGW293-SBGW293-10-10-GRS-GK0L1T-26c81d2bc1f4.jpg?v=1720822852"
+  },
+  {
+    "model": "Heritage Black Bay Fifty-Eight 79030",
+    "brand": "Tudor",
+    "slug": "tudor-heritage-black-bay-fifty-eight-79030",
+    "reference": "https://shop.hodinkee.com/products/tudor-heritage-black-bay-fifty-eight-79030-10-10-tud-7ypu2l",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Heritage-Black-Bay-Fifty-Eight-79030-10-10-TUD-7YPU2L-39039056bbd0.jpg?v=1715373822",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Heritage-Black-Bay-Fifty-Eight-79030-10-10-TUD-7YPU2L-d7c2d04e27b9.jpg?v=1715373823"
+  },
+  {
+    "model": "Conquest Heritage Central Power Reserve 38mm Light Blue Opaline",
+    "brand": "Longines",
+    "slug": "longines-conquest-heritage-central-power-reserve-38mm-light-blue-opaline",
+    "reference": "https://teddybaldassarre.com/products/conquest-heritage-central-power-reserve-38mm-light-blue-opaline-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_e473c4ac-531f-4a5b-8999-4b9f6883484c.png?v=1782938510",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/4_c26aece8-12c7-4c20-be8c-26b00b429f6d.png?v=1782938510"
+  },
+  {
+    "model": "Tangente Neomatik 39mm White",
+    "brand": "NOMOS Glashütte",
+    "slug": "nomos-glashutte-tangente-neomatik-39mm-white",
+    "reference": "https://teddybaldassarre.com/products/tangente-neomatik-39",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_7862ec83-7385-4edd-b133-f6405a274345.png?v=1793651834",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/6_ec5ab688-ae99-4993-ae6b-1814a09bb9b3.png?v=1793651835"
+  },
+  {
+    "model": "Max Bill Damen Quartz",
+    "brand": "Junghans",
+    "slug": "junghans-max-bill-damen-quartz",
+    "reference": "https://windupwatchshop.com/products/max-bill-damen-quartz",
+    "front": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/yellow_index01.jpg?v=1751573721",
+    "detail": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/purple_index01.jpg?v=1751573722",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/pink_index01.jpg?v=1751573725"
+    ]
+  },
+  {
+    "model": "Max Bill Quarz",
+    "brand": "Junghans",
+    "slug": "junghans-max-bill-quarz",
+    "reference": "https://windupwatchshop.com/products/max-bill-quartz",
+    "front": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/MaxBill_41-4562-02_Quartz_index01.jpg?v=1740527518",
+    "detail": "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/JUNGHANS_MAXBILL_QUARTZ_4461_LEAD.jpg?v=1739327437",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/JUNGHANS_MAXBILL_4465_LEAD.jpg?v=1739327437"
+    ]
+  },
+  {
+    "model": "Max Bill Automatic",
+    "brand": "Junghans",
+    "slug": "junghans-max-bill-automatic",
+    "reference": "https://windupwatchshop.com/products/max-bill-automatic",
+    "front": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/MaxBill_27-3501-04_Auto_index01.jpg?v=1740527506",
+    "detail": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/MaxBill_27-3502-04_Auto_index01_f46de389-8d77-460d-a3b8-3b61b8f6a220.jpg?v=1740527509",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/JUNGHANS_MAXBILL_AUTO_3400_LEAD.jpg?v=1738619616"
+    ]
+  },
+  {
+    "model": "Max Bill Automatic Bauhaus",
+    "brand": "Junghans",
+    "slug": "junghans-max-bill-automatic-bauhaus",
+    "reference": "https://windupwatchshop.com/products/junghans-max-bill-bauhaus",
+    "front": "https://cdn.shopify.com/s/files/1/0014/6158/3938/files/Junghans_Bauhuas_index1.jpg?v=1724809319",
+    "detail": "https://cdn.shopify.com/s/files/1/0014/6158/3938/products/Bauhaus_027_4009.02_INDEX.jpg?v=1723495053"
+  },
+  {
+    "model": "Calatrava 5196J",
+    "brand": "Patek Philippe",
+    "slug": "patek-philippe-calatrava-5196j",
+    "reference": "https://shop.hodinkee.com/products/patek-philippe-calatrava-5196j-10-21-ptk-p6jg9s",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Patek-Philippe-Calatrava-5196J-10-21-PTK-P6JG9S-0d016bb5050b_9ad94900-b044-4043-abcd-54fe49f3f0ee.jpg?v=1712775121",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Patek-Philippe-Calatrava-5196J-10-21-PTK-P6JG9S-ec3c73166c7f_d0ae12bd-97cd-44f2-8737-554a7233799c.jpg?v=1712775121"
+  },
+  {
+    "model": "Toccata Heritage 38mm",
+    "brand": "Raymond Weil",
+    "slug": "raymond-weil-toccata-heritage-38mm",
+    "reference": "https://teddybaldassarre.com/products/toccata-heritage-38mm-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/RW_TOCCATA_2280-ST-50001_FRONT_WEB_clipped_rev_1.jpg?v=1782742513",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/RW_TOCCATA_2280-ST-50001_BACK_WEB_clipped_rev_1.jpg?v=1782851154"
+  },
+  {
+    "model": "American Classic Cushion Beige 30mm",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-cushion-beige-30mm",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-cushion-mechanical-30mm-beige-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_55a0d892-7793-4f1d-b5be-9e63ab7dc51c.png?v=1790872257",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/4_86b668f0-84e0-4962-84ea-30b091ed99cf.png?v=1790872258"
+  },
+  {
+    "model": "Classics Heart Beat Moonphase Date Gold-Tone 40mm Blue",
+    "brand": "Frederique Constant",
+    "slug": "frederique-constant-classics-heart-beat-moonphase-date-gold-tone-40mm-blue",
+    "reference": "https://teddybaldassarre.com/products/frederique-constant-classics-heart-beat-moonphase-date-gold-tone-40mm-blue-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/335mcn4p5-NavyHeartbeat.png?v=1795550419",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/FC-335MCN4P5.png?v=1795617948"
+  },
+  {
+    "model": "Classics Heart Beat Moonphase Date 40mm Salmon",
+    "brand": "Frederique Constant",
+    "slug": "frederique-constant-classics-heart-beat-moonphase-date-40mm-salmon",
+    "reference": "https://teddybaldassarre.com/products/frederique-constant-classics-heart-beat-moonphase-date-salmon-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/FC-335MCSALB4P26-soldier.png?v=1794945468",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/FC-335MCSALB4P26-Hover.png?v=1794945530"
+  },
+  {
+    "model": "Engineer II Moon Phase Chronometer Limited Edition 41mm Ice Blue",
+    "brand": "BALL Watch",
+    "slug": "ball-watch-engineer-ii-moon-phase-chronometer-limited-edition-41mm-ice-blue",
+    "reference": "https://teddybaldassarre.com/products/ball-watch-engineer-ii-moon-phase-chronometer-limited-edition-41mm-ice-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NM2282C-S1C-IBE-Soldier.png?v=1793897433",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NM2282C-S1C-IBE-Lume.png?v=1793897436"
+  },
+  {
+    "model": "Engineer II Moon Phase Chronometer Limited Edition 41mm Blue",
+    "brand": "BALL Watch",
+    "slug": "ball-watch-engineer-ii-moon-phase-chronometer-limited-edition-41mm-blue",
+    "reference": "https://teddybaldassarre.com/products/ball-watch-engineer-ii-moon-phase-chronometer-limited-edition-41mm-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NM2282C-S1C-BE-Soldier.png?v=1793895921",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NM2282C-S1C-BE-Lume.png?v=1793895961"
+  },
+  {
+    "model": "Averau Big Moon Green 39mm",
+    "brand": "echo/neutra",
+    "slug": "echo-neutra-averau-big-moon-green-39mm",
+    "reference": "https://teddybaldassarre.com/products/r-averau-big-moon-degrading-green",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/12_8ac0bd4b-1925-4800-8b04-9cdf4d2f9b8a.png?v=1788207963",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_6129f207-5e3c-43a9-a162-63c1c41aa13f.png?v=1789676088"
+  },
+  {
+    "model": "Averau Big Moon Black 39mm",
+    "brand": "echo/neutra",
+    "slug": "echo-neutra-averau-big-moon-black-39mm",
+    "reference": "https://teddybaldassarre.com/products/k-averau-big-moon-black",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/11_68b0bb6d-854a-46a5-9032-74c0e55296b0.png?v=1788207959",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3_128d4074-ff73-4fef-9e41-b3d7ee2c7023.png?v=1789676281"
+  },
+  {
+    "model": "Master Collection Chrono Moonphase 41mm",
+    "brand": "Longines",
+    "slug": "longines-master-collection-chrono-moonphase-41mm",
+    "reference": "https://teddybaldassarre.com/products/master-collection-chrono-moonphase-41mm-silver-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_4ed56db5-fa4c-40f2-9a98-f188deea2645.png?v=1787662919",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3_03a8f992-12dc-43e4-8bfb-d907686e10da.png?v=1787663008"
+  },
+  {
+    "model": "Classics Moneta Moonphase 37mm Silver",
+    "brand": "Frederique Constant",
+    "slug": "frederique-constant-classics-moneta-moonphase-37mm-silver",
+    "reference": "https://teddybaldassarre.com/products/classics-moneta-moonphase-37mm-silver-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_5905a680-6022-4d98-ac47-7df016fbd625.png?v=1783446010",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_1dc47960-8355-4b05-903b-8b366ed218e7.png?v=1783446010"
+  },
+  {
+    "model": "WD0013 Ultra-Thin Ronda 714",
+    "brand": "Watchdives",
+    "slug": "watchdives-wd0013-ultra-thin-ronda-714",
+    "reference": "https://watchdives.com/products/watchdives-wd0013-men-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0402/1125/1353/files/watchdives-WD0013E-ronda714-men-watcj_1.jpg?v=1793502165",
+    "detail": "https://cdn.shopify.com/s/files/1/0402/1125/1353/files/watchdives-WD0013E-ronda714-men-watcj_25.jpg?v=1793502165",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0402/1125/1353/files/watchdives-WD0013E-ronda714-men-watcj_35.jpg?v=1793502165",
+      "https://cdn.shopify.com/s/files/1/0402/1125/1353/files/watchdives-WD0013E-ronda714-men-watcj_37.jpg?v=1793502165",
+      "https://cdn.shopify.com/s/files/1/0402/1125/1353/files/watchdives-WD0013E-sunray-blue-men-watch_1.jpg?v=1793502328"
+    ]
+  },
+  {
+    "model": "Maestro 2.0 Ultra-Thin GC2.0-WG-AJ-02",
+    "brand": "Gerald Charles",
+    "slug": "gerald-charles-maestro-2-0-ultra-thin-gc2-0-wg-aj-02",
+    "reference": "https://wristaficionado.com/products/gerald-charles-maestro-2-0-ultra-thin-gc2-0-wg-aj-02-green-arabic-dial-limited-edition-2022",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/gerald-charles-maestro-2-0-ultra-thin-gc2-0-wg-aj-02-green-arabic-dial-special-edition-gerald-charles-41265793270004.png?v=1712932723",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/gerald-charles-maestro-2-0-ultra-thin-gc2-0-wg-aj-02-green-arabic-dial-special-edition-gerald-charles-41252883431668.jpg?v=1712932542"
+  },
+  {
+    "model": "Royal Oak Jumbo 15202BA.OO.1240BA.02",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-royal-oak-jumbo-15202ba-oo-1240ba-02",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-royal-oak-15202ba-oo-1240ba-02-jumbo-extra-thin-yellow-gold-champagne-dial-2022",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-15202ba-oo-1240ba-02-jumbo-40th-anniversary-extra-thin-yellow-gold-2018-audemars-piguet-1243489384.jpg?v=1781039128",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-15202ba-oo-1240ba-02-jumbo-40th-anniversary-extra-thin-yellow-gold-2018-audemars-piguet-1243489383.jpg?v=1781039110"
+  },
+  {
+    "model": "Overseas Ultra-Thin 4300V/120R-B509",
+    "brand": "Vacheron Constantin",
+    "slug": "vacheron-constantin-overseas-ultra-thin-4300v-120r-b509",
+    "reference": "https://wristaficionado.com/products/vacheron-constantin-overseas-4300v-120r-b509-perpetual-calendar-ultra-thin-rose-gold-blue-dial-2022",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/vacheron-constantin-overseas-4300v-120r-b509-perpetual-calendar-ultra-thin-rose-gold-blue-dial-2022-vacheron-constantin-1272619786.jpg?v=1797274706",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/vacheron-constantin-overseas-4300v-120r-b509-perpetual-calendar-ultra-thin-rose-gold-blue-dial-2022-vacheron-constantin-1272619782.jpg?v=1797274689"
+  },
+  {
+    "model": "Royal Oak RD2 26586XT.OO.1240XT.01",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-royal-oak-rd2-26586xt-oo-1240xt-01",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-royal-oak-26586xt-oo-1240xt-01-perpetual-calendar-rd2-ultra-thin-titanium-bmg-salmon-dial-2026",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-26586xt-oo-1240xt-01-perpetual-calendar-rd2-ultra-thin-titanium-bmg-salmon-dial-2026-audemars-piguet-1261406620.jpg?v=1791392472",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-26586xt-oo-1240xt-01-perpetual-calendar-rd2-ultra-thin-titanium-bmg-salmon-dial-2026-audemars-piguet-1261406616.jpg?v=1791392447"
+  },
+  {
+    "model": "Royal Oak Jumbo 16202BC.OO.1240BC.02",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-royal-oak-jumbo-16202bc-oo-1240bc-02",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-royal-oak-16202bc-oo-1240bc-02-jumbo-extra-thin-white-gold-grainy-blue-dial-2024",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-16202bc-oo-1240bc-02-jumbo-extra-thin-white-gold-grainy-blue-dial-audemars-piguet-1269536710.jpg?v=1795471095",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-16202bc-oo-1240bc-02-jumbo-extra-thin-white-gold-grainy-blue-dial-audemars-piguet-1269536709.jpg?v=1795471156"
+  },
+  {
+    "model": "Slim d’Hermès Perpetual Calendar CA3.870.220/MHA",
+    "brand": "Hermès",
+    "slug": "hermes-slim-d-hermes-perpetual-calendar-ca3-870-220-mha",
+    "reference": "https://wristaficionado.com/products/hermes-slim-dhermes-ca3-870-220-mha-quantieme-perpetual-calendar-rose-gold-silver-dial-2022",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/hermes-slim-d-hermes-ca3-870-220-mha-quantieme-perpetual-calendar-rose-gold-silver-dial-2022-hermes-1270050250.jpg?v=1795640349",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/hermes-slim-d-hermes-ca3-870-220-mha-quantieme-perpetual-calendar-rose-gold-silver-dial-2022-hermes-1270050247.jpg?v=1795640326"
+  },
+  {
+    "model": "Wristmaster Slim Small Seconds CMM.29",
+    "brand": "Yema",
+    "slug": "yema-wristmaster-slim-small-seconds-cmm-29",
+    "reference": "https://www.gnomonwatches.com/products/wristmaster-slim-small-seconds-cmm-29-green",
+    "front": "https://cdn.shopify.com/s/files/1/0213/7833/4784/files/YemaWristmasterSlimSmallSecCMM29Green.png?v=1783927741",
+    "detail": "https://cdn.shopify.com/s/files/1/0213/7833/4784/files/YemaWristmasterSlimSmallSecCMM29Green-02.jpg?v=1784099468"
+  },
+  {
+    "model": "Monaco CAW211P",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-monaco-caw211p",
+    "reference": "https://shop.hodinkee.com/products/tag-heuer-monaco-caw211p-10-21-tag-e01qpn",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Monaco-CAW211P-10-21-TAG-E01QPN-a1dd8f260298.jpg?v=1713387651",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Monaco-CAW211P-10-21-TAG-E01QPN-ed31d37d6e50.jpg?v=1713387651"
+  },
+  {
+    "model": "Carrera Jack Heuer 80 CV211D",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-carrera-jack-heuer-80-cv211d",
+    "reference": "https://shop.hodinkee.com/products/tag-heuer-carrera-cv211d-10-10-tag-b9sr35",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Carrera-CV211D-10-10-TAG-B9SR35-3f4ba94a745b.jpg?v=1714216902",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Carrera-CV211D-10-10-TAG-B9SR35-f58b1bf238ea.jpg?v=1714216902"
+  },
+  {
+    "model": "Carrera Calibre 1887 CAR2A11-1",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-carrera-calibre-1887-car2a11-1",
+    "reference": "https://shop.hodinkee.com/products/tag-heuer-carrera-car2a11-1-10-10-tag-3gxc8a",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Carrera-CAR2A11-1-10-10-TAG-3GXC8A-236cd2d93316.jpg?v=1715054230",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Carrera-CAR2A11-1-10-10-TAG-3GXC8A-8132f946eb18.jpg?v=1715054230"
+  },
+  {
+    "model": "Speedmaster Schumacher Racing 3507.51.00",
+    "brand": "Omega",
+    "slug": "omega-speedmaster-schumacher-racing-3507-51-00",
+    "reference": "https://shop.hodinkee.com/products/omega-speedmaster-legend-3507-51-00-10-10-ome-0qfmxp",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-Legend-3507-51-00-10-10-OME-0QFMXP-c82135e2fbce.jpg?v=1716856164",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-Legend-3507-51-00-10-10-OME-0QFMXP-fc2b650df0f1.jpg?v=1716856164"
+  },
+  {
+    "model": "Formula 1 × Red Bull Racing 43mm",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-formula-1-red-bull-racing-43mm",
+    "reference": "https://teddybaldassarre.com/products/tag-heuer-formula-1-chronograph-x-red-bull-racing-special-edition-43mm-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CAZ101AL.BA0842soldier.png?v=1792173945",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CAZ101AL.BA0842dial.png?v=1792173946"
+  },
+  {
+    "model": "Carrera Chronograph 42mm Silver, Rose Gold Accents",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-carrera-chronograph-42mm-silver-rose-gold-accents",
+    "reference": "https://teddybaldassarre.com/products/carrera-chronograph-42mm-silver-rose-gold-accents-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CBN2013.FC6483soldier.png?v=1792176016",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CBN2013.FC6483dial.png?v=1792176017"
+  },
+  {
+    "model": "Carrera Date 39mm Blue",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-carrera-date-39mm-blue",
+    "reference": "https://teddybaldassarre.com/products/carrera-date-39mm-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/WBN2112.BA0639-Soldier.png?v=1792179167",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/WBN2112.BA0639-Dialview.png?v=1792179164"
+  },
+  {
+    "model": "Formula 1 Oracle Red Bull Titanium 44mm",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-formula-1-oracle-red-bull-titanium-44mm",
+    "reference": "https://teddybaldassarre.com/products/formula-1-chronograph-x-oracle-red-bull-racing-titanium-44mm-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CBZ2080.BF0009-Soldier.png?v=1793737348",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CBZ2080.BF0009-dial.png?v=1793737400"
+  },
+  {
+    "model": "Aviator EB2040101L1X1",
+    "brand": "Breitling",
+    "slug": "breitling-aviator-eb2040101l1x1",
+    "reference": "https://shop.hodinkee.com/products/breitling-aviator-eb2040101l1x1-10-21-brt-thrlej",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Aviator-EB2040101L1X1-10-21-BRT-THRLEJ-48e8292e127f.jpg?v=1718387419",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Navitimer-EB2040101L1X1-10-21-BRT-THRLEJ-973bdbdc1a6c.jpg?v=1718387420"
+  },
+  {
+    "model": "Pilot Top Gun SFTI IW3891-04",
+    "brand": "IWC",
+    "slug": "iwc-pilot-top-gun-sfti-iw3891-04",
+    "reference": "https://shop.hodinkee.com/products/iwc-pilot-top-gun-iw3891-04-10-10-iwc-2x5nlz",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/IWC-Pilot-Top-Gun-IW3891-04-10-10-IWC-2X5NLZ-0175668034e1.jpg?v=1719536330",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/IWC-Pilot-Top-Gun-IW3891-04-10-10-IWC-2X5NLZ-8fb0bd72bd5a.jpg?v=1719536330"
+  },
+  {
+    "model": "Navitimer 1 41 U17326",
+    "brand": "Breitling",
+    "slug": "breitling-navitimer-1-41-u17326",
+    "reference": "https://shop.hodinkee.com/products/breitling-navitimer-1-u17326-10-10-brt-91spt3",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Navitimer-1-U17326-10-10-BRT-91SPT3-bb0e398ba07b.jpg?v=1715377766",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Navitimer-1-U17326-10-10-BRT-91SPT3-ea53795b0bbe.jpg?v=1715377766"
+  },
+  {
+    "model": "Navitimer 01 Fighters Special Edition A13330",
+    "brand": "Breitling",
+    "slug": "breitling-navitimer-01-fighters-special-edition-a13330",
+    "reference": "https://shop.hodinkee.com/products/breitling-navitimer-01-a13330-10-10-brt-xvehu7",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Navitimer-A13330-10-10-BRT-XVEHU7-493cb9a07ea6.jpg?v=1717295127",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Navitimer-A13330-10-10-BRT-XVEHU7-9329210cf409.jpg?v=1717295127"
+  },
+  {
+    "model": "Aviator 8 B01 Chronograph 43 Curtiss Warhawk AB0119",
+    "brand": "Breitling",
+    "slug": "breitling-aviator-8-b01-chronograph-43-curtiss-warhawk-ab0119",
+    "reference": "https://shop.hodinkee.com/products/breitling-aviator-8-ab0119-10-10-brt-af5dtb",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Aviator-8-AB0119-10-10-BRT-AF5DTB-c7f4703624b7.jpg?v=1718580816",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-Aviator-8-AB0119-10-10-BRT-AF5DTB-cca1b4a5698a.jpg?v=1718580816"
+  },
+  {
+    "model": "Pilot Chronograph IW3777-01",
+    "brand": "IWC",
+    "slug": "iwc-pilot-chronograph-iw3777-01",
+    "reference": "https://shop.hodinkee.com/products/iwc-pilot-iw3777-01-10-10-iwc-cp7erq",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/IWC-Pilot-IW3777-01-10-10-IWC-CP7ERQ-aef3ca12e299.jpg?v=1714754117",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/IWC-Pilot-IW3777-01-10-10-IWC-CP7ERQ-ba94205d0264.jpg?v=1714754117"
+  },
+  {
+    "model": "Pilot Master S408 Bronze",
+    "brand": "Sugess",
+    "slug": "sugess-pilot-master-s408-bronze",
+    "reference": "https://sugesswatch.com/products/copy-of-pilot-master-supilot005-deep-blue-dial-st2130-movement",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/e101e6db159d9d166c751b2f2355d412_b3a04194-62c8-4d8a-9463-4e6a2ddb9f82.png?v=1782408331",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/2_14be120c-049d-453d-9105-e4a28096cd09.jpg?v=1782408248"
+  },
+  {
+    "model": "Multichron Pilot × Ford Bronco 42mm",
+    "brand": "Gallet",
+    "slug": "gallet-multichron-pilot-ford-bronco-42mm",
+    "reference": "https://teddybaldassarre.com/products/multichron-pilot-x-ford-bronco-automatic-limited-edition-42mm-green-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/BroncoLE-BeigeGreenonLeatherStrapSoldier.png?v=1796766444",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/BroncoLE-WristZoom.png?v=1796829708"
+  },
+  {
+    "model": "Expedition Field Mini 26mm TW4B12000JT",
+    "brand": "Timex",
+    "slug": "timex-expedition-field-mini-26mm-tw4b12000jt",
+    "reference": "https://timex.com/products/expedition-field-mini-26mm-leather-strap-watch-tw4b12000",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW4B12000.png?v=1773813514",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW4B12000_B.png?v=1773813514"
+  },
+  {
+    "model": "Expedition Field Chronograph 43mm T49905ZA",
+    "brand": "Timex",
+    "slug": "timex-expedition-field-chronograph-43mm-t49905za",
+    "reference": "https://timex.com/products/expedition-field-chronograph-43mm-leather-watch-t49905",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/T49905.png?v=1788230613",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/T49905_B.png?v=1788230613"
+  },
+  {
+    "model": "Expedition Field Post Titanium 41mm TW2V54000JR",
+    "brand": "Timex",
+    "slug": "timex-expedition-field-post-titanium-41mm-tw2v54000jr",
+    "reference": "https://timex.com/products/expedition-field-post-titanium-automatic-41mm-eco-friendly-leather-strap-watch-tw2v54000",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2V54000_a571b78b-89eb-4b93-86ac-1ee79a11c2a2.png?v=1796075163",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2V54000_B_865b4027-1155-4ddb-bb5c-2149c68b9303.png?v=1796075163"
+  },
+  {
+    "model": "Expedition Field Post Solar 36mm TW2V00400JR",
+    "brand": "Timex",
+    "slug": "timex-expedition-field-post-solar-36mm-tw2v00400jr",
+    "reference": "https://timex.com/products/expedition-field-post-solar-36mm-recycled-fabric-strap-watch-tw2v00400",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2V00400_6a7fe51b-2711-4b76-b8da-ce605aa0ef89.png?v=1788226144",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2V00400_B_dfe1eb11-5f7a-4cb4-9b45-6e27f68e6a66.png?v=1788226144"
+  },
+  {
+    "model": "Khaki Field Titanium Auto 42mm Blue",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-titanium-auto-42mm-blue",
+    "reference": "https://teddybaldassarre.com/products/hamilton-khaki-field-titanium-auto-42mm-blue-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h70545540.png?v=1796916681",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h70545540_2.png?v=1796916682"
+  },
+  {
+    "model": "Khaki Field Titanium Auto 38mm Black",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-titanium-auto-38mm-black",
+    "reference": "https://teddybaldassarre.com/products/hamilton-khaki-field-titanium-auto-38mm-black-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h70215130.png?v=1796916816",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h70215130_detail_rolledview_lowresweb_1__clipped_rev_1_75a41aa1-4e66-4a61-a16c-7751fe17e247.jpg?v=1731531169"
+  },
+  {
+    "model": "Khaki Field Expedition Auto 41mm Black",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-expedition-auto-41mm-black",
+    "reference": "https://teddybaldassarre.com/products/hamilton-khaki-field-expedition-auto-41mm-black-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Untitled-1_6638cb84-4221-4c9a-87ee-440faf3e5682.jpg?v=1737656600",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Untitled-1_11_42678053-f2c5-4d5a-a3dd-cd4469d77ddd.jpg?v=1737656600"
+  },
+  {
+    "model": "Khaki Field Quartz 38mm Blue",
+    "brand": "Hamilton",
+    "slug": "hamilton-khaki-field-quartz-38mm-blue",
+    "reference": "https://teddybaldassarre.com/products/khaki-field-quartz-38mm-blue-on-bracelet-2025",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3_45960187-0265-4afe-ae7a-b07ea9bc6aca.jpg?v=1741024080",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/blue_a28a5843-865d-4eac-bbf4-1d84e6889d28.jpg?v=1741029608"
+  },
+  {
+    "model": "Pelagos 25600",
+    "brand": "Tudor",
+    "slug": "tudor-pelagos-25600",
+    "reference": "https://shop.hodinkee.com/products/tudor-pelagos-25600-10-10-tud-th1zq2",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Pelagos-25600-10-10-TUD-TH1ZQ2-2393d4cabb99.jpg?v=1720847984",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Pelagos-25600-10-10-TUD-TH1ZQ2-8004596b9599.jpg?v=1720847984"
+  },
+  {
+    "model": "Seamaster 300M James Bond 2531.80.00",
+    "brand": "Omega",
+    "slug": "omega-seamaster-300m-james-bond-2531-80-00",
+    "reference": "https://shop.hodinkee.com/products/omega-seamaster-300m-2531-80-00-10-10-ome-uvpfxs",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Seamaster-300M-2531-80-00-10-10-OME-UVPFXS-5996343ec156.jpg?v=1715956413",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Seamaster-300M-2531-80-00-10-10-OME-UVPFXS-ed70add4c33b.jpg?v=1715956413"
+  },
+  {
+    "model": "Seamaster 300 Master Co-Axial 233.32.41.21.01.002",
+    "brand": "Omega",
+    "slug": "omega-seamaster-300-master-co-axial-233-32-41-21-01-002",
+    "reference": "https://shop.hodinkee.com/products/omega-seamaster-300-233-32-41-21-01-002-10-10-ome-qa21ed",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Seamaster-300-233-32-41-21-01-002-10-10-OME-QA21ED-f8fcc9a61124.jpg?v=1715427232",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Seamaster-300-233-32-41-21-01-002-10-10-OME-QA21ED-79418e2b4495.jpg?v=1715427232"
+  },
+  {
+    "model": "Pelagos 39 25407",
+    "brand": "Tudor",
+    "slug": "tudor-pelagos-39-25407",
+    "reference": "https://shop.hodinkee.com/products/tudor-pelagos-25407-10-10-tud-r7k2hl",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Pelagos-25407-10-10-TUD-R7K2HL-54ca603957a8.jpg?v=1716416581",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Pelagos-25407-10-10-TUD-R7K2HL-67d683417891.jpg?v=1716416581"
+  },
+  {
+    "model": "SuperOcean Automatic 42 A17366",
+    "brand": "Breitling",
+    "slug": "breitling-superocean-automatic-42-a17366",
+    "reference": "https://shop.hodinkee.com/products/breitling-superocean-a17366-10-10-brt-cr1tx3",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-SuperOcean-A17366-10-10-BRT-CR1TX3-53f31e10d2b2.jpg?v=1713894995",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-SuperOcean-A17366-10-10-BRT-CR1TX3-986ed26f8b72.jpg?v=1713894995"
+  },
+  {
+    "model": "SuperOcean Heritage II 42 AB2010",
+    "brand": "Breitling",
+    "slug": "breitling-superocean-heritage-ii-42-ab2010",
+    "reference": "https://shop.hodinkee.com/products/breitling-superocean-heritage-ii-ab2010-10-10-brt-8fl7e1",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-SuperOcean-Heritage-II-AB2010-10-10-BRT-8FL7E1-aa9b6af33724_081d5261-e968-4a4e-8e02-ed34df22884a.jpg?v=1717633996",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-SuperOcean-Heritage-II-AB2010-10-10-BRT-8FL7E1-4899d13ffaca_48cdfb54-a747-450d-bae7-5930f4e2e679.jpg?v=1717633996"
+  },
+  {
+    "model": "SuperOcean 44 A17376",
+    "brand": "Breitling",
+    "slug": "breitling-superocean-44-a17376",
+    "reference": "https://shop.hodinkee.com/products/breitling-superocean-a17376-10-10-brt-xvq23y",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-SuperOcean-A17376-10-10-BRT-XVQ23Y-763778dcc372.jpg?v=1717949644",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Breitling-SuperOcean-A17376-10-10-BRT-XVQ23Y-6b5983b28b5c.jpg?v=1717949644"
+  },
+  {
+    "model": "Pelagos 25610TNL",
+    "brand": "Tudor",
+    "slug": "tudor-pelagos-25610tnl",
+    "reference": "https://shop.hodinkee.com/products/tudor-pelagos-25610tnl-10-21-tud-sl37tq",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Pelagos-25610TNL-10-21-TUD-SL37TQ-bded0273a14c.jpg?v=1713287956",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Tudor-Pelagos-25610TNL-10-21-TUD-SL37TQ-4233da1def60.jpg?v=1713287956"
+  },
+  {
+    "model": "Seamaster 300M Co-Axial Master Chronometer 210.30.42.20.04.001",
+    "brand": "Omega",
+    "slug": "omega-seamaster-300m-co-axial-master-chronometer-210-30-42-20-04-001",
+    "reference": "https://shop.hodinkee.com/products/omega-seamaster-300m-210-30-42-20-04-001-10-10-ome-m2t106",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Seamaster-300M-210-30-42-20-04-001-10-10-OME-M2T106-5a0a8ec2ebf5.jpg?v=1713100749",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Seamaster-300M-210-30-42-20-04-001-10-10-OME-M2T106-dfe0deca8860.jpg?v=1713100749"
+  },
+  {
+    "model": "S477 Diver Ceramic Purple",
+    "brand": "Seestern",
+    "slug": "seestern-s477-diver-ceramic-purple",
+    "reference": "https://sugesswatch.com/products/seestern-s477-diver-purple-dial-ceramic-bezel",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/f_2copy.jpg?v=1792784994",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/06_5a76f716-05aa-4741-aaa2-c5f5e4b8f7c5.jpg?v=1792784994"
+  },
+  {
+    "model": "S477 Diver Ceramic Green",
+    "brand": "Seestern",
+    "slug": "seestern-s477-diver-ceramic-green",
+    "reference": "https://sugesswatch.com/products/seestern-s477-diver-green-dial-ceramic-bezel",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/2copffy.jpg?v=1792784838",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/03_e0a3fed6-3732-4a12-a67c-338723c27df6.jpg?v=1792784838"
+  },
+  {
+    "model": "HydroConquest Ceramic Bezel Two-Tone 41mm Black",
+    "brand": "Longines",
+    "slug": "longines-hydroconquest-ceramic-bezel-two-tone-41mm-black",
+    "reference": "https://teddybaldassarre.com/products/hydroconquest-ceramic-bezel-two-tone-41mm-black-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/watch-collection-hydroconquest-l3-781-3-56-7-5cdce2-hero_clipped_rev_1.jpg?v=1769014534",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/hydroconquest-l3-781-3-56-7-detailed-view-2741x2000-4-9ace15_clipped_rev_1.jpg?v=1769014562"
+  },
+  {
+    "model": "Ocean Star S450 YM Grey ST2130",
+    "brand": "Sugess",
+    "slug": "sugess-ocean-star-s450-ym-grey-st2130",
+    "reference": "https://sugesswatch.com/products/ocean-star-s450-ym-diver-watch-st2130-ceramic-bezel-black-dial-limited-edition",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/copy_0dd8d452-77d1-407d-a844-eec9dd728aee.jpg?v=1719227756",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/31_d8d1c44b-059a-4985-b069-8ed69b0d5477.jpg?v=1719228785"
+  },
+  {
+    "model": "Ocean Star S450 YM Blue ST2130",
+    "brand": "Sugess",
+    "slug": "sugess-ocean-star-s450-ym-blue-st2130",
+    "reference": "https://sugesswatch.com/products/ocean-star-s450-ym-diver-watch-st2130-ceramic-bezel-blue-dial-limited-edition",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/11_a5509b6c-0d20-44cb-b370-0ede71738354.png?v=1719577127",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/18_635c2bf0-c295-4f57-9b50-da0b5c49f979.jpg?v=1719228184"
+  },
+  {
+    "model": "Seamaster Diver 300M Ceramic Brown 43.5mm",
+    "brand": "Omega",
+    "slug": "omega-seamaster-diver-300m-ceramic-brown-43-5mm",
+    "reference": "https://teddybaldassarre.com/products/omega-seamaster-diver-300m-ceramic-43-5mm-brown-sedna™-gold-accents-on-rubber-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/O21062442013001_1.png?v=1793815501",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/O21062442013001_4.png?v=1793815502"
+  },
+  {
+    "model": "Seamaster Diver 300M Ceramic Blue 43.5mm",
+    "brand": "Omega",
+    "slug": "omega-seamaster-diver-300m-ceramic-blue-43-5mm",
+    "reference": "https://teddybaldassarre.com/products/omega-seamaster-diver-300m-ceramic-43-5mm-blue-titanium-accents-on-rubber-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/O21092442003001_1.png?v=1793815395",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/O21092442003001_4.png?v=1793815396"
+  },
+  {
+    "model": "Submariner Date Bluesy 126613LB",
+    "brand": "Rolex",
+    "slug": "rolex-submariner-date-bluesy-126613lb",
+    "reference": "https://wristaficionado.com/products/rolex-submariner-date-126613lb-bluesy-stainless-steel-yellow-gold-blue-dial-2028",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/rolex-submariner-date-126613lb-bluesy-stainless-steel-yellow-gold-blue-dial-2025-rolex-1191563043.jpg?v=1757107299",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/rolex-submariner-date-126613lb-bluesy-stainless-steel-yellow-gold-blue-dial-2025-rolex-1191563042.jpg?v=1757107296"
+  },
+  {
+    "model": "Submariner 114060",
+    "brand": "Rolex",
+    "slug": "rolex-submariner-114060",
+    "reference": "https://shop.hodinkee.com/products/rolex-submariner-114060-10-10-rol-usqkpb",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Submariner-114060-10-10-ROL-USQKPB-95f68fb49e97.jpg?v=1714358336",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Submariner-114060-10-10-ROL-USQKPB-d0e0a7ca1701.jpg?v=1714358336"
+  },
+  {
+    "model": "Sea-Dweller 16600",
+    "brand": "Rolex",
+    "slug": "rolex-sea-dweller-16600",
+    "reference": "https://shop.hodinkee.com/products/rolex-sea-dweller-16600-10-21-rol-0tlxqz",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Sea-Dweller-16600-10-21-ROL-0TLXQZ-a095e69af014.jpg?v=1714574007",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Sea-Dweller-16600-10-21-ROL-0TLXQZ-1ea4f98361ec.jpg?v=1714574007"
+  },
+  {
+    "model": "Sea-Dweller Deepsea 116660",
+    "brand": "Rolex",
+    "slug": "rolex-sea-dweller-deepsea-116660",
+    "reference": "https://shop.hodinkee.com/products/rolex-sea-dweller-deepsea-116660-10-10-rol-egvfxa",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Sea-Dweller-Deepsea-116660-10-10-ROL-EGVFXA-a251b9d584a3.jpg?v=1716599209",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Sea-Dweller-Deepsea-116660-10-10-ROL-EGVFXA-029386de4838_59fdc6a1-b8ad-43fb-af38-b8680175830e.jpg?v=1716599209"
+  },
+  {
+    "model": "Sea-Dweller 126660",
+    "brand": "Rolex",
+    "slug": "rolex-sea-dweller-126660",
+    "reference": "https://shop.hodinkee.com/products/rolex-sea-dweller-126660-10-21-rol-lpq8jz",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Sea-Dweller-126660-10-21-ROL-LPQ8JZ-cd9d926825f5_c0527527-b137-4fb6-bdcf-14db7af4cb0e.jpg?v=1717427908",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Sea-Dweller-126660-10-21-ROL-LPQ8JZ-7d4de2b351f8_4a1b7d9f-92f8-417d-94de-2e06ce118d71.jpg?v=1717427908"
+  },
+  {
+    "model": "Sea-Dweller 126600",
+    "brand": "Rolex",
+    "slug": "rolex-sea-dweller-126600",
+    "reference": "https://wristaficionado.com/products/rolex-sea-dweller-126600-stainless-steel-black-dial-2026",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/rolex-sea-dweller-126600-stainless-steel-black-dial-2018-rolex-40536426152180.jpg?v=1706875384",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/rolex-sea-dweller-126600-stainless-steel-black-dial-2018-rolex-40536426447092.jpg?v=1706882941"
+  },
+  {
+    "model": "Deepsea James Cameron 136660",
+    "brand": "Rolex",
+    "slug": "rolex-deepsea-james-cameron-136660",
+    "reference": "https://wristaficionado.com/products/rolex-deepsea-sea-dweller-136660-james-cameron-stainless-steel-blue-dial-2026",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/rolex-deepsea-sea-dweller-136660-james-cameron-stainless-steel-blue-dial-2024-rolex-1220806027.jpg?v=1770933988",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/rolex-deepsea-sea-dweller-136660-james-cameron-stainless-steel-blue-dial-2024-rolex-1220806026.jpg?v=1770933970"
+  },
+  {
+    "model": "Seamaster Planet Ocean 600M 217.32.42.21.01.003",
+    "brand": "Omega",
+    "slug": "omega-seamaster-planet-ocean-600m-217-32-42-21-01-003",
+    "reference": "https://www.belmontwatches.com/products/omega-seamaster-planet-ocean-600m-217-32-42-21-01-003",
+    "front": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOcean600M217.32.42.21.01.003DSC02737.jpg?v=1796935871",
+    "detail": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOcean600M217.32.42.21.01.003DSC02740.jpg?v=1796935872"
+  },
+  {
+    "model": "Seamaster Planet Ocean Diver 600M 232.30.46.21.01.001",
+    "brand": "Omega",
+    "slug": "omega-seamaster-planet-ocean-diver-600m-232-30-46-21-01-001",
+    "reference": "https://www.belmontwatches.com/products/omega-seamaster-planet-ocean-diver-600m-232-30-46-21-01-001",
+    "front": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOceanDiver600M232.30.46.21.01.001DSC01612.jpg?v=1794265934",
+    "detail": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOceanDiver600M232.30.46.21.01.001DSC01603.jpg?v=1794265933"
+  },
+  {
+    "model": "Seamaster Planet Ocean 600M 2208.50",
+    "brand": "Omega",
+    "slug": "omega-seamaster-planet-ocean-600m-2208-50",
+    "reference": "https://www.belmontwatches.com/products/omega-seamaster-planet-ocean-600m-2208-50",
+    "front": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOcean600M2208.50DSC01216.jpg?v=1793657478",
+    "detail": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOcean600M2208.50DSC01219.jpg?v=1793657478"
+  },
+  {
+    "model": "Seamaster Planet Ocean 600M Chronograph 215.30.46.51.03.001",
+    "brand": "Omega",
+    "slug": "omega-seamaster-planet-ocean-600m-chronograph-215-30-46-51-03-001",
+    "reference": "https://www.belmontwatches.com/products/omega-seamaster-planet-ocean-600m-chronograph-215-30-46-51-03-001",
+    "front": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOcean600MChronograph215.30.46.51.03.001DSC00009.jpg?v=1791833609",
+    "detail": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/OmegaSeamasterPlanetOcean600MChronograph215.30.46.51.03.001DSC00001.jpg?v=1791833609"
+  },
+  {
+    "model": "Sea-Dweller Two-Tone 126603",
+    "brand": "Rolex",
+    "slug": "rolex-sea-dweller-two-tone-126603",
+    "reference": "https://www.moyerfinejewelers.com/products/rolex-sea-dweller-126603-two-tone-18ky-ss-43mm-black-dial-b-p-2022",
+    "front": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC00708.jpg?v=1791612967",
+    "detail": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC00733_19303ef2-e0c6-4c1e-a5be-19ecec4582f2.jpg?v=1791612967"
+  },
+  {
+    "model": "American Classic Intra-Matic Auto Chrono 40mm Green",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-intra-matic-auto-chrono-40mm-green",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-intra-matic-auto-chrono-40mm-green-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/H38416560.png?v=1797455943",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/H38416560_4.png?v=1797455944"
+  },
+  {
+    "model": "American Classic Intra-Matic Auto Chrono 40mm Blue",
+    "brand": "Hamilton",
+    "slug": "hamilton-american-classic-intra-matic-auto-chrono-40mm-blue",
+    "reference": "https://teddybaldassarre.com/products/hamilton-american-classic-intra-matic-auto-chrono-40mm-blue-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h38416541.png?v=1796921096",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/5_cdfd3c53-ea09-4b10-b158-991b6279ac7c.jpg?v=1753820258"
+  },
+  {
+    "model": "Hesagraph Cannoli H19F25C",
+    "brand": "HTD",
+    "slug": "htd-hesagraph-cannoli-h19f25c",
+    "reference": "https://www.belmontwatches.com/products/htd-hesagraph-cannoli-bi-compax-chronograph-h19f25c",
+    "front": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/HTDHesagraphCannoliBi-CompaxChronographH19F25CDSC08990.jpg?v=1789674658",
+    "detail": "https://cdn.shopify.com/s/files/1/0518/0214/4926/files/HTDHesagraphCannoliBi-CompaxChronographH19F25CDSC08995.jpg?v=1789674658"
+  },
+  {
+    "model": "Heritage Bicompax Annual 41mm",
+    "brand": "Carl F. Bucherer",
+    "slug": "carl-f-bucherer-heritage-bicompax-annual-41mm",
+    "reference": "https://www.moyerfinejewelers.com/products/carl-f",
+    "front": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC01637_886064ab-929e-4409-9b72-a32cf0d0974d.jpg?v=1792877168",
+    "detail": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC01658_d56454ff-19b8-471b-8812-17cd3f711f49.jpg?v=1792877169"
+  },
+  {
+    "model": "Heritage Bicompax Boston 00.10803.08.92.73",
+    "brand": "Carl F. Bucherer",
+    "slug": "carl-f-bucherer-heritage-bicompax-boston-00-10803-08-92-73",
+    "reference": "https://www.moyerfinejewelers.com/products/carl-f-bucherer-heritage-bicompax-annual-hometown-edition-boston-00-10803-08-92-73-ss-41mm-green-dial-b-p-2025",
+    "front": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC01379_2ebfb5d9-6ff4-4e63-9995-1905c9052b3b.jpg?v=1792680968",
+    "detail": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC01406_9971706a-c17a-4d3f-a838-12804b564967.jpg?v=1792680968"
+  },
+  {
+    "model": "Monaco Calibre 12 CAW2111",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-monaco-calibre-12-caw2111",
+    "reference": "https://shop.hodinkee.com/products/tag-heuer-monaco-caw2111-10-10-tag-805gdm",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Monaco-CAW2111-10-10-TAG-805GDM-6f1379bb4667_59fcf077-eb8f-4006-a872-c9b01dddbc1b.jpg?v=1716065940",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/TAG-Heuer-Monaco-CAW2111-10-10-TAG-805GDM-1ae648b9b932_653f2beb-4a4b-4ccb-afa6-e39a7ca7cfdf.jpg?v=1716065940"
+  },
+  {
+    "model": "Chrono S443 Blue ST19",
+    "brand": "Seestern",
+    "slug": "seestern-chrono-s443-blue-st19",
+    "reference": "https://sugesswatch.com/products/seestern-chrono-s443-chronograph-blue-dial-st19-movement-lumed",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/39c1acd38074d0d77f65d5a4139196dd_ee31d883-cd8e-4824-93f7-94d01016143f.jpg?v=1768553753",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/02_2_afa42d18-a0d5-444b-ae90-7c591f5e96b6.jpg?v=1768553678"
+  },
+  {
+    "model": "Chrono S443 Pink ST19",
+    "brand": "Seestern",
+    "slug": "seestern-chrono-s443-pink-st19",
+    "reference": "https://sugesswatch.com/products/seestern-chrono-s443-chronograph-pink-st19-movement-lumed",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/443_1_8096b3cf-615b-44b1-b433-b2449f424a77.jpg?v=1770893173",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/443_2_30af388c-d5de-41ef-a505-5e0679ee4280.png?v=1770893092"
+  },
+  {
+    "model": "1963 Chronograph SU1963BN 38mm",
+    "brand": "Sugess",
+    "slug": "sugess-1963-chronograph-su1963bn-38mm",
+    "reference": "https://sugesswatch.com/products/seagull-movement-watch-su1963bn-1963-38mm-china-tianjin-swan-neck",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC9570_1_copycopy.jpg?v=1710557348",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC9533.jpg?v=1710557348"
+  },
+  {
+    "model": "1963 Chronograph SU1963GM 38mm",
+    "brand": "Sugess",
+    "slug": "sugess-1963-chronograph-su1963gm-38mm",
+    "reference": "https://sugesswatch.com/products/seagull-movement-watch-su1963gm-1963-38mm-green-dial",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/Sugess_watch_SU1962SGM_jpg.webp?v=1763800938",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/09_b4b19518-ee7f-4f9a-b98d-e5e202141683.jpg-3.webp?v=1763800938",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/08_8ac39f4c-f52a-45ab-9674-ef8fb301fab2.jpg-2.webp?v=1763800938"
+    ]
+  },
+  {
+    "model": "Daytona 116500LN",
+    "brand": "Rolex",
+    "slug": "rolex-daytona-116500ln",
+    "reference": "https://shop.hodinkee.com/products/rolex-daytona-116500ln-10-21-rol-hrq421",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-116500LN-10-21-ROL-HRQ421-2876965440eb.jpg?v=1717456838",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-116500LN-10-21-ROL-HRQ421-26ef0de0c12c.jpg?v=1717456838"
+  },
+  {
+    "model": "Daytona 16523",
+    "brand": "Rolex",
+    "slug": "rolex-daytona-16523",
+    "reference": "https://shop.hodinkee.com/products/rolex-daytona-16523-10-21-rol-b74jgt",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-16523-10-21-ROL-B74JGT-d685bd7a4cb0.jpg?v=1714614182",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-16523-10-21-ROL-B74JGT-37389e6b4307.jpg?v=1714614182"
+  },
+  {
+    "model": "Speedmaster 326.30.40.50.06.001",
+    "brand": "Omega",
+    "slug": "omega-speedmaster-326-30-40-50-06-001",
+    "reference": "https://shop.hodinkee.com/products/omega-speedmaster-326-30-40-50-06-001-10-21-ome-5mjr9x",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-326-30-40-50-06-001-10-21-OME-5MJR9X-34407b69d10b.jpg?v=1714572674",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-326-30-40-50-06-001-10-21-OME-5MJR9X-b9c2c971f33e.jpg?v=1714572674"
+  },
+  {
+    "model": "Speedmaster 3559.32.00",
+    "brand": "Omega",
+    "slug": "omega-speedmaster-3559-32-00",
+    "reference": "https://shop.hodinkee.com/products/omega-speedmaster-3559-32-00-10-21-ome-tbb55q",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-3559-32-00-10-21-OME-TBB55Q-2c8a8573add0.jpg?v=1715572228",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-3559-32-00-10-21-OME-TBB55Q-0038e82a168b.jpg?v=1715572228"
+  },
+  {
+    "model": "Speedmaster 311.30.42.30.03.001",
+    "brand": "Omega",
+    "slug": "omega-speedmaster-311-30-42-30-03-001",
+    "reference": "https://shop.hodinkee.com/products/omega-speedmaster-311-30-42-30-03-001-10-21-ome-duc4g6",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-311-30-42-30-03-001-10-21-OME-DUC4G6-2fd29eda5e20.jpg?v=1714572360",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-311-30-42-30-03-001-10-21-OME-DUC4G6-d3e415c77757.jpg?v=1714572360"
+  },
+  {
+    "model": "Daytona 116506",
+    "brand": "Rolex",
+    "slug": "rolex-daytona-116506",
+    "reference": "https://shop.hodinkee.com/products/rolex-daytona-116506-10-21-rol-17jbr2",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-116506-10-21-ROL-17JBR2-b79913d4c21e.jpg?v=1713288162",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-116506-10-21-ROL-17JBR2-3f335eb46601.jpg?v=1713288162"
+  },
+  {
+    "model": "Daytona 116508",
+    "brand": "Rolex",
+    "slug": "rolex-daytona-116508",
+    "reference": "https://shop.hodinkee.com/products/rolex-daytona-116508-10-10-rol-rszbhc",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-116508-10-10-ROL-RSZBHC-7153af46f0fd_258f5242-12da-4470-9dc7-c2cf6bb1329f.jpg?v=1724087945",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/Rolex-Daytona-116508-10-10-ROL-RSZBHC-d75740c42ba9_10f9da03-1982-407a-ae3c-f8fc52d95e02.jpg?v=1724087945"
+  },
+  {
+    "model": "Speedmaster Reduced Chronograph 3510.50.00",
+    "brand": "Omega",
+    "slug": "omega-speedmaster-reduced-chronograph-3510-50-00",
+    "reference": "https://shop.hodinkee.com/products/omega-speedmaster-reduced-3510-50-00-10-10-ome-z4adbg",
+    "front": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-Reduced-3510-50-00-10-10-OME-Z4ADBG-9d5b6fcdec6f.jpg?v=1719357462",
+    "detail": "https://cdn.shopify.com/s/files/1/0146/0732/files/OMEGA-Speedmaster-Reduced-3510-50-00-10-10-OME-Z4ADBG-27f3c79f01f2.jpg?v=1719357462"
+  },
+  {
+    "model": "Carrera Extreme Sport Titanium 44mm",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-carrera-extreme-sport-titanium-44mm",
+    "reference": "https://teddybaldassarre.com/products/44mm-cal-th-20-black-skeleton-dial-black-rubber-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CBU2080.FT6272-Soldier.png?v=1793027554",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CBU2080.FT6272-Dialdetails.png?v=1793027742"
+  },
+  {
+    "model": "Monza Flyback Carbon Red 42mm",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-monza-flyback-carbon-red-42mm",
+    "reference": "https://teddybaldassarre.com/products/monza-flyback-chronometer-carbon-limited-edition-42mm-black-red-accents-on-fabric-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CR5092.FC8372-Soldier.png?v=1794585253",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CR5092.FC8372-Dial.png?v=1794585253"
+  },
+  {
+    "model": "Monza Flyback Carbon Blue 42mm",
+    "brand": "TAG Heuer",
+    "slug": "tag-heuer-monza-flyback-carbon-blue-42mm",
+    "reference": "https://teddybaldassarre.com/products/monza-flyback-chronometer-carbon-limited-edition-42mm-black-bllue-accents-on-fabric-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CR5090.FN6001-Soldier.png?v=1794584985",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/CR5090.FN6001-Dial.png?v=1794584987"
+  },
+  {
+    "model": "Spirit Pilot Flyback Chronograph 39.5mm Blue",
+    "brand": "Longines",
+    "slug": "longines-spirit-pilot-flyback-chronograph-39-5mm-blue",
+    "reference": "https://teddybaldassarre.com/products/spirit-flyback-chrono-39mm-blue-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/L3.721.4.93.6.png?v=1790015710",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/L3.721.4.93.6_3.png?v=1790015710"
+  },
+  {
+    "model": "Waterbury Ace Fly-Back 43mm TW2Y70000VQ",
+    "brand": "Timex",
+    "slug": "timex-waterbury-ace-fly-back-43mm-tw2y70000vq",
+    "reference": "https://timex.com/products/waterbury-ace-fly-back-chronograph-43mm-leather-strap-watch-tw2y70000",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2Y70000_7a9bfbab-7bc9-4d0a-8971-94c0cb89834e.png?v=1793111878",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2Y70000_M.jpg?v=1793111878"
+  },
+  {
+    "model": "Pan Am Fly-Back 43mm TW2W97200JR",
+    "brand": "Timex",
+    "slug": "timex-pan-am-fly-back-43mm-tw2w97200jr",
+    "reference": "https://timex.com/products/pan-am-x-timex-fly-back-chronograph-43mm-leather-strap-watch-tw2w97200",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2W97200_67ae42fc-7b0f-4579-9013-5b454fb55fd1.png?v=1787597033",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2W97200_C_67e6cd1e-0b0a-442d-b76c-77bfad60c3ef.png?v=1787597033",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2W97200_D_5296520c-54ad-43dc-9c91-969b832789d1.png?v=1787597033"
+    ]
+  },
+  {
+    "model": "Code 11.59 Flyback 26393CR.OO.A008KB.01",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-code-11-59-flyback-26393cr-oo-a008kb-01",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-code-11-59-26393cr-oo-a008kb-01-flyback-chronograph-rose-gold-white-gold-grey-dial-2022",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-code-11-59-26393cr-oo-a008kb-01-flyback-chronograph-rose-gold-white-gold-grey-dial-2022-audemars-piguet-1270652704.jpg?v=1796072389",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-code-11-59-26393cr-oo-a008kb-01-flyback-chronograph-rose-gold-white-gold-grey-dial-2022-audemars-piguet-1270652701.jpg?v=1796072371"
+  },
+  {
+    "model": "Nautilus Denim 5980/60G-001",
+    "brand": "Patek Philippe",
+    "slug": "patek-philippe-nautilus-denim-5980-60g-001",
+    "reference": "https://wristaficionado.com/products/patek-philippe-nautilus-5980-60g-001-denim-flyback-chronograph-white-gold-blue-gray-dial-2028",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/patek-philippe-nautilus-5980-60g-001-flyback-chronograph-white-gold-blue-gray-dial-2024-patek-philippe-41818949026036.jpg?v=1717435601",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/patek-philippe-nautilus-5980-60g-001-denim-flyback-chronograph-white-gold-blue-gray-dial-2024-patek-philippe-1189602742.png?v=1756308331"
+  },
+  {
+    "model": "Nautilus Travel Time 5990/1A-011",
+    "brand": "Patek Philippe",
+    "slug": "patek-philippe-nautilus-travel-time-5990-1a-011",
+    "reference": "https://wristaficionado.com/products/patek-philippe-nautilus-5990-1a-011-travel-time-flyback-chronograph-stainless-steel-blue-dial-2026",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/patek-philippe-nautilus-5990-1a-011-travel-time-flyback-chronograph-stainless-steel-blue-dial-2025-patek-philippe-1191542675.jpg?v=1757092778",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/patek-philippe-nautilus-5990-1a-011-travel-time-flyback-chronograph-stainless-steel-blue-dial-2025-patek-philippe-1191542674.jpg?v=1757092776"
+  },
+  {
+    "model": "RM 11-01 Roberto Mancini",
+    "brand": "Richard Mille",
+    "slug": "richard-mille-rm-11-01-roberto-mancini",
+    "reference": "https://wristaficionado.com/products/richard-mille-rm-11-01-titanium-flyback-chronograph-roberto-mancini-2018",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/richard-mille-rm-11-01-titanium-flyback-chronograph-roberto-mancini-2018-richard-mille-1261179231.jpg?v=1791227769",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/richard-mille-rm-11-01-titanium-flyback-chronograph-roberto-mancini-2018-richard-mille-1261179228.jpg?v=1791227747"
+  },
+  {
+    "model": "Jazzmaster Skeleton Auto 40mm White",
+    "brand": "Hamilton",
+    "slug": "hamilton-jazzmaster-skeleton-auto-40mm-white",
+    "reference": "https://teddybaldassarre.com/products/hamilton-jazzmaster-skeleton-auto-40mm-white-on-leather-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h42535810.png?v=1797455388",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/h42535810_2.png?v=1797455389"
+  },
+  {
+    "model": "True Square Skeleton Ceramic 38mm Black",
+    "brand": "Rado",
+    "slug": "rado-true-square-skeleton-ceramic-38mm-black",
+    "reference": "https://teddybaldassarre.com/products/rado-true-square-skeleton-ceramic-38mm-black-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/R27197152.png?v=1796999122",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/R27197152_2.png?v=1796999122"
+  },
+  {
+    "model": "Urban Skeleton V2 Titanium Blue",
+    "brand": "Boderry",
+    "slug": "boderry-urban-skeleton-v2-titanium-blue",
+    "reference": "https://www.boderry.com/products/urban-titanium-skeleton-v2-blue",
+    "front": "https://cdn.shopify.com/s/files/1/0299/6954/7399/products/A01T-07.jpg?v=1764932201",
+    "detail": "https://cdn.shopify.com/s/files/1/0299/6954/7399/products/0H8A5598_b01d8b6a-c419-47cc-9134-0fbcb1260f4b.jpg?v=1764932201"
+  },
+  {
+    "model": "PRX Skeleton × Damian Lillard 44mm",
+    "brand": "Tissot",
+    "slug": "tissot-prx-skeleton-damian-lillard-44mm",
+    "reference": "https://teddybaldassarre.com/products/prx-skeleton-x-damian-lillard-special-edition-44mm-burgundy-on-rubber-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Untitled-1_94ad75a6-a1db-4d76-97fa-2a407dff3320.png?v=1791213614",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/T1374051737100-DialDetail.png?v=1792526144"
+  },
+  {
+    "model": "Harry Potter Waterbury Skeleton 39mm TW2Y75500JR",
+    "brand": "Timex",
+    "slug": "timex-harry-potter-waterbury-skeleton-39mm-tw2y75500jr",
+    "reference": "https://timex.com/products/harry-potter-x-timex-waterbury-skeleton-automatic-39mm-leather-strap-watch-tw2y75500",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2Y75500_128f382b-de48-4368-ad13-9125432725a0.png?v=1787793139",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW2Y75500_M_jpg.jpg?v=1787793139"
+  },
+  {
+    "model": "Santos-Dumont Micro-Rotor WHSA0032",
+    "brand": "Cartier",
+    "slug": "cartier-santos-dumont-micro-rotor-whsa0032",
+    "reference": "https://wristaficionado.com/products/cartier-santos-dumont-large-whsa0032-micro-rotor-stainless-steel-skeleton-dial",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/cartier-santos-dumont-large-whsa0032-micro-rotor-stainless-steel-skeleton-dial-cartier-1267067155.jpg?v=1794430689",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/cartier-santos-dumont-large-whsa0032-micro-rotor-stainless-steel-skeleton-dial-cartier-1267067154.jpg?v=1794430673"
+  },
+  {
+    "model": "Royal Oak Openworked 15407ST.OO.1220ST.01",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-royal-oak-openworked-15407st-oo-1220st-01",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-royal-oak-15407st-oo-1220st-01-double-balance-wheel-stainless-steel-openworked-dial-2018",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-15407st-oo-1220st-01-double-balance-wheel-stainless-steel-openworked-dial-2024-audemars-piguet-1231720940.jpg?v=1775774589",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-15407st-oo-1220st-01-double-balance-wheel-stainless-steel-openworked-dial-2024-audemars-piguet-1231720939.jpg?v=1775774626"
+  },
+  {
+    "model": "Royal Oak Cactus Jack 26585CM.OO.D301VE.01",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-royal-oak-cactus-jack-26585cm-oo-d301ve-01",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-royal-oak-26585cm-oo-d301ve-01-travis-scott-cactus-jack-perpetual-calendar-openworked-limited-edition-of-200-2023",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-26585cm-oo-d301ve-01-travis-scott-cactus-jack-perpetual-calendar-openworked-limited-edition-of-200-2023-audemars-piguet-1265780926.jpg?v=1793739586",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-26585cm-oo-d301ve-01-travis-scott-cactus-jack-perpetual-calendar-openworked-limited-edition-of-200-2023-audemars-piguet-1265780927.jpg?v=1793739568"
+  },
+  {
+    "model": "Royal Oak Openworked 15467BA.OO.1256BA.01",
+    "brand": "Audemars Piguet",
+    "slug": "audemars-piguet-royal-oak-openworked-15467ba-oo-1256ba-01",
+    "reference": "https://wristaficionado.com/products/audemars-piguet-royal-oak-15467ba-oo-1256ba-01-double-balance-wheel-yellow-gold-openworked-dial-2026",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-15467ba-oo-1256ba-01-double-balance-wheel-yellow-gold-openworked-dial-2026-audemars-piguet-1272629518.jpg?v=1797281950",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/audemars-piguet-royal-oak-15467ba-oo-1256ba-01-double-balance-wheel-yellow-gold-openworked-dial-2026-audemars-piguet-1272629514.jpg?v=1797281925"
+  },
+  {
+    "model": "Santos Large Skeleton WHSA0008",
+    "brand": "Cartier",
+    "slug": "cartier-santos-large-skeleton-whsa0008",
+    "reference": "https://wristaficionado.com/products/cartier-santos-large-whsa0008-rose-gold-skeleton-dial-2018",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/cartier-santos-large-whsa0008-rose-gold-skeleton-dial-2018-cartier-1265627872.jpg?v=1793653209",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/cartier-santos-large-whsa0008-rose-gold-skeleton-dial-2018-cartier-1265627869.jpg?v=1793653185"
+  },
+  {
+    "model": "Tourbillon Master SU8007SW",
+    "brand": "Sugess",
+    "slug": "sugess-tourbillon-master-su8007sw",
+    "reference": "https://sugesswatch.com/products/sugess-tourbillon-master-su8007sw",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC_7478.jpg?v=1710212498",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC_7478_1.jpg?v=1715922265"
+  },
+  {
+    "model": "Tourbillon Master SU8007RWD2 Rose Gold Case",
+    "brand": "Sugess",
+    "slug": "sugess-tourbillon-master-su8007rwd2-rose-gold-case",
+    "reference": "https://sugesswatch.com/products/sugess-tourbillon-master-su8007rwd2",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC_7587copy_c50f73e6-6e50-417e-bde8-485a0b02324b.jpg?v=1709466830",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC_7587.jpg?v=1709466830"
+  },
+  {
+    "model": "Tourbillon Master 429 ST8235 Moon Phase Tourbillon",
+    "brand": "Sugess",
+    "slug": "sugess-tourbillon-master-429-st8235-moon-phase-tourbillon",
+    "reference": "https://sugesswatch.com/products/sugess-tourbillon-master-s429-st8235-moon-phase-tourbillon",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/230422-_-_12_-_02_6feec682-8a35-4c53-bbb3-55a295b63a0a.jpg?v=1704438455",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/230422-_-_12_-_04_0e9a97e7-1755-40e9-8c0b-8632a1cc9aa2.jpg?v=1704438455"
+  },
+  {
+    "model": "Tourbillon Master SU8007GW3 Rose Gold",
+    "brand": "Sugess",
+    "slug": "sugess-tourbillon-master-su8007gw3-rose-gold",
+    "reference": "https://sugesswatch.com/products/sugess-tourbillon-master-su8007gw3",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/9de353db0f1f274159b6161d6d1ac26d_34141981-7bc4-4150-aec8-867f39154fa8.jpg?v=1704438690",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC6382.jpg?v=1704438690"
+  },
+  {
+    "model": "Tourbillon SE8007SK Black Indices",
+    "brand": "Seakors",
+    "slug": "seakors-tourbillon-se8007sk-black-indices",
+    "reference": "https://sugesswatch.com/products/se8007sk",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/78ef9c76ac5f69a58f86122ba379a3aa.jpg?v=1762419969",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/DSC_1233.jpg?v=1762419969"
+  },
+  {
+    "model": "Tourbillon SE8002GW Automatic Movement Rose Gold Case",
+    "brand": "Seakors",
+    "slug": "seakors-tourbillon-se8002gw-automatic-movement-rose-gold-case",
+    "reference": "https://sugesswatch.com/products/se8002gw",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/03copy_13b1e125-c99d-4b34-b7f0-6779fe6455b6.jpg?v=1704542044",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/dc006d3875a75803904fa540385e7683.jpg?v=1704542044"
+  },
+  {
+    "model": "Overseas Tourbillon 6007V/210G-B955",
+    "brand": "Vacheron Constantin",
+    "slug": "vacheron-constantin-overseas-tourbillon-6007v-210g-b955",
+    "reference": "https://wristaficionado.com/products/vacheron-constantin-overseas-6007v-210g-b955-tourbillon-high-jewellery-white-gold-blue-dial-diamond-baguette-bezel",
+    "front": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/vacheron-constantin-overseas-6007v-210g-b955-tourbillon-high-jewellery-white-gold-blue-dial-diamond-baguette-bezel-vacheron-constantin-1266837036.jpg?v=1794257893",
+    "detail": "https://cdn.shopify.com/s/files/1/0266/7141/5373/files/vacheron-constantin-overseas-6007v-210g-b955-tourbillon-high-jewellery-white-gold-blue-dial-diamond-baguette-bezel-vacheron-constantin-1266837033.jpg?v=1794257868"
+  },
+  {
+    "model": "Superman Titanium Tourbillon CMM.31",
+    "brand": "Yema",
+    "slug": "yema-superman-titanium-tourbillon-cmm-31",
+    "reference": "https://www.gnomonwatches.com/products/superman-titanium-tourbillon-cmm-31-ltd-ed-50pcs",
+    "front": "https://cdn.shopify.com/s/files/1/0213/7833/4784/files/YemaSupermanTitaniumTourbillonCMM.31LE.png?v=1776500034",
+    "detail": "https://cdn.shopify.com/s/files/1/0213/7833/4784/files/B_0000_SupermanTourbillonLEShopify03W1500.jpg?v=1776501599"
+  },
+  {
+    "model": "U41 Flying Tourbillon 0TSBT.O01A.K07OT",
+    "brand": "Angelus",
+    "slug": "angelus-u41-flying-tourbillon-0tsbt-o01a-k07ot",
+    "reference": "https://www.moyerfinejewelers.com/products/angelus-u41-flying-tourbillon-0tsbt-o01a-k07ot-titanium-42mm-dial-b-p-2023",
+    "front": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC00660-2.jpg?v=1791973158",
+    "detail": "https://cdn.shopify.com/s/files/1/0520/9554/9621/files/DSC00695_1c742464-c5ce-47f5-8743-3b6997075cf3.jpg?v=1791973158"
+  },
+  {
+    "model": "Time Warp",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-time-warp",
+    "reference": "https://www.mrjoneswatches.com/products/time-warp",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/SamTaylorFrontMenu.jpg?v=1787063371",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/time-warp-lifestyle-3.jpg?v=1787744561"
+  },
+  {
+    "model": "Starcatcher",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-starcatcher",
+    "reference": "https://www.mrjoneswatches.com/products/starcatcher",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/150-D6-Front-menu.jpg?v=1780998624",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/150-D6-Caseback.jpg?v=1780998624"
+  },
+  {
+    "model": "Beano x MJW",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-beano-x-mjw",
+    "reference": "https://www.mrjoneswatches.com/products/beano-x-mjw",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/150-L6-FRONT-MENU.jpg?v=1779099101",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/beano-lifestyle-5.jpg?v=1779196776"
+  },
+  {
+    "model": "The Silent Thief",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-the-silent-thief",
+    "reference": "https://www.mrjoneswatches.com/products/the-silent-thief",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/121-VP-Front_Menu.jpg?v=1788876331",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/silent-thief-4.jpg?v=1788882533"
+  },
+  {
+    "model": "A perfectly useless afternoon: mechanical",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-a-perfectly-useless-afternoon-mechanical",
+    "reference": "https://www.mrjoneswatches.com/products/a-perfectly-useless-afternoon-mechanical",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/103-M5-Front-Leather_b304f0bd-46c0-41dc-b5d7-3c017c13f761.jpg?v=1749216239",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/103-M3-new-cb.jpg?v=1757511862"
+  },
+  {
+    "model": "Colour Venn",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-colour-venn",
+    "reference": "https://www.mrjoneswatches.com/products/colour-venn",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/67-M5-Front-White_f63ae9cc-d065-4321-bc03-caa8100c46eb.jpg?v=1765354946",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/products/67-V9-cb-Swiss.jpg?v=1765354835"
+  },
+  {
+    "model": "Feline Fine",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-feline-fine",
+    "reference": "https://www.mrjoneswatches.com/products/feline-fine",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/138-P6-menu-fine_e7aed3f8-51c1-4075-97f5-55bab04e8eb2.jpg?v=1778583128",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/138-P6-menu-fucked_46387883-31df-49c6-bd35-c1e69e12ed61.jpg?v=1778583128"
+  },
+  {
+    "model": "Remixed Beam me up!",
+    "brand": "Mr Jones Watches",
+    "slug": "mr-jones-watches-remixed-beam-me-up",
+    "reference": "https://www.mrjoneswatches.com/products/remixed-beam-me-up",
+    "front": "https://cdn.shopify.com/s/files/1/1348/3759/files/remix-BMU.jpg?v=1775044271",
+    "detail": "https://cdn.shopify.com/s/files/1/1348/3759/files/112-R6-Flat.jpg?v=1775668861",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/1348/3759/files/112-R6.jpg?v=1775668861"
+    ]
+  },
+  {
+    "model": "S481 Enamel Purple ST2130",
+    "brand": "Sugess",
+    "slug": "sugess-s481-enamel-purple-st2130",
+    "reference": "https://sugesswatch.com/products/sugess-s481-titanium-purple-dial-automatic-seagull-st2130-movement-copy",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/copy_ed451f96-8be9-406f-b09b-d984b7cad25c.jpg?v=1796036615",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/1_17f18dfe-908b-46e9-a56d-e83afa453d39.jpg?v=1796036579"
+  },
+  {
+    "model": "S481 Enamel Blue ST2130",
+    "brand": "Sugess",
+    "slug": "sugess-s481-enamel-blue-st2130",
+    "reference": "https://sugesswatch.com/products/sugess-s481-titanium-blue-dial-automatic-seagull-st2130-movement",
+    "front": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/copy_40f4c983-731f-4ab2-84ac-e103729cb846.jpg?v=1796036514",
+    "detail": "https://cdn.shopify.com/s/files/1/0301/3745/0627/files/3_9caa9d49-ee44-4e55-99d8-a6b4204c976c.jpg?v=1796036484"
+  },
+  {
+    "model": "Vintage A1000SG-9D",
+    "brand": "Casio",
+    "slug": "casio-vintage-a1000sg-9d",
+    "reference": "https://www.casioau.com/products/casio-a1000sg-9d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A1000SG-9.png?v=1796100141",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A1000SG-9_N.png?v=1796100141"
+  },
+  {
+    "model": "Vintage A1000SR-5D",
+    "brand": "Casio",
+    "slug": "casio-vintage-a1000sr-5d",
+    "reference": "https://www.casioau.com/products/casio-a1000sr-5d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A1000SR-5.png?v=1796100140",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A1000SR-5_N.png?v=1796100140"
+  },
+  {
+    "model": "Vintage LA680WEMG-9A",
+    "brand": "Casio",
+    "slug": "casio-vintage-la680wemg-9a",
+    "reference": "https://www.casioau.com/products/casio-la680wemg-9a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/LA680WEMG-9A.png?v=1793599157",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/LA680WEM_LA680WEMG_feature_2_sp.jpg?v=1793599157"
+  },
+  {
+    "model": "Vintage LA680WEM-7A",
+    "brand": "Casio",
+    "slug": "casio-vintage-la680wem-7a",
+    "reference": "https://www.casioau.com/products/casio-la680wem-7a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/LA680WEM-7A.png?v=1793599157",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/LA680WEM_LA680WEMG_feature_1_sp.jpg?v=1793599157"
+  },
+  {
+    "model": "Vintage A158WEMG-9D",
+    "brand": "Casio",
+    "slug": "casio-vintage-a158wemg-9d",
+    "reference": "https://www.casioau.com/products/casio-a158wemg-9d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A158WEMG-9.png?v=1793599158",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A158WEMG-9_AQ-230EMG-9A_hand.jpg?v=1795478229"
+  },
+  {
+    "model": "Vintage A1000SP-7D",
+    "brand": "Casio",
+    "slug": "casio-vintage-a1000sp-7d",
+    "reference": "https://www.casioau.com/products/casio-a1000sp-7d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A1000SP-7.png?v=1782885393",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A1000SP-7_package.png?v=1782885393"
+  },
+  {
+    "model": "Vintage LA670WES-7A",
+    "brand": "Casio",
+    "slug": "casio-vintage-la670wes-7a",
+    "reference": "https://www.casioau.com/products/casio-la670wes-7a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/LA670WES-7A.png?v=1780383281",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/LA670WES_LA670WES_kv.jpg?v=1780383280"
+  },
+  {
+    "model": "Vintage A159WEVJ-2D",
+    "brand": "Casio",
+    "slug": "casio-vintage-a159wevj-2d",
+    "reference": "https://casioau.com/products/casio-a159wevj-2d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A159WEVJ-2.png?v=1775017567",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A159WEVJ_kv_ea42613b-4c31-490f-95bc-484363aaca90.jpg?v=1775017566"
+  },
+  {
+    "model": "G-SHOCK GWB5600CDF-4D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gwb5600cdf-4d",
+    "reference": "https://www.casioau.com/products/gshock-gwb5600cdf-4d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GW-B5600CDF-4.png?v=1796100142",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-B2100CDF_GW-B5600CDF_kv_1daa406c-2523-4985-9050-c3ca74d236a7.jpg?v=1796100141"
+  },
+  {
+    "model": "G-SHOCK DWE5600MTM-8D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-dwe5600mtm-8d",
+    "reference": "https://www.casioau.com/products/gshock-dwe5600mtm-8d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DWE-5600MTM-8.png?v=1793599157",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DWE-5600MTM-8_model_20271108.jpg?v=1793599157"
+  },
+  {
+    "model": "G-SHOCK DW5900MTM-8D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-dw5900mtm-8d",
+    "reference": "https://www.casioau.com/products/gshock-dw5900mtm-8d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-5900MTM-8.png?v=1793599158",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-5900MTM-8_model_20271108.jpg?v=1793599157"
+  },
+  {
+    "model": "G-SHOCK DW6900SSH-1D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-dw6900ssh-1d",
+    "reference": "https://www.casioau.com/products/gshock-dw6900ssh-1d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-6900SSH-1.png?v=1793599159",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-6900SSH-1_square.jpg?v=1793599159"
+  },
+  {
+    "model": "G-SHOCK DW5600SSH-4D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-dw5600ssh-4d",
+    "reference": "https://www.casioau.com/products/gshock-dw5600ssh-4d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-5600SSH-4.png?v=1793599158",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-5600SSH-4_square.jpg?v=1793599157"
+  },
+  {
+    "model": "G-SHOCK DW5600BEP-9D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-dw5600bep-9d",
+    "reference": "https://www.casioau.com/products/gshock-dw5600bep-9-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-5600BEP-9.png?v=1788936247",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/DW-5600BEP-9_kv.jpg?v=1788936246"
+  },
+  {
+    "model": "G-SHOCK GBXH5600KI-5D",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gbxh5600ki-5d",
+    "reference": "https://www.casioau.com/products/gshock-gbxh5600ki-5d-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBX-H5600KI-5.png?v=1782885426",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBX-H5600KI-5_kv.jpg?v=1782885426"
+  },
+  {
+    "model": "Ironman Essential 10 T5K6089J",
+    "brand": "Timex",
+    "slug": "timex-ironman-essential-10-t5k6089j",
+    "reference": "https://timex.com/products/ironman-essential-10-full-size-resin-strap-watch-t5k608",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/T5K608_298d2236-7f48-466d-9791-0f3a2676f0f3.png?v=1792691493",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/T5K608_B_37d34459-1ba0-4a9a-b2b7-0eea0766af8e.png?v=1792691493"
+  },
+  {
+    "model": "Ironman Shock Endure 42mm TW5M648009J",
+    "brand": "Timex",
+    "slug": "timex-ironman-shock-endure-42mm-tw5m648009j",
+    "reference": "https://timex.com/products/timex-ironman-shock-endure-42mm-resin-strap-watch-tw5m64800",
+    "front": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW5M64800_06c2b6ec-8431-4d49-a19b-4e8587bef72a.png?v=1796075613",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/1198/5747/files/TW5M64800_M_bde6961a-0087-4b0c-9040-b44ae60f74f2.jpg?v=1796075613"
+  },
+  {
+    "model": "G-SHOCK GM2110D-8A",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gm2110d-8a",
+    "reference": "https://teddybaldassarre.com/products/gm2110d-8a-44-4mm-slate-grey-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_96885377-b996-4b47-a031-5c8dbeb4b156.png?v=1764011957",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_4e71b303-4f1f-4f44-87e8-f9fef3ca9d8a.png?v=1764011957"
+  },
+  {
+    "model": "AEQ110W-1A3",
+    "brand": "Casio",
+    "slug": "casio-aeq110w-1a3",
+    "reference": "https://www.watchdirect.com.au/products/casio-digital-black-resin-band-watch-aeq110w-1a3",
+    "front": "https://cdn.shopify.com/s/files/1/0550/0272/6575/files/36_750x_1800x1800_a51b4a8c-7abd-4dab-b7ba-f39fabb47441.png?v=1701161096",
+    "detail": "https://cdn.shopify.com/s/files/1/0550/0272/6575/files/AEQ-110W-1A3_01_1200x_1800x1800_71d785fd-6ed1-4377-bb2d-6e89d844ad12.jpg?v=1701161095"
+  },
+  {
+    "model": "G-SHOCK GBM2100CXG-9A",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gbm2100cxg-9a",
+    "reference": "https://www.casioau.com/products/gshock-gbm2100cxg-9a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBM-2100CXG-9A.png?v=1796100141",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBM-2100CXG-9A_kv.jpg?v=1796100144"
+  },
+  {
+    "model": "Vintage AQ240EAC-3A",
+    "brand": "Casio",
+    "slug": "casio-vintage-aq240eac-3a",
+    "reference": "https://www.casioau.com/products/casio-aq240eac-3a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EAC-3A.png?v=1794445924",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EAC-3A_02.jpg?v=1794445922",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EAC-3A_04.jpg?v=1794445922"
+    ]
+  },
+  {
+    "model": "Vintage AQ240EGAC-9A",
+    "brand": "Casio",
+    "slug": "casio-vintage-aq240egac-9a",
+    "reference": "https://www.casioau.com/products/casio-aq240egac-9a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EGAC-9A.png?v=1794445924",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EGAC-9A_02.jpg?v=1794445922",
+    "additional": [
+      "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EGAC-9A_04.jpg?v=1794445922"
+    ]
+  },
+  {
+    "model": "G-SHOCK GA2100SSH-4A",
+    "brand": "Casio",
+    "slug": "casio-g-shock-ga2100ssh-4a",
+    "reference": "https://www.casioau.com/products/gshock-ga2100ssh-4a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-2100SSH-4A.png?v=1793599159",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-2100SSH-4A_square.jpg?v=1793599158"
+  },
+  {
+    "model": "Vintage AQ230EMG-9A",
+    "brand": "Casio",
+    "slug": "casio-vintage-aq230emg-9a",
+    "reference": "https://www.casioau.com/products/casio-aq230emg-9a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-230EMG-9A.png?v=1793599158",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/A158WEMG-9_AQ-230EMG-9A_product.jpg?v=1795478229"
+  },
+  {
+    "model": "G-SHOCK GBM2100LXB-1A2",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gbm2100lxb-1a2",
+    "reference": "https://www.casioau.com/products/gshock-gbm2100lxb-1a2-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBM-2100LXB-1A2.png?v=1793599158",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBM-2100LXB-1A2_kv.jpg?v=1793599157"
+  },
+  {
+    "model": "Vintage AQ240E-1A",
+    "brand": "Casio",
+    "slug": "casio-vintage-aq240e-1a",
+    "reference": "https://www.casioau.com/products/casio-aq240e-1a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240E-1A.png?v=1790821783",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240E-1A_AQ-240E-2A2_AQ-240EG-3A_square_ffb31b90-a77e-449c-855a-96dc0ac06caf.jpg?v=1790821784"
+  },
+  {
+    "model": "Vintage AQ240E-2A2",
+    "brand": "Casio",
+    "slug": "casio-vintage-aq240e-2a2",
+    "reference": "https://www.casioau.com/products/casio-aq240e-2a2-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240E-2A2.png?v=1790821783",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240E-1A_AQ-240E-2A2_square.jpg?v=1790821783"
+  },
+  {
+    "model": "G-SHOCK GA700CF-1A",
+    "brand": "Casio",
+    "slug": "casio-g-shock-ga700cf-1a",
+    "reference": "https://www.casioau.com/products/gshock-ga700cf-1a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-700CF-1A.png?v=1780357214",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-700CF-1A_model20270625.jpg?v=1780357213"
+  },
+  {
+    "model": "Vintage AQ230GA-3A",
+    "brand": "Casio",
+    "slug": "casio-vintage-aq230ga-3a",
+    "reference": "https://www.casioau.com/products/casio-aq230ga-3a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-230GA-3AMQY.png?v=1790821783",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/AQ-240EG-3A_AQ-230GA-3AMQY_square.jpg?v=1790821783"
+  },
+  {
+    "model": "G-SHOCK GBA950-1A4",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gba950-1a4",
+    "reference": "https://www.casioau.com/products/gshock-gba950-1a4-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBA-950-1A4.png?v=1782885416",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBA-950_feature_2_c6e703bf-6141-491c-ade1-35dcee668a6f.jpg?v=1782885415"
+  },
+  {
+    "model": "G-SHOCK GBA950-9A3",
+    "brand": "Casio",
+    "slug": "casio-g-shock-gba950-9a3",
+    "reference": "https://www.casioau.com/products/gshock-gba950-9a3-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBA-950-9A3.png?v=1782885423",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GBA-950-9A3_SQ.jpg?v=1790662617"
+  },
+  {
+    "model": "G-SHOCK GA100BEG-1A",
+    "brand": "Casio",
+    "slug": "casio-g-shock-ga100beg-1a",
+    "reference": "https://casioau.com/products/gshock-ga100beg-1a-watch",
+    "front": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-100BEG-1A.png?v=1775017607",
+    "detail": "https://cdn.shopify.com/s/files/1/0710/0445/5190/files/GA-100BEG-1A_square.jpg?v=1775017607"
+  },
+  {
+    "model": "Fleuss 40 Automatic Surfer White",
+    "brand": "Spinnaker",
+    "slug": "spinnaker-fleuss-40-automatic-surfer-white",
+    "reference": "https://spinnaker-watches.com/products/fleuss-40-automatic-peanuts-snoopy-aqua-antics-limited-edition-surfer-white-sp-5187-04",
+    "front": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5187-04-Q.png?v=1795488473",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5187-04-MS01-VAR02.jpg?v=1795488536"
+  },
+  {
+    "model": "Spence 300 Automatic Aquamarine",
+    "brand": "Spinnaker",
+    "slug": "spinnaker-spence-300-automatic-aquamarine",
+    "reference": "https://spinnaker-watches.com/products/spence-300-automatic-aquamarine-sp-5097-aa",
+    "front": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5097-AA-Q.png?v=1718611662",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5097-AA-MS-jirivratislav-01.jpg?v=1718611756"
+  },
+  {
+    "model": "Bradner GMT Automatic Aquamarine Blue",
+    "brand": "Spinnaker",
+    "slug": "spinnaker-bradner-gmt-automatic-aquamarine-blue",
+    "reference": "https://spinnaker-watches.com/products/bradner-gmt-automatic-aquamarine-blue-sp-5121-cc",
+    "front": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5121-CC-Q.png?v=1716363330",
+    "detail": "https://cdn.shopify.com/s/files/1/0573/7569/files/SP-5121-CC-MS05.jpg?v=1716365834"
+  },
+  {
+    "model": "HydroConquest GMT 43mm",
+    "brand": "Longines",
+    "slug": "longines-hydroconquest-gmt-43mm",
+    "reference": "https://teddybaldassarre.com/products/longines-hydroconquest-gmt-43mm-black-on-rubber-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/L3.890.4.56.9_1.png?v=1796843483",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/L3.890.4.56.9_5.png?v=1796843483"
+  },
+  {
+    "model": "HydroConquest Quartz Two-Tone 42mm",
+    "brand": "Longines",
+    "slug": "longines-hydroconquest-quartz-two-tone-42mm",
+    "reference": "https://teddybaldassarre.com/products/hydroconquest-ssrpvd-42mm-blue-on-bracelet-aluminum-bezel",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_dfe663c4-b8aa-451a-97f6-04bc513452c1.png?v=1784579214",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/3_69fe1517-5285-4392-8abb-fd25bc54f71c.png?v=1784579214"
+  },
+  {
+    "model": "HydroConquest Quartz Green 42mm",
+    "brand": "Longines",
+    "slug": "longines-hydroconquest-quartz-green-42mm",
+    "reference": "https://teddybaldassarre.com/products/hydroconquest-42mm-green-on-bracelet-aluminum-bezel",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_de4b0686-4b5d-401e-8365-04aac2d5cb9d.png?v=1784578635",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/2_46a9f6cc-fae5-4407-82ee-1ec37ed2b53b.png?v=1784578634"
+  },
+  {
+    "model": "HydroConquest Quartz Blue 42mm",
+    "brand": "Longines",
+    "slug": "longines-hydroconquest-quartz-blue-42mm",
+    "reference": "https://teddybaldassarre.com/products/hydroconquest-42mm-blue-on-bracelet-aluminum-bezel",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/1_415ae3ae-daef-4544-92f9-ef1259dafcc7.png?v=1784572881",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/4_78d1ba94-3a0c-4da9-8f6f-ab13e79c581e.png?v=1784572881"
+  },
+  {
+    "model": "Promaster Dive Titanium 42mm",
+    "brand": "Citizen",
+    "slug": "citizen-promaster-dive-titanium-42mm",
+    "reference": "https://teddybaldassarre.com/products/citizen-promaster-dive-automatic-black-titanium-42mm-black-on-bracelet",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/NB6025-59H.png?v=1796762857",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/Promaster_Dive_Automatic_2__clipped_rev_1_d316bc56-8ddf-4f48-8e70-d6895fbdd883.jpg?v=1731599294"
+  },
+  {
+    "model": "Superocean Automatic 42mm",
+    "brand": "Breitling",
+    "slug": "breitling-superocean-automatic-42mm",
+    "reference": "https://teddybaldassarre.com/products/superocean-b17-42mm-black-on-rubber-strap",
+    "front": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/A17375251B1S1.png?v=1796244004",
+    "detail": "https://cdn.shopify.com/s/files/1/0278/9723/3501/files/A17375251B1S1_eefc134d-078f-48d4-b9aa-7ea176379d5a.png?v=1796436000"
   }
 ]
