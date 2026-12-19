@@ -1,3 +1,4 @@
+import { Copyright } from "lucide-react";
 import Link from "next/link";
 import { BrandLogo } from "@/components/brand/brand-logo";
 import { CategoryLinks } from "./category-links";
@@ -46,8 +47,9 @@ export function SiteFooter() {
           </div>
         </div>
         <div className="flex flex-wrap justify-between gap-3 border-t border-white/10 py-6 text-[10px] text-ivory/60">
-          <p>
-            ©{" "}
+          <p className="flex items-center gap-1">
+            <Copyright aria-hidden className="size-3" />
+            <span className="sr-only">حق نشر</span>
             {new Intl.NumberFormat("fa-IR", { useGrouping: false }).format(
               new Date().getFullYear(),
             )}{" "}

@@ -1,3 +1,4 @@
+import { ChevronLeft, Ellipsis } from "lucide-react";
 import {
   CollectionNavigation,
   CollectionNavigationLink,
@@ -77,14 +78,14 @@ export default async function CollectionPage({
     <main className="site-container py-10 md:py-16">
       <nav
         aria-label="مسیر صفحه"
-        className="mb-8 flex gap-3 text-xs text-muted-foreground"
+        className="mb-8 flex flex-wrap items-center gap-3 text-xs text-muted-foreground"
       >
         <Link href="/shop">فروشگاه</Link>
-        <span>/</span>
+        <ChevronLeft aria-hidden className="size-3 shrink-0" />
         {group && parent && (
           <>
             <Link href={groupHref(parent.slug)}>{parent.name}</Link>
-            <span>/</span>
+            <ChevronLeft aria-hidden className="size-3 shrink-0" />
           </>
         )}
         <span className="text-foreground">{title}</span>
@@ -159,7 +160,7 @@ export default async function CollectionPage({
                   (value, index, items) => (
                     <span key={value} className="flex items-center gap-2">
                       {index > 0 && value - items[index - 1] > 1 && (
-                        <span aria-hidden>…</span>
+                        <Ellipsis aria-hidden className="size-4" />
                       )}
                       <Button
                         asChild

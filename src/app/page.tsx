@@ -1,3 +1,4 @@
+import { ArrowUpLeft } from "lucide-react";
 import { TryOnTeaser } from "@/components/store/try-on-teaser";
 import { ExperienceIntro } from "@/components/store/experience-intro";
 import { uiConfig } from "@/config/ui";
@@ -44,9 +45,10 @@ export default async function LandingPage() {
               </div>
               <Link
                 href="/shop"
-                className="border-b border-gold pb-2 text-sm transition-colors hover:text-highlight"
+                className="inline-flex items-center gap-1.5 border-b border-gold pb-2 text-sm transition-colors hover:text-highlight"
               >
-                تماشای همهٔ ساعت‌ها ↖
+                تماشای همهٔ ساعت‌ها
+                <ArrowUpLeft aria-hidden className="size-4 shrink-0" />
               </Link>
             </div>
             <CollectionCarousel
@@ -74,9 +76,10 @@ export default async function LandingPage() {
             </p>
             <Link
               href="/shop"
-              className="mt-6 inline-flex rounded-full bg-forest px-9 py-4 text-sm text-white transition-all hover:-translate-y-1 hover:bg-forest-light"
+              className="mt-6 inline-flex items-center gap-1.5 rounded-full bg-forest px-9 py-4 text-sm text-white transition-all hover:-translate-y-1 hover:bg-forest-light"
             >
-              ورود به دنیای ساعت‌ها ↖
+              ورود به دنیای ساعت‌ها
+              <ArrowUpLeft aria-hidden className="size-4 shrink-0" />
             </Link>
           </ScrollReveal>
         </section>

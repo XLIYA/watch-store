@@ -1,5 +1,6 @@
 "use client";
 
+import { Ellipsis } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { formatNumber } from "@/lib/format";
 
@@ -47,7 +48,7 @@ export function AdminPagination({
       {pages.map((value, index) => (
         <span key={value} className="flex items-center gap-2">
           {index > 0 && value - pages[index - 1] > 1 && (
-            <span aria-hidden>…</span>
+            <Ellipsis aria-hidden className="size-4" />
           )}
           <Button
             variant={value === page ? "default" : "outline"}

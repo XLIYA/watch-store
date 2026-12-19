@@ -13,7 +13,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 
-import { ArrowRight, Loader2, ShoppingBag } from "lucide-react";
+import { ArrowRight, Loader2, ShoppingBag, X } from "lucide-react";
 
 import {
   Select,
@@ -717,7 +717,8 @@ export function CheckoutPageContent() {
 
                         <span>{item.colorName}</span>
 
-                        <span>×</span>
+                        <X aria-hidden className="size-3" />
+                        <span className="sr-only">تعداد</span>
 
                         <span>{formatNumber(item.quantity)}</span>
                       </div>

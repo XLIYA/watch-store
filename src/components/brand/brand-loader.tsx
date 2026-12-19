@@ -1,3 +1,5 @@
+import { LoaderCircle } from "lucide-react";
+
 export function BrandLoader() {
     return (
         <div role="status" className="fixed inset-0 z-[100] flex min-h-dvh items-center justify-center bg-background text-foreground">
@@ -9,8 +11,8 @@ export function BrandLoader() {
                     WATCH STORE
                 </p>
 
-                <div
-                    className="mt-7 size-5 animate-spin rounded-full border border-foreground/15 border-t-primary"
+                <LoaderCircle
+                    className="mt-7 size-5 text-primary motion-safe:animate-spin"
                     aria-hidden="true"
                 />
 
