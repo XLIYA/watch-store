@@ -1,4 +1,5 @@
 "use client";
+import { ChevronDown } from "lucide-react";
 import { useFeaturedCategoryMutation } from "./mutations";
 import { Checkbox } from "@/components/ui/checkbox";
 
@@ -11,8 +12,9 @@ export function FeaturedCategories() {
   const query = useCategories();
   const mutation = useFeaturedCategoryMutation();
   return (
-    <details className="surface p-5">
-      <summary className="cursor-pointer text-sm font-medium">
+    <details className="surface group p-5">
+      <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium [&::-webkit-details-marker]:hidden">
+        <ChevronDown aria-hidden className="size-4 shrink-0 group-open:rotate-180 motion-safe:transition-transform" />
         انتخاب مجموعه‌های صفحهٔ اصلی
       </summary>
       <p className="mt-4 text-xs leading-6 text-muted-foreground">

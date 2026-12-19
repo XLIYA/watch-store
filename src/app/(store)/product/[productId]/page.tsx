@@ -1,3 +1,4 @@
+import { ArrowUpLeft, ChevronLeft, Slash } from "lucide-react";
 import { ProductSelectionActions } from "@/components/store/product-selection-actions";
 import { categoryHref, groupHref } from "@/features/catalog/catalog-navigation";
 
@@ -79,7 +80,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
             {category ? (
               <>
-                <span>/</span>
+                <ChevronLeft aria-hidden className="size-3 shrink-0" />
 
                 <Link
                   href={categoryHref(category.slug)}
@@ -92,7 +93,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
 
             {subcategory ? (
               <>
-                <span>/</span>
+                <ChevronLeft aria-hidden className="size-3 shrink-0" />
 
                 <Link
                   href={groupHref(subcategory.slug)}
@@ -130,15 +131,16 @@ export default async function ProductPage({ params }: ProductPageProps) {
                   ) : null}
 
                   {category && subcategory ? (
-                    <span className="text-border">/</span>
+                    <Slash aria-hidden className="size-3 text-border" />
                   ) : null}
 
                   {subcategory ? (
                     <Link
                       href={groupHref(subcategory.slug)}
-                      className="rounded-full border border-highlight/20 px-4 py-2 text-highlight underline-offset-4 transition-colors hover:bg-forest/5 hover:underline"
+                      className="inline-flex items-center gap-1 rounded-full border border-highlight/20 px-4 py-2 text-highlight underline-offset-4 transition-colors hover:bg-forest/5 hover:underline"
                     >
-                      {subcategory.name} ↖
+                      {subcategory.name}
+                      <ArrowUpLeft aria-hidden className="size-3.5" />
                     </Link>
                   ) : null}
                 </div>

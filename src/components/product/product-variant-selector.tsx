@@ -1,4 +1,5 @@
 "use client";
+import { Slash } from "lucide-react";
 import { formatNumber } from "@/lib/format";
 
 
@@ -109,7 +110,7 @@ export function ProductVariantSelector({
                             ) : null}
 
                             {isDisabled ? (
-                                <span className="pointer-events-none absolute h-px w-8 rotate-45 bg-foreground/50" />
+                                <Slash aria-hidden strokeWidth={1} className="pointer-events-none absolute size-7 -scale-x-100 text-foreground/60" />
                             ) : null}
                         </button>
                     );

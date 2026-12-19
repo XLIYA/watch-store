@@ -9,7 +9,7 @@ import { useState } from "react";
 
 import Link from "next/link";
 
-import { Menu, Search, ShoppingBag, UserRound, X } from "lucide-react";
+import { LoaderCircle, Menu, Search, ShoppingBag, UserRound, X } from "lucide-react";
 
 import { SelectionLinks } from "@/components/store/selection-links";
 import { BrandLogo } from "@/components/brand/brand-logo";
@@ -24,7 +24,7 @@ import { useAppSelector } from "@/store/hooks";
 function OpeningPanel() {
   return (
     <div role="status" className="fixed inset-0 z-[70] grid place-items-center bg-black/20">
-      <span className="size-7 animate-spin rounded-full border-2 border-background border-t-forest" />
+      <LoaderCircle aria-hidden className="size-7 text-foreground motion-safe:animate-spin" />
       <span className="sr-only">در حال باز کردن…</span>
     </div>
   );

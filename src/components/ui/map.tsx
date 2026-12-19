@@ -852,8 +852,8 @@ function MapFullscreenControl({
 function MapLocatePulseIcon() {
     return (
         <div className="absolute -top-1 -right-1 flex size-3 rounded-full">
-            <div className="bg-primary absolute inline-flex size-full animate-ping rounded-full opacity-75" />
-            <div className="bg-primary relative inline-flex size-3 rounded-full" />
+            <CircleIcon aria-hidden className="absolute size-full fill-primary text-primary opacity-75 motion-safe:animate-ping" />
+            <CircleIcon aria-hidden className="relative size-3 fill-primary text-primary" />
         </div>
     )
 }
