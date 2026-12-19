@@ -1,5 +1,6 @@
 "use client";
 import { useId, useState } from "react";
+import { Minus, Plus } from "lucide-react";
 import { CollectionNavigationLink as Link } from "./collection-navigation";
 import { CategoryIcon } from "./category-icon";
 import type { Category, Subcategory } from "@/types/category";
@@ -27,7 +28,8 @@ export function CatalogSidebar({
         onClick={() => setExpanded((value) => !value)}
         className="flex w-full items-center justify-between text-sm lg:hidden"
       >
-        گروه‌های ساعت <span aria-hidden>{expanded ? "−" : "+"}</span>
+        گروه‌های ساعت
+        {expanded ? <Minus aria-hidden className="size-4" /> : <Plus aria-hidden className="size-4" />}
       </button>
       <nav
         id={navigationId}
@@ -50,13 +52,11 @@ export function CatalogSidebar({
             )}
             className="group py-3"
           >
-            <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium">
+            <summary className="flex cursor-pointer list-none items-center gap-2 text-sm font-medium [&::-webkit-details-marker]:hidden">
               <CategoryIcon name={category.icon} className="size-4 text-gold" />
               {category.name}
-              <span aria-hidden className="mr-auto text-muted-foreground">
-                <span className="group-open:hidden">＋</span>
-                <span className="hidden group-open:inline">−</span>
-              </span>
+              <Plus aria-hidden className="mr-auto size-4 text-muted-foreground group-open:hidden" />
+              <Minus aria-hidden className="mr-auto hidden size-4 text-muted-foreground group-open:block" />
             </summary>
             <ul className="mt-3 space-y-1 border-r border-border pr-3">
               {[
