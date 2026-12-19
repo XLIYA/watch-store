@@ -188,16 +188,23 @@ export function PaymentContent({
                     role="timer"
                     className="mt-6 flex items-center gap-2 text-sm"
                   >
-                    <Clock3 className="size-4" />
-                    {seconds === null
-                      ? "…"
-                      : seconds === 0
-                        ? "مهلت پرداخت پایان یافت"
-                        : persianDigits(
-                            Math.floor(seconds / 60) +
-                              ":" +
-                              String(seconds % 60).padStart(2, "0"),
-                          )}
+                    {seconds === null ? (
+                      <>
+                        <Loader2 aria-hidden className="size-4 motion-safe:animate-spin" />
+                        <span className="sr-only">در حال محاسبهٔ زمان باقی‌مانده</span>
+                      </>
+                    ) : (
+                      <>
+                        <Clock3 aria-hidden className="size-4" />
+                        {seconds === 0
+                          ? "مهلت پرداخت پایان یافت"
+                          : persianDigits(
+                              Math.floor(seconds / 60) +
+                                ":" +
+                                String(seconds % 60).padStart(2, "0"),
+                            )}
+                      </>
+                    )}
                   </p>
                 )}
               </aside>
