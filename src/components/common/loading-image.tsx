@@ -1,5 +1,6 @@
 "use client";
 
+import { LoaderCircle } from "lucide-react";
 import Image, { type ImageProps } from "next/image";
 import { useState } from "react";
 import { useHydrated } from "@/hooks/use-hydrated";
@@ -12,7 +13,7 @@ export function LoadingImage({ src, alt, ...props }: ImageProps) {
     <>
       {hydrated && settled !== src && (
         <span className="pointer-events-none absolute inset-0 grid place-items-center" role="status">
-          <span className="size-6 rounded-full border-2 border-forest/20 border-t-forest motion-safe:animate-spin" />
+          <LoaderCircle aria-hidden className="size-6 text-highlight motion-safe:animate-spin" />
           <span className="sr-only">در حال دریافت تصویر…</span>
         </span>
       )}
